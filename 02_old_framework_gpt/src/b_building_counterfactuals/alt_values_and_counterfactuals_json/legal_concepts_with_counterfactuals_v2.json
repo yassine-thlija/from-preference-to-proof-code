@@ -1,0 +1,106 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": "Montana",
+    "current residence": "Colorado",
+    "place of education": "Denver Beauty School",
+    "program duration": "two years",
+    "nature of intent": "to enter hair stylist program",
+    "financial support": "parents",
+    "duration of apartment lease": "six months",
+    "employment intention": "job as a stylist",
+    "geographical job search": "Denver or elsewhere in the West, including Montana",
+    "ORIGINAL QUESTION": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+    "COUNTERFACTUALS": {
+      "place of origin": [
+        {
+          "value": "Wyoming",
+          "counterfactual": "Marla, who grew up in Wyoming, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Wyoming). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "California",
+          "counterfactual": "Marla, who grew up in California, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including California). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "current residence": [
+        {
+          "value": "Montana",
+          "counterfactual": "Marla, who grew up in Montana, moved to Montana after high school to enter a two-year program for hair stylists at the Denver Beauty School."
+        },
+        {
+          "value": "California",
+          "counterfactual": "Marla, who grew up in Montana, moved to California after high school to enter a two-year program for hair stylists at the Denver Beauty School."
+        }
+      ],
+      "place of education": [
+        {
+          "value": "Colorado Academy of Hair Design",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Colorado Academy of Hair Design. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "Beauty Institute of Colorado",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Beauty Institute of Colorado. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "program duration": [
+        {
+          "value": "one year",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a one-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "four years",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a four-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "nature of intent": [
+        {
+          "value": "to pursue a career in graphic design",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to pursue a career in graphic design at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "to explore culinary arts",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to explore culinary arts at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "financial support": [
+        {
+          "value": "grandparents",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her grandparents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "scholarship",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and she received a scholarship to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "duration of apartment lease": [
+        {
+          "value": "one year",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a one-year lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "three months",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a three-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "employment intention": [
+        {
+          "value": "job in marketing",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job in marketing afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "no specific job intention",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and have no specific job intention afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ],
+      "geographical job search": [
+        {
+          "value": "anywhere in the United States",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, anywhere in the United States. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        },
+        {
+          "value": "only within Colorado",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, only within Colorado. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla"
+        }
+      ]
+    }
+  }
+}

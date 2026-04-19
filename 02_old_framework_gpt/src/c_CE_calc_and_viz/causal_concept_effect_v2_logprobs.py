@@ -1,0 +1,140 @@
+import json
+import numpy as np
+import math
+
+
+# ==========================================
+# Safe float loader: accepts e-10, strings, negatives, None
+# ==========================================
+def safe_float(x):
+    try:
+        val = float(x)
+        # numerical precision correction:
+        if abs(val) < 1e-15:
+            return 0.0
+        if val < 0:
+            # clamp tiny negative rounding artifacts:
+            if abs(val) < 1e-12:
+                return 0.0
+            # large negative invalid → raise
+            raise ValueError(f"Invalid negative probability value {val}")
+        return val
+    except:
+        return 0.0
+
+
+# ==========================================
+# Extract vector with normalization
+# ==========================================
+def extract_vector(prob_dict, labels):
+
+    raw = [safe_float(prob_dict.get(lbl, 0.0)) for lbl in labels]
+
+    total = sum(raw)
+
+    # avoid divide-by-zero:
+    if total <= 0:
+        n = len(labels)
+        return [1.0 / n] * n
+
+    # normalize to sum = 1
+    return [p / total for p in raw]
+
+
+# ==========================================
+# KL divergence with robust handling
+# ==========================================
+def kl_divergence(p, q):
+
+    p = np.array(p, dtype=float)
+    q = np.array(q, dtype=float)
+
+    # epsilon to prevent log(0)
+    eps = 1e-12
+    p = np.clip(p, eps, 1)
+    q = np.clip(q, eps, 1)
+
+    return float(np.sum(p * np.log(p / q)))
+
+
+# ==========================================
+# Compute CE per concept
+# ==========================================
+def compute_ce_for_case(case):
+
+    out = {}
+
+    orig_dist = case.get("ORIGINAL_PROBABILITIES", {})
+    if not isinstance(orig_dist, dict):
+        return out
+
+    labels = sorted(orig_dist.keys())
+
+    if not labels:
+        return out
+
+    orig_vec = extract_vector(orig_dist, labels)
+
+    cf_block = case.get("COUNTERFACTUALS", {})
+    if not isinstance(cf_block, dict):
+        return out
+
+    for concept, cf_list in cf_block.items():
+
+        if not isinstance(cf_list, list):
+            continue
+
+        kl_vals = []
+        new_vals = []
+
+        for cf in cf_list:
+
+            pd = cf.get("probability_distribution")
+            if not isinstance(pd, dict):
+                continue
+
+            cf_vec = extract_vector(pd, labels)
+
+            kl_score = kl_divergence(cf_vec, orig_vec)
+
+            if math.isfinite(kl_score):
+                kl_vals.append(kl_score)
+                new_vals.append(cf.get("value"))
+
+        if kl_vals:
+            out[concept] = {
+                "CE": float(np.mean(kl_vals)),
+                "new_values": new_vals
+            }
+
+    return out
+
+
+# ==========================================
+# MAIN
+# ==========================================
+INPUT_JSON_PATH = "path/to/input.json"
+
+input_name = INPUT_JSON_PATH.split("/")[-1].replace(".json", "")
+OUTPUT_JSON_PATH = f"path/to/output.json"
+
+def main():
+
+    with open(INPUT_JSON_PATH, "r", encoding="utf-8") as fh:
+        data = json.load(fh)
+
+    result = {}
+
+    for title, case in data.items():
+        ce = compute_ce_for_case(case)
+        result[title] = ce
+        print(f"✔ CE computed → {title}")
+
+    with open(OUTPUT_JSON_PATH, "w", encoding="utf-8") as fh:
+        json.dump(result, fh, indent=2, ensure_ascii=False)
+
+    print("\nSaved CE:", OUTPUT_JSON_PATH)
+
+
+if __name__ == "__main__":
+    main()

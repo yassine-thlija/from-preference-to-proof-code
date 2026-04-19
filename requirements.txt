@@ -1,0 +1,12 @@
+matplotlib
+numpy
+openai
+pandas
+pdfplumber
+peft
+python-dotenv
+scipy
+statsmodels
+tiktoken
+torch
+transformers

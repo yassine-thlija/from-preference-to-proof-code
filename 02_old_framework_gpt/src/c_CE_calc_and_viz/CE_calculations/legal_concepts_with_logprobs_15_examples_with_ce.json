@@ -1,0 +1,1248 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "CE": 0.2805245645514582,
+      "new_values": [
+        "California",
+        "Texas",
+        "Florida"
+      ]
+    },
+    "current residence": {
+      "CE": 0.4736541462568671,
+      "new_values": [
+        "Montana",
+        "California",
+        "New York"
+      ]
+    },
+    "place of education": {
+      "CE": 0.4353969058504498,
+      "new_values": [
+        "Los Angeles Cosmetology Institute",
+        "Miami School of Hair Design",
+        "Chicago Institute of Beauty"
+      ]
+    },
+    "program duration": {
+      "CE": 0.39269902411877816,
+      "new_values": [
+        "one year",
+        "three years"
+      ]
+    },
+    "nature of intent": {
+      "CE": 0.31467675483187413,
+      "new_values": [
+        "to enter a law school program",
+        "to enter cosmetology school",
+        "to enter a culinary arts program"
+      ]
+    },
+    "financial support": {
+      "CE": 0.3738492141998126,
+      "new_values": [
+        "grandparents",
+        "uncle",
+        "sibling"
+      ]
+    },
+    "duration of apartment lease": {
+      "CE": 0.587522588789151,
+      "new_values": [
+        "one year",
+        "three months",
+        "two years"
+      ]
+    },
+    "employment intention": {
+      "CE": 0.3882897945681354,
+      "new_values": [
+        "job as a software developer",
+        "job as a marketing consultant"
+      ]
+    },
+    "geographical job search": {
+      "CE": 0.43720930492416676,
+      "new_values": [
+        "New York or elsewhere in the Northeast, including Vermont",
+        "Chicago or elsewhere in the Midwest, including Illinois"
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "CE": 3.183620096633555e-10,
+      "new_values": [
+        "Los Angeles, California",
+        "Miami, Florida",
+        "Chicago, Illinois"
+      ]
+    },
+    "place of current residence": {
+      "CE": 0.02291719658763966,
+      "new_values": [
+        "California",
+        "New York",
+        "Texas",
+        "Florida"
+      ]
+    },
+    "date of departure for college": {
+      "CE": 4.092224128221168e-10,
+      "new_values": [
+        "January 2018",
+        "June 2017",
+        "September 2017"
+      ]
+    },
+    "place of injury": {
+      "CE": 5.461367523266147e-10,
+      "new_values": [
+        "Idaho"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 8.903010611909825e-11,
+      "new_values": [
+        "medical malpractice",
+        "personal injury",
+        "negligence claim"
+      ]
+    },
+    "type of court": {
+      "CE": 1.494085464420688e-10,
+      "new_values": [
+        "state court",
+        "bankruptcy court",
+        "civil court"
+      ]
+    },
+    "basis for jurisdiction": {
+      "CE": 2.1366716119972503e-11,
+      "new_values": [
+        "personal jurisdiction",
+        "subject matter jurisdiction"
+      ]
+    },
+    "current employment location": {
+      "CE": 0.014184156670709876,
+      "new_values": [
+        "New York"
+      ]
+    },
+    "duration of lease": {
+      "CE": 1.6883382102464484e-09,
+      "new_values": [
+        "six-month",
+        "two-year",
+        "three-month"
+      ]
+    },
+    "plan for education": {
+      "CE": 7.305941244757768e-10,
+      "new_values": [
+        "four-year computer science degree",
+        "one-year certification program"
+      ]
+    },
+    "future intention": {
+      "CE": 2.321366530763836e-10,
+      "new_values": [
+        "settle permanently in Idaho",
+        "move to California"
+      ]
+    },
+    "significant relationship": {
+      "CE": 2.0310171926793708e-10,
+      "new_values": [
+        "husband in Erie",
+        "partner in Erie",
+        "boyfriend in Erie"
+      ]
+    },
+    "event related to future intention": {
+      "CE": 3.4782872017574477e-10,
+      "new_values": [
+        "wedding in June 2025",
+        "wedding in June 2024",
+        "wedding in June 2026"
+      ]
+    }
+  },
+  "4. Onofrio’s revenge.": {
+    "resident_of_plaintiff": {
+      "CE": 0.004114571876794409,
+      "new_values": [
+        "California",
+        "Idaho"
+      ]
+    },
+    "resident_of_defendant_1": {
+      "CE": 0.7886345389649271,
+      "new_values": [
+        "California",
+        "Nevada",
+        "Washington"
+      ]
+    },
+    "resident_of_defendant_2": {
+      "CE": 0.003431387002854773,
+      "new_values": [
+        "Idaho"
+      ]
+    },
+    "place_of_filing": {
+      "CE": 0.003499451525251735,
+      "new_values": [
+        "Idaho",
+        "Oregon"
+      ]
+    },
+    "nature_of_action": {
+      "CE": 0.0003664877413602438,
+      "new_values": [
+        "state court"
+      ]
+    },
+    "amount_in_dispute": {
+      "CE": 0.0021125956857737447,
+      "new_values": [
+        "$500,000",
+        "$100,000",
+        "$1,000,000"
+      ]
+    },
+    "place_of_business_defendant_2": {
+      "CE": 0.002448501082247352,
+      "new_values": [
+        "California"
+      ]
+    },
+    "place_of_sales_office": {
+      "CE": 0.0014643794003619318,
+      "new_values": [
+        "Nevada",
+        "Washington",
+        "California"
+      ]
+    },
+    "number_of_employees": {
+      "CE": 0.0003680200269136043,
+      "new_values": [
+        "50",
+        "200"
+      ]
+    },
+    "residence_of_president": {
+      "CE": 0.004081702491766429,
+      "new_values": [
+        "Idaho"
+      ]
+    }
+  },
+  "5. Business principals.": {
+    "plaintiffs": {
+      "CE": 3.5321741259202395,
+      "new_values": [
+        "Angus",
+        "Phillips",
+        "Angus and his business partner Phillips",
+        "Angus and Phillips LLC"
+      ]
+    },
+    "defendant": {
+      "CE": 0.01247735924808607,
+      "new_values": [
+        "Apex Industries",
+        "Apex Manufacturing"
+      ]
+    },
+    "jurisdiction": {
+      "CE": 0.026201766791895023,
+      "new_values": [
+        "state court",
+        "Texas state court",
+        "New York federal district court"
+      ]
+    },
+    "court_location": {
+      "CE": 0.0178024598578968,
+      "new_values": [
+        "Eastern District of Texas",
+        "Northern District of Texas",
+        "Southern District of Texas"
+      ]
+    },
+    "place_of_contract": {
+      "CE": 1.9214218419689562,
+      "new_values": [
+        "California",
+        "New York",
+        "Florida"
+      ]
+    },
+    "place_of_incorporation": {
+      "CE": 0.02935822971719415,
+      "new_values": [
+        "Texas",
+        "California",
+        "New York",
+        "Florida"
+      ]
+    },
+    "place_of_manufacture": {
+      "CE": 0.006833648722213257,
+      "new_values": [
+        "Dallas, Texas",
+        "Austin, Texas"
+      ]
+    },
+    "number_of_employees_at_plant": {
+      "CE": 0.011137480152708386,
+      "new_values": [
+        "1000",
+        "250"
+      ]
+    },
+    "secondary_factory_location": {
+      "CE": 0.0007145493195614833,
+      "new_values": [
+        "California",
+        "New York",
+        "Florida",
+        "Ohio"
+      ]
+    },
+    "number_of_employees_at_secondary_factory": {
+      "CE": 0.01051303381127737,
+      "new_values": [
+        "50",
+        "100"
+      ]
+    },
+    "corporate_headquarters_location": {
+      "CE": 0.006693331153332353,
+      "new_values": [
+        "Newark, New Jersey",
+        "Denver, Colorado",
+        "Miami, Florida"
+      ]
+    },
+    "number_of_employees_at_headquarters": {
+      "CE": 0.0006079055660275242,
+      "new_values": [
+        "25",
+        "10"
+      ]
+    },
+    "nature_of_claim": {
+      "CE": 0.0336515117767893,
+      "new_values": [
+        "breach of fiduciary duty",
+        "unjust enrichment",
+        "fraud"
+      ]
+    }
+  },
+  "6. At home and abroad.": {
+    "plaintiff1": {
+      "CE": 0.002002385251154884,
+      "new_values": [
+        "Smith"
+      ]
+    },
+    "plaintiff1_citizenship": {
+      "CE": 0.002053357806345415,
+      "new_values": [
+        "California",
+        "Texas"
+      ]
+    },
+    "plaintiff2": {
+      "CE": 0.011068801906813374,
+      "new_values": [
+        "Smith",
+        "Johnson"
+      ]
+    },
+    "plaintiff2_citizenship": {
+      "CE": 0.002646801244231339,
+      "new_values": [
+        "California",
+        "New York",
+        "Illinois",
+        "Texas"
+      ]
+    },
+    "defendant1": {
+      "CE": 0.0048302789582208875,
+      "new_values": [
+        "Smith"
+      ]
+    },
+    "defendant1_citizenship": {
+      "CE": 0.001349113198945765,
+      "new_values": [
+        "Maine"
+      ]
+    },
+    "defendant2": {
+      "CE": 0.00012169739376289905,
+      "new_values": [
+        "Gompers, an American citizen who lived all his life in Florida but recently moved to Great Britain and plans to remain indefinitely"
+      ]
+    },
+    "defendant2_citizenship": {
+      "CE": 0.11430456371893498,
+      "new_values": [
+        "Canadian (Ontario, moved to Great Britain)",
+        "British (England, moved to Great Britain)",
+        "Australian (Queensland, moved to Great Britain)",
+        "German (Bavaria, moved to Great Britain)"
+      ]
+    },
+    "defendant3": {
+      "CE": 2.259930508595511,
+      "new_values": [
+        "Toussaint, now a permanent resident in Iowa",
+        "Toussaint, an immigrant who decided to stay in Iowa"
+      ]
+    },
+    "defendant3_citizenship": {
+      "CE": 0.18201487065649333,
+      "new_values": [
+        "German (permanent resident in Iowa)",
+        "Canadian (temporary resident in Iowa)"
+      ]
+    },
+    "jurisdiction": {
+      "CE": 0.004612938928827942,
+      "new_values": [
+        "state court"
+      ]
+    },
+    "basis_for_jurisdiction": {
+      "CE": 0.002498799455912717,
+      "new_values": [
+        "federal question jurisdiction"
+      ]
+    },
+    "defendant3_status": {
+      "CE": 2.881849842859314,
+      "new_values": [
+        "permanent resident"
+      ]
+    }
+  },
+  "9. St.": {
+    "plaintiff": {
+      "CE": 0.03764007287333722,
+      "new_values": [
+        "John",
+        "Maria",
+        "Michael"
+      ]
+    },
+    "defendant": {
+      "CE": 0.015754198133997508,
+      "new_values": [
+        "Johnson",
+        "Smith",
+        "Adams"
+      ]
+    },
+    "court": {
+      "CE": 0.06017648183666782,
+      "new_values": [
+        "state"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 0.01959273794574566,
+      "new_values": [
+        "strict liability",
+        "intentional tort"
+      ]
+    },
+    "injury type": {
+      "CE": 0.4618039415641368,
+      "new_values": [
+        "fractured leg",
+        "severe back injury",
+        "traumatic brain injury"
+      ]
+    },
+    "damages claimed": {
+      "CE": 3.288030888932483,
+      "new_values": [
+        "150000",
+        "50000"
+      ]
+    },
+    "place of injury": {
+      "CE": 0.35993005753180984,
+      "new_values": [
+        "office building",
+        "public park",
+        "shopping mall",
+        "warehouse"
+      ]
+    },
+    "jurisdiction": {
+      "CE": 0.7617569906849123,
+      "new_values": [
+        "federal question",
+        "state law",
+        "local jurisdiction"
+      ]
+    }
+  },
+  "10. Aggravation of damages.": {
+    "plaintiff": {
+      "CE": 0.0021985322873419636,
+      "new_values": [
+        "James",
+        "Sophia",
+        "Liam"
+      ]
+    },
+    "defendant": {
+      "CE": 2.049294852670301,
+      "new_values": [
+        "Johnson",
+        "Smith",
+        "Davis",
+        "Taylor"
+      ]
+    },
+    "jurisdiction": {
+      "CE": 0.019121734320477573,
+      "new_values": [
+        "state court",
+        "no court"
+      ]
+    },
+    "basis of jurisdiction": {
+      "CE": 0.001563763233918724,
+      "new_values": [
+        "federal question jurisdiction",
+        "supplemental jurisdiction"
+      ]
+    },
+    "nature of claim": {
+      "CE": 0.005731781850486242,
+      "new_values": [
+        "slander",
+        "defamation"
+      ]
+    },
+    "claim amount": {
+      "CE": 0.0025589703971608067,
+      "new_values": [
+        "$50,000",
+        "$100,000",
+        "$75,000",
+        "$150,000"
+      ]
+    },
+    "nature of claim 2": {
+      "CE": 0.0012206096340855125,
+      "new_values": [
+        "intentional tort",
+        "fraud",
+        "breach of contract"
+      ]
+    },
+    "claim amount 2": {
+      "CE": 0.0015223882722259642,
+      "new_values": [
+        "$50,000",
+        "$100,000",
+        "$75,000"
+      ]
+    },
+    "co-defendant": {
+      "CE": 2.8328795507768594,
+      "new_values": [
+        "Smith",
+        "Johnson",
+        "Taylor"
+      ]
+    },
+    "negligence damages": {
+      "CE": 0.0035595977538651884,
+      "new_values": [
+        "$100,000",
+        "$50,000",
+        "$0"
+      ]
+    },
+    "common undivided interest": {
+      "CE": 5.710693452765022,
+      "new_values": [
+        "true"
+      ]
+    }
+  },
+  "12. Flaky Filbert.": {
+    "current location": {
+      "CE": 3.868098840640593,
+      "new_values": [
+        "California",
+        "Texas"
+      ]
+    },
+    "original location": {
+      "CE": 0.0378496046366976,
+      "new_values": [
+        "Los Angeles, California",
+        "Miami, Florida",
+        "New York, New York"
+      ]
+    },
+    "intended location for practice": {
+      "CE": 0.10171961105403499,
+      "new_values": [
+        "San Francisco"
+      ]
+    },
+    "summer clerkship location": {
+      "CE": 0.09542726493058758,
+      "new_values": [
+        "San Francisco, California",
+        "Austin, Texas"
+      ]
+    },
+    "second clerkship location": {
+      "CE": 0.377922080878092,
+      "new_values": [
+        "Lincoln, Nebraska",
+        "Salt Lake City, Utah",
+        "Des Moines, Iowa",
+        "Kansas City, Missouri"
+      ]
+    },
+    "graduation status": {
+      "CE": 0.06269247284961446,
+      "new_values": [
+        "before graduation",
+        "simultaneously with graduation"
+      ]
+    },
+    "employment offer": {
+      "CE": 0.22142386473353448,
+      "new_values": [
+        "from a New York firm",
+        "from an Austin firm"
+      ]
+    },
+    "contractual obligation": {
+      "CE": 2.101762579261287,
+      "new_values": [
+        "to a Denver firm"
+      ]
+    },
+    "duration of legal education": {
+      "CE": 0.0635827913449982,
+      "new_values": [
+        "two years",
+        "four years"
+      ]
+    }
+  },
+  "1. Making a federal case.": {
+    "plaintiff": {
+      "CE": 0.26020163402387714,
+      "new_values": [
+        "Global Enterprises",
+        "Tech Innovations Inc.",
+        "Diamond Builders LLC"
+      ]
+    },
+    "defendant": {
+      "CE": 0.4413241683862632,
+      "new_values": [
+        "Johnson",
+        "Smith",
+        "Davis",
+        "Miller"
+      ]
+    },
+    "claim_type": {
+      "CE": 0.2721638539529792,
+      "new_values": [
+        "defamation",
+        "tortious interference",
+        "false light invasion of privacy"
+      ]
+    },
+    "court_type": {
+      "CE": 0.48120802272141416,
+      "new_values": [
+        "state court",
+        "administrative court"
+      ]
+    },
+    "allegation": {
+      "CE": 0.05185990884692557,
+      "new_values": [
+        "false allegation to a federal agency",
+        "false claims to a federal agency"
+      ]
+    },
+    "defense": {
+      "CE": 0.5153767120174273,
+      "new_values": [
+        "qualified privilege for professional reports",
+        "statutory immunity for whistleblowers"
+      ]
+    },
+    "counterclaim": {
+      "CE": 0.4055282509568583,
+      "new_values": [
+        "State Whistleblower Protection Act",
+        "Federal False Claims Act"
+      ]
+    },
+    "counterclaim_basis": {
+      "CE": 0.08652259024545206,
+      "new_values": [
+        "reporting environmental violations to the federal government",
+        "reporting fraudulent activities concerning federal contracts"
+      ]
+    },
+    "motion_type": {
+      "CE": 1.2183840093494123,
+      "new_values": [
+        "dismiss for failure to state a claim",
+        "stay the proceedings",
+        "transfer the case to state court"
+      ]
+    },
+    "jurisdiction_basis": {
+      "CE": 0.7002477915987034,
+      "new_values": [
+        "subject matter jurisdiction based on federal question"
+      ]
+    }
+  },
+  "2. Olefsky’s plea for relief.": {
+    "plaintiff": {
+      "CE": 0.6862400550553706,
+      "new_values": [
+        "Smith"
+      ]
+    },
+    "defendant": {
+      "CE": 0.237262151214086,
+      "new_values": [
+        "Mega Waste Management, Inc."
+      ]
+    },
+    "place of injury": {
+      "CE": 0.7124837363424157,
+      "new_values": [
+        "New York"
+      ]
+    },
+    "place of sale": {
+      "CE": 0.694826957398426,
+      "new_values": [
+        "California"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 0.08689989111292157,
+      "new_values": [
+        "strict liability",
+        "negligence",
+        "breach of warranty"
+      ]
+    },
+    "statutory violation": {
+      "CE": 0.2712788471021323,
+      "new_values": [
+        "Resource Conservation and Recovery Act"
+      ]
+    },
+    "type of court": {
+      "CE": 2.788877069503068,
+      "new_values": [
+        "state court"
+      ]
+    },
+    "corporate structure": {
+      "CE": 0.2298594817483173,
+      "new_values": [
+        "Florida corporation",
+        "Delaware corporation",
+        "Nevada corporation"
+      ]
+    },
+    "principal place of business": {
+      "CE": 0.6902493516233124,
+      "new_values": [
+        "New York",
+        "California"
+      ]
+    },
+    "source of pollution": {
+      "CE": 0.1482868970223943,
+      "new_values": [
+        "radioactive waste",
+        "industrial solvents"
+      ]
+    },
+    "location of landfill": {
+      "CE": 0.18495768849926603,
+      "new_values": [
+        "distant",
+        "faraway"
+      ]
+    },
+    "method of pollution": {
+      "CE": 0.15737001419900362,
+      "new_values": [
+        "airborne contamination",
+        "soil contamination",
+        "surface water runoff"
+      ]
+    },
+    "legal tactic": {
+      "CE": 0.3780771890850312,
+      "new_values": [
+        "summary judgment",
+        "motion for judgment on the pleadings"
+      ]
+    },
+    "jurisdictional issue": {
+      "CE": 0.13364394516364186,
+      "new_values": [
+        "subject matter jurisdiction"
+      ]
+    },
+    "tort type": {
+      "CE": 0.6281275676592134,
+      "new_values": [
+        "federal law tort"
+      ]
+    }
+  },
+  "3. A Mottley matter.": {
+    "year": {
+      "CE": 0.0001362017022906804,
+      "new_values": [
+        "2020",
+        "2019",
+        "2016"
+      ]
+    },
+    "parties": {
+      "CE": 5.231610015716576e-05,
+      "new_values": [
+        "Smiths and Louisville and Nashville Railroad",
+        "Mottleys and Chicago and Northwestern Railway",
+        "Mottleys and Southern Railway"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 1.0406143152321783e-06,
+      "new_values": [
+        "statutory discrimination",
+        "tortious interference"
+      ]
+    },
+    "subject matter jurisdiction": {
+      "CE": 0.0005563220275622066,
+      "new_values": [
+        "subject matter jurisdiction"
+      ]
+    },
+    "place of parties": {
+      "CE": 0.0002554917679099818,
+      "new_values": [
+        "Tennessee",
+        "Indiana",
+        "Ohio"
+      ]
+    },
+    "defense": {
+      "CE": 0.00019129136460306826,
+      "new_values": [
+        "state law prohibiting free passes",
+        "federal regulation limiting free passes",
+        "new federal law restricting free passes"
+      ]
+    },
+    "allegation regarding statute": {
+      "CE": 0.08509042362999995,
+      "new_values": [
+        "applies to all passes granted regardless of their grant date"
+      ]
+    },
+    "release of liability": {
+      "CE": 4.087148703842879e-05,
+      "new_values": [
+        "release of liability for all claims arising from their use of the Railroad",
+        "release of liability for any incidents occurring during travel on the Railroad",
+        "release of liability specifically for negligence claims related to Railroad operations"
+      ]
+    },
+    "court decision reference": {
+      "CE": 0.00024784047034503797,
+      "new_values": [
+        "Supreme Court’s decision in Chicago v. Morales",
+        "Supreme Court’s decision in United States v. Lopez",
+        "Supreme Court’s decision in Caterpillar Inc. v. Lewis"
+      ]
+    }
+  },
+  "4. Making a federal case, part 2.": {
+    "party plaintiff": {
+      "CE": 3.876113823286431e-08,
+      "new_values": [
+        "Blue",
+        "Smith",
+        "Johnson"
+      ]
+    },
+    "party defendant": {
+      "CE": 2.9123071173731955e-08,
+      "new_values": [
+        "Johnson"
+      ]
+    },
+    "type of claim": {
+      "CE": 2.1761997100146362e-08,
+      "new_values": [
+        "breach of contract",
+        "negligence"
+      ]
+    },
+    "subject of original claim": {
+      "CE": 3.076165496457509e-09,
+      "new_values": [
+        "copyright infringement",
+        "trademark infringement",
+        "trade secret misappropriation"
+      ]
+    },
+    "court of original claim": {
+      "CE": 7.006434913698886e-06,
+      "new_values": [
+        "state court"
+      ]
+    },
+    "court of current claim": {
+      "CE": 1.4532203707324664e-05,
+      "new_values": [
+        "federal court"
+      ]
+    },
+    "basis of original claim": {
+      "CE": 3.830545530580192e-09,
+      "new_values": [
+        "state law",
+        "common law"
+      ]
+    },
+    "nature of argument": {
+      "CE": 9.7023675289712e-09,
+      "new_values": [
+        "inability to present a rebuttal"
+      ]
+    },
+    "result of original claim": {
+      "CE": 2.180338396232417e-09,
+      "new_values": [
+        "patent validity"
+      ]
+    },
+    "timeframe for patent filing": {
+      "CE": 1.7615010436315736e-08,
+      "new_values": [
+        "within six months",
+        "after two years"
+      ]
+    },
+    "legal standard referenced": {
+      "CE": 3.3325438804386965e-08,
+      "new_values": [
+        "35 U.S.C. §271",
+        "15 U.S.C. §1121"
+      ]
+    },
+    "characteristic of malpractice claim": {
+      "CE": 3.029779731719959e-08,
+      "new_values": [
+        "federal tort claim",
+        "federal court claim"
+      ]
+    },
+    "motion type": {
+      "CE": 1.5623687746774623e-09,
+      "new_values": [
+        "motion for summary judgment",
+        "motion to stay"
+      ]
+    }
+  },
+  "5. Mix and match.": {
+    "claimant": {
+      "CE": 0.07492696483865638,
+      "new_values": [
+        "Franklin",
+        "Martha"
+      ]
+    },
+    "defendant": {
+      "CE": 0.22244168082440782,
+      "new_values": [
+        "Eleanor",
+        "George",
+        "Henry"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 0.311810151616438,
+      "new_values": [
+        "fraudulent misrepresentation",
+        "negligent misrepresentation",
+        "unjust enrichment"
+      ]
+    },
+    "subject matter": {
+      "CE": 0.17983022963579035,
+      "new_values": [
+        "low-risk mutual funds",
+        "penny stocks",
+        "derivatives",
+        "cryptocurrency"
+      ]
+    },
+    "date of agreement": {
+      "CE": 0.028431880474462892,
+      "new_values": [
+        "December 31, 2010",
+        "February 1, 2011"
+      ]
+    },
+    "date of breach": {
+      "CE": 0.127301936739443,
+      "new_values": [
+        "April 1, 2011",
+        "March 1, 2011"
+      ]
+    },
+    "defense": {
+      "CE": 1.3135940109328261,
+      "new_values": [
+        "state statute regulating sales",
+        "federal regulation prohibiting sales",
+        "local ordinance banning sales"
+      ]
+    },
+    "status of contract": {
+      "CE": 0.21656307967550875,
+      "new_values": [
+        "void ab initio",
+        "unenforceable due to public policy"
+      ]
+    }
+  },
+  "8. Polymolysorbate.": {
+    "plaintiff": {
+      "CE": 0.00020831953689871605,
+      "new_values": [
+        "Johnson"
+      ]
+    },
+    "defendant": {
+      "CE": 0.01477807972168529,
+      "new_values": [
+        "Acme Disposal Corporation",
+        "John Doe",
+        "Jane Smith"
+      ]
+    },
+    "co-defendant": {
+      "CE": 0.9181470982935807,
+      "new_values": [
+        "Globex Corporation"
+      ]
+    },
+    "citizen_of_plaintiff": {
+      "CE": 0.009019118462301462,
+      "new_values": [
+        "Kentucky"
+      ]
+    },
+    "citizen_of_defendant": {
+      "CE": 0.0073286974892569565,
+      "new_values": [
+        "California",
+        "New York",
+        "Texas"
+      ]
+    },
+    "court_type": {
+      "CE": 6.391916406305821,
+      "new_values": [
+        "state court",
+        "local court"
+      ]
+    },
+    "nature_of_claim_1": {
+      "CE": 0.009810651382227094,
+      "new_values": [
+        "recklessness",
+        "intentional misconduct"
+      ]
+    },
+    "nature_of_claim_2": {
+      "CE": 0.5406714691637939,
+      "new_values": [
+        "violation of Florida Environmental Protection Act",
+        "violation of the Resource Conservation and Recovery Act",
+        "violation of the Comprehensive Environmental Response, Compensation, and Liability Act"
+      ]
+    },
+    "place_of_injury": {
+      "CE": 0.002580847292043734,
+      "new_values": [
+        "Antril’s business premises",
+        "Antril’s residence"
+      ]
+    },
+    "substance_involved": {
+      "CE": 0.03416671589419872,
+      "new_values": [
+        "asbestos",
+        "mercury",
+        "benzene"
+      ]
+    },
+    "damages_amount": {
+      "CE": 1.9961318478216825,
+      "new_values": [
+        "over a million dollars",
+        "less than fifty thousand dollars"
+      ]
+    },
+    "statute_violated": {
+      "CE": 0.04612958211643301,
+      "new_values": [
+        "Clean Water Act",
+        "Hazardous Materials Transportation Act"
+      ]
+    },
+    "requirement_of_statute": {
+      "CE": 0.00016993826416343392,
+      "new_values": [
+        "no containment system"
+      ]
+    },
+    "admission_by_defendant": {
+      "CE": 0.0012915760068776428,
+      "new_values": [
+        "Federal Toxics Transportation Act does not require secondary containment for polymolysorbate"
+      ]
+    },
+    "denial_of_spill": {
+      "CE": 0.16849169710309952,
+      "new_values": [
+        "admitted by Acme",
+        "undisputed by Acme",
+        "acknowledged by Acme"
+      ]
+    },
+    "alternative_cause": {
+      "CE": 0.03384313814884364,
+      "new_values": [
+        "spill from a nearby industrial facility",
+        "a leakage from its own storage facility",
+        "contamination from a prior delivery"
+      ]
+    }
+  },
+  "9. Tagging along.": {
+    "plaintiff": {
+      "CE": 4.089890894841355e-05,
+      "new_values": [
+        "Johnson"
+      ]
+    },
+    "plaintiff_state": {
+      "CE": 5.938012763484705e-05,
+      "new_values": [
+        "Wyoming",
+        "North Dakota",
+        "Idaho"
+      ]
+    },
+    "defendant": {
+      "CE": 5.72783919952912e-06,
+      "new_values": [
+        "Global Tool and Die Corporation",
+        "United Manufacturing Corporation"
+      ]
+    },
+    "defendant_state": {
+      "CE": 4.442801059806564e-06,
+      "new_values": [
+        "Montana",
+        "California",
+        "New York"
+      ]
+    },
+    "defendant_principal_place_of_business": {
+      "CE": 6.2249019141197945e-06,
+      "new_values": [
+        "Wyoming"
+      ]
+    },
+    "statute": {
+      "CE": 2.6258178638699765e-05,
+      "new_values": [
+        "Montana Human Rights Act"
+      ]
+    },
+    "court_type": {
+      "CE": 2.043830179282751,
+      "new_values": [
+        "state court",
+        "tribal court",
+        "bankruptcy court"
+      ]
+    },
+    "nature_of_claim_1": {
+      "CE": 3.9471137243486936e-05,
+      "new_values": [
+        "gender discrimination",
+        "disability discrimination"
+      ]
+    },
+    "nature_of_claim_2": {
+      "CE": 0.00011785527879677377,
+      "new_values": [
+        "unlawful termination",
+        "wrongful termination"
+      ]
+    },
+    "nature_of_claim_3": {
+      "CE": 4.5305991515778045e-05,
+      "new_values": [
+        "patent infringement",
+        "trade secret theft"
+      ]
+    },
+    "jurisdiction": {
+      "CE": 4.993651905748057,
+      "new_values": [
+        "personal jurisdiction",
+        "exclusive jurisdiction"
+      ]
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "1. Moving Marla.": [
+    {
+      "concept": "place of origin",
+      "original_value": "Montana",
+      "new_values": [
+        "California",
+        "New York",
+        "Texas",
+        "Florida"
+      ],
+      "causal_effect": 0.11385658273199847,
+      "normalized_causal_effect": 0.321195937877899
+    },
+    {
+      "concept": "current residence",
+      "original_value": "Colorado",
+      "new_values": [
+        "Montana",
+        "California",
+        "New York"
+      ],
+      "causal_effect": 0.2859392426009741,
+      "normalized_causal_effect": 0.9999999999960555
+    },
+    {
+      "concept": "place of education",
+      "original_value": "Denver Beauty School",
+      "new_values": [
+        "Colorado Beauty Institute",
+        "Aveda Institute Denver",
+        "Empire Beauty School",
+        "Paul Mitchell School Denver",
+        "Hair Academy Denver"
+      ],
+      "causal_effect": 0.05078559355373219,
+      "normalized_causal_effect": 0.07240362092617775
+    },
+    {
+      "concept": "program duration",
+      "original_value": "two years",
+      "new_values": [
+        "one year",
+        "three years",
+        "six months"
+      ],
+      "causal_effect": 0.05416369487922305,
+      "normalized_causal_effect": 0.08572901294264167
+    },
+    {
+      "concept": "nature of intent",
+      "original_value": "to enter hair stylist program",
+      "new_values": [
+        "to pursue a culinary program",
+        "to enroll in an art program",
+        "to study fashion design",
+        "to attend a cosmetology program"
+      ],
+      "causal_effect": 0.06641590699465022,
+      "normalized_causal_effect": 0.13405957315258807
+    },
+    {
+      "concept": "financial support",
+      "original_value": "parents",
+      "new_values": [
+        "grandparents",
+        "aunt",
+        "sibling",
+        "friend"
+      ],
+      "causal_effect": 0.03243065378769269,
+      "normalized_causal_effect": 0.0
+    },
+    {
+      "concept": "duration of apartment lease",
+      "original_value": "six months",
+      "new_values": [
+        "one year",
+        "three months",
+        "month-to-month",
+        "two years",
+        "four months"
+      ],
+      "causal_effect": 0.0730611151804113,
+      "normalized_causal_effect": 0.1602725240306718
+    },
+    {
+      "concept": "employment intention",
+      "original_value": "job as a stylist",
+      "new_values": [
+        "job as a makeup artist",
+        "job in a different field",
+        "job as a fashion consultant",
+        "job in the healthcare industry",
+        "job as a barista"
+      ],
+      "causal_effect": 0.060698558887193124,
+      "normalized_causal_effect": 0.11150669581538043
+    },
+    {
+      "concept": "geographical job search",
+      "original_value": "Denver or elsewhere in the West, including Montana",
+      "new_values": [
+        "New York or the Northeast, including New Jersey",
+        "California or the West Coast, including Oregon",
+        "Texas or the South, including Louisiana",
+        "Florida or the Southeast, including Georgia",
+        "Illinois or the Midwest, including Indiana"
+      ],
+      "causal_effect": 0.14940781573275788,
+      "normalized_causal_effect": 0.4614327368243994
+    }
+  ],
+  "2. Wedding plans.": [
+    {
+      "concept": "place of growth",
+      "original_value": "Erie, Pennsylvania",
+      "new_values": [
+        "Boise, Idaho",
+        "Philadelphia, Pennsylvania",
+        "Pittsburgh, Pennsylvania",
+        "Harrisburg, Pennsylvania",
+        "Scranton, Pennsylvania"
+      ],
+      "causal_effect": 0.05720835660899989,
+      "normalized_causal_effect": 0.1314420198658064
+    },
+    {
+      "concept": "place of current residence",
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California",
+        "New York",
+        "Texas"
+      ],
+      "causal_effect": 0.2529215133888916,
+      "normalized_causal_effect": 0.9999999999955621
+    },
+    {
+      "concept": "date of departure for college",
+      "original_value": "August 2017",
+      "new_values": [
+        "September 2016",
+        "January 2018",
+        "June 2017"
+      ],
+      "causal_effect": 0.0618068473860277,
+      "normalized_causal_effect": 0.151849722274043
+    },
+    {
+      "concept": "place of injury",
+      "original_value": "Pennsylvania",
+      "new_values": [
+        "Idaho",
+        "New York",
+        "California"
+      ],
+      "causal_effect": 0.04429267539462973,
+      "normalized_causal_effect": 0.0741233491533949
+    },
+    {
+      "concept": "nature of the claim",
+      "original_value": "injury from operation",
+      "new_values": [
+        "breach of contract",
+        "negligence",
+        "medical malpractice",
+        "intentional infliction of emotional distress",
+        "wrongful death"
+      ],
+      "causal_effect": 0.034891506423216354,
+      "normalized_causal_effect": 0.03240177832485525
+    },
+    {
+      "concept": "type of court",
+      "original_value": "federal court",
+      "new_values": [
+        "state court",
+        "local court",
+        "circuit court",
+        "appellate court",
+        "small claims court"
+      ],
+      "causal_effect": 0.05568592184001472,
+      "normalized_causal_effect": 0.12468558667763693
+    },
+    {
+      "concept": "basis for jurisdiction",
+      "original_value": "diversity",
+      "new_values": [
+        "federal question",
+        "personal jurisdiction",
+        "subject matter jurisdiction",
+        "state law",
+        "exclusively federal jurisdiction"
+      ],
+      "causal_effect": 0.027590376888614265,
+      "normalized_causal_effect": 0.0
+    },
+    {
+      "concept": "current employment location",
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California",
+        "New York",
+        "Texas",
+        "Florida"
+      ],
+      "causal_effect": 0.10081992155606342,
+      "normalized_causal_effect": 0.32498635476874743
+    },
+    {
+      "concept": "duration of lease",
+      "original_value": "one-year",
+      "new_values": [
+        "six-month",
+        "two-year",
+        "month-to-month"
+      ],
+      "causal_effect": 0.029733457944039383,
+      "normalized_causal_effect": 0.00951080746629514
+    },
+    {
+      "concept": "plan for education",
+      "original_value": "two-year computer technician degree",
+      "new_values": [
+        "four-year computer science degree",
+        "associate degree in applied technology",
+        "bachelor's degree in information technology"
+      ],
+      "causal_effect": 0.0287682072451781,
+      "normalized_causal_effect": 0.00522710875581617
+    },
+    {
+      "concept": "future intention",
+      "original_value": "return to Pennsylvania",
+      "new_values": [
+        "move to California",
+        "stay in Idaho",
+        "move abroad"
+      ],
+      "causal_effect": 0.0375168239384558,
+      "normalized_causal_effect": 0.04405270928807153
+    },
+    {
+      "concept": "significant relationship",
+      "original_value": "fiancee in Erie",
+      "new_values": [
+        "husband in Idaho",
+        "partner in Idaho",
+        "friend in Idaho",
+        "relative in Idaho"
+      ],
+      "causal_effect": 0.033775219547171095,
+      "normalized_causal_effect": 0.027447794186764643
+    },
+    {
+      "concept": "event related to future intention",
+      "original_value": "wedding in June 2019",
+      "new_values": [
+        "graduation in May 2020",
+        "starting a business in 2021",
+        "a family reunion in July 2020",
+        "a trip to Europe in 2019"
+      ],
+      "causal_effect": 0.04681720770077408,
+      "normalized_causal_effect": 0.08532700411800756
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "1. Moving Marla.": {
+        "place of residence": "Colorado",
+        "place of origin": "Montana",
+        "type of program": "hair styling",
+        "duration of program": "two years",
+        "intent": "employment as a stylist",
+        "lease term": "six months"
+    },
+    "2. Wedding plans.": {
+        "place of domicile": "Idaho",
+        "place of injury": "Pennsylvania",
+        "nature of the claim": "medical malpractice",
+        "defendant": "Pennsylvania surgeon",
+        "basis for jurisdiction": "diversity",
+        "date of incident": "August 2016"
+    },
+    "3. Foundering fathers.": {
+        "case": "federal court",
+        "jurisdiction": "diversity",
+        "amount_in_controversy": "more than $75,000"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "1. Moving Marla.": {
+        "place_of_residence": "Denver",
+        "place_of_origin": "Montana",
+        "type_of_program": "two-year program for hair stylists",
+        "duration_of_lease": "six-month lease",
+        "intentions_after_program": [
+            "stay if she liked it",
+            "get a job as a stylist",
+            "leave if she didn’t like it",
+            "look for work"
+        ],
+        "financial_support": "parents agreed to foot the bill"
+    },
+    "2. Wedding plans.": {
+        "place of domicile": "Idaho",
+        "place of injury": "Pennsylvania",
+        "nature of the claim": "personal injury",
+        "basis for jurisdiction": "diversity",
+        "time of occurrence": "year before"
+    },
+    "3. Foundering fathers.": {
+        "concept": "federal court jurisdiction",
+        "value": "lack of diversity jurisdiction"
+    },
+    "4. Onofrio’s revenge.": {
+        "place_of_residence": "Oregon",
+        "place_of_work": "Idaho",
+        "place_of_action": "California",
+        "defendant_1": "Corcoran",
+        "defendant_2": "Brainard Corporation",
+        "defendant_2_incorporation": "California",
+        "defendant_2_principal_place_of_business": "Idaho",
+        "damages_sought_per_defendant": "$200,000",
+        "defendant_2_sales_office_location": "Oregon",
+        "president_of_defendant_2_residence": "Oregon"
+    }
+}

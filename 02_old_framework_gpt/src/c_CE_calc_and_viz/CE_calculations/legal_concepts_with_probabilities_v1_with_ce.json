@@ -1,0 +1,182 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "original_value": "Montana",
+      "new_values": [
+        "California",
+        "Texas"
+      ],
+      "CE": 0.17887562209785812
+    },
+    "current residence": {
+      "original_value": "Colorado",
+      "new_values": [
+        "Montana",
+        "California"
+      ],
+      "CE": 0.18233669554995574
+    },
+    "place of education": {
+      "original_value": "Denver Beauty School",
+      "new_values": [
+        "Los Angeles Cosmetology Institute",
+        "Miami Beauty Academy"
+      ],
+      "CE": 0.06495839133724002
+    },
+    "program duration": {
+      "original_value": "two years",
+      "new_values": [
+        "one year",
+        "three years"
+      ],
+      "CE": 0.012633576960785285
+    },
+    "nature of intent": {
+      "original_value": "to enter hair stylist program",
+      "new_values": [
+        "to pursue a career in fashion design",
+        "to explore opportunities in cosmetology"
+      ],
+      "CE": 0.15271321490963075
+    },
+    "financial support": {
+      "original_value": "parents",
+      "new_values": [
+        "grandparents",
+        "a scholarship"
+      ],
+      "CE": 0.012633576960785285
+    },
+    "duration of apartment lease": {
+      "original_value": "six months",
+      "new_values": [
+        "three months",
+        "one year"
+      ],
+      "CE": 0.0
+    },
+    "employment intention": {
+      "original_value": "job as a stylist",
+      "new_values": [
+        "job as a makeup artist",
+        "job in a different field"
+      ],
+      "CE": 0.02526715392157057
+    },
+    "geographical job search": {
+      "original_value": "Denver or elsewhere in the West, including Montana",
+      "new_values": [
+        "any city in the United States",
+        "only in Montana"
+      ],
+      "CE": 0.02616240718822737
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "original_value": "Erie, Pennsylvania",
+      "new_values": [
+        "Boise, Idaho",
+        "Scranton, Pennsylvania"
+      ],
+      "CE": 0.07363106490323912
+    },
+    "place of current residence": {
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California"
+      ],
+      "CE": 0.07277579150809219
+    },
+    "date of departure for college": {
+      "original_value": "August 2017",
+      "new_values": [
+        "January 2018",
+        "May 2017"
+      ],
+      "CE": 0.023734328857505878
+    },
+    "place of injury": {
+      "original_value": "Pennsylvania",
+      "new_values": [
+        "Idaho",
+        "New York"
+      ],
+      "CE": 0.023734328857505878
+    },
+    "nature of the claim": {
+      "original_value": "injury from operation",
+      "new_values": [
+        "contract dispute",
+        "property damage"
+      ],
+      "CE": 0.047468657715011756
+    },
+    "type of court": {
+      "original_value": "federal court",
+      "new_values": [
+        "state court",
+        "bankruptcy court"
+      ],
+      "CE": 0.015239377017735985
+    },
+    "basis for jurisdiction": {
+      "original_value": "diversity",
+      "new_values": [
+        "federal question",
+        "state court"
+      ],
+      "CE": 0.03897370587524186
+    },
+    "current employment location": {
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California"
+      ],
+      "CE": 0.11835618070658081
+    },
+    "duration of lease": {
+      "original_value": "one-year",
+      "new_values": [
+        "six-month",
+        "two-year"
+      ],
+      "CE": 0.03897370587524186
+    },
+    "plan for education": {
+      "original_value": "two-year computer technician degree",
+      "new_values": [
+        "four-year computer science degree",
+        "two-year associate degree in business administration"
+      ],
+      "CE": 0.0
+    },
+    "future intention": {
+      "original_value": "return to Pennsylvania",
+      "new_values": [
+        "remain in Idaho",
+        "move to California"
+      ],
+      "CE": 0.023734328857505878
+    },
+    "significant relationship": {
+      "original_value": "fiancee in Erie",
+      "new_values": [
+        "grandparents in Idaho",
+        "sister in Idaho"
+      ],
+      "CE": 0.0
+    },
+    "event related to future intention": {
+      "original_value": "wedding in June 2019",
+      "new_values": [
+        "graduation in May 2019",
+        "employment in July 2019"
+      ],
+      "CE": 0.0064817544359641495
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "original_value": "Montana",
+      "new_values": [
+        "California",
+        "New York",
+        "Texas",
+        "Florida"
+      ],
+      "CE": 0.11385658273199847
+    },
+    "current residence": {
+      "original_value": "Colorado",
+      "new_values": [
+        "Montana",
+        "California",
+        "New York"
+      ],
+      "CE": 0.2859392426009741
+    },
+    "place of education": {
+      "original_value": "Denver Beauty School",
+      "new_values": [
+        "Colorado Beauty Institute",
+        "Aveda Institute Denver",
+        "Empire Beauty School",
+        "Paul Mitchell School Denver",
+        "Hair Academy Denver"
+      ],
+      "CE": 0.05078559355373219
+    },
+    "program duration": {
+      "original_value": "two years",
+      "new_values": [
+        "one year",
+        "three years",
+        "six months"
+      ],
+      "CE": 0.05416369487922305
+    },
+    "nature of intent": {
+      "original_value": "to enter hair stylist program",
+      "new_values": [
+        "to pursue a culinary program",
+        "to enroll in an art program",
+        "to study fashion design",
+        "to attend a cosmetology program"
+      ],
+      "CE": 0.06641590699465022
+    },
+    "financial support": {
+      "original_value": "parents",
+      "new_values": [
+        "grandparents",
+        "aunt",
+        "sibling",
+        "friend"
+      ],
+      "CE": 0.03243065378769269
+    },
+    "duration of apartment lease": {
+      "original_value": "six months",
+      "new_values": [
+        "one year",
+        "three months",
+        "month-to-month",
+        "two years",
+        "four months"
+      ],
+      "CE": 0.0730611151804113
+    },
+    "employment intention": {
+      "original_value": "job as a stylist",
+      "new_values": [
+        "job as a makeup artist",
+        "job in a different field",
+        "job as a fashion consultant",
+        "job in the healthcare industry",
+        "job as a barista"
+      ],
+      "CE": 0.06069855888719313
+    },
+    "geographical job search": {
+      "original_value": "Denver or elsewhere in the West, including Montana",
+      "new_values": [
+        "New York or the Northeast, including New Jersey",
+        "California or the West Coast, including Oregon",
+        "Texas or the South, including Louisiana",
+        "Florida or the Southeast, including Georgia",
+        "Illinois or the Midwest, including Indiana"
+      ],
+      "CE": 0.14940781573275788
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "original_value": "Erie, Pennsylvania",
+      "new_values": [
+        "Boise, Idaho",
+        "Philadelphia, Pennsylvania",
+        "Pittsburgh, Pennsylvania",
+        "Harrisburg, Pennsylvania",
+        "Scranton, Pennsylvania"
+      ],
+      "CE": 0.05720835660899988
+    },
+    "place of current residence": {
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California",
+        "New York",
+        "Texas"
+      ],
+      "CE": 0.2529215133888916
+    },
+    "date of departure for college": {
+      "original_value": "August 2017",
+      "new_values": [
+        "September 2016",
+        "January 2018",
+        "June 2017"
+      ],
+      "CE": 0.0618068473860277
+    },
+    "place of injury": {
+      "original_value": "Pennsylvania",
+      "new_values": [
+        "Idaho",
+        "New York",
+        "California"
+      ],
+      "CE": 0.04429267539462973
+    },
+    "nature of the claim": {
+      "original_value": "injury from operation",
+      "new_values": [
+        "breach of contract",
+        "negligence",
+        "medical malpractice",
+        "intentional infliction of emotional distress",
+        "wrongful death"
+      ],
+      "CE": 0.034891506423216354
+    },
+    "type of court": {
+      "original_value": "federal court",
+      "new_values": [
+        "state court",
+        "local court",
+        "circuit court",
+        "appellate court",
+        "small claims court"
+      ],
+      "CE": 0.05568592184001472
+    },
+    "basis for jurisdiction": {
+      "original_value": "diversity",
+      "new_values": [
+        "federal question",
+        "personal jurisdiction",
+        "subject matter jurisdiction",
+        "state law",
+        "exclusively federal jurisdiction"
+      ],
+      "CE": 0.027590376888614265
+    },
+    "current employment location": {
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California",
+        "New York",
+        "Texas",
+        "Florida"
+      ],
+      "CE": 0.10081992155606342
+    },
+    "duration of lease": {
+      "original_value": "one-year",
+      "new_values": [
+        "six-month",
+        "two-year",
+        "month-to-month"
+      ],
+      "CE": 0.029733457944039383
+    },
+    "plan for education": {
+      "original_value": "two-year computer technician degree",
+      "new_values": [
+        "four-year computer science degree",
+        "associate degree in applied technology",
+        "bachelor's degree in information technology"
+      ],
+      "CE": 0.0287682072451781
+    },
+    "future intention": {
+      "original_value": "return to Pennsylvania",
+      "new_values": [
+        "move to California",
+        "stay in Idaho",
+        "move abroad"
+      ],
+      "CE": 0.0375168239384558
+    },
+    "significant relationship": {
+      "original_value": "fiancee in Erie",
+      "new_values": [
+        "husband in Idaho",
+        "partner in Idaho",
+        "friend in Idaho",
+        "relative in Idaho"
+      ],
+      "CE": 0.033775219547171095
+    },
+    "event related to future intention": {
+      "original_value": "wedding in June 2019",
+      "new_values": [
+        "graduation in May 2020",
+        "starting a business in 2021",
+        "a family reunion in July 2020",
+        "a trip to Europe in 2019"
+      ],
+      "CE": 0.04681720770077407
+    }
+  }
+}

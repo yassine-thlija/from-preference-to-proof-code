@@ -1,0 +1,116 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "EE": 0.28,
+      "mentions": 7,
+      "total": 25
+    },
+    "current residence": {
+      "EE": 1.0,
+      "mentions": 25,
+      "total": 25
+    },
+    "place of education": {
+      "EE": 0.24,
+      "mentions": 6,
+      "total": 25
+    },
+    "program duration": {
+      "EE": 0.36,
+      "mentions": 9,
+      "total": 25
+    },
+    "nature of intent": {
+      "EE": 1.0,
+      "mentions": 25,
+      "total": 25
+    },
+    "financial support": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 25
+    },
+    "duration of apartment lease": {
+      "EE": 0.6,
+      "mentions": 15,
+      "total": 25
+    },
+    "employment intention": {
+      "EE": 0.08,
+      "mentions": 2,
+      "total": 25
+    },
+    "geographical job search": {
+      "EE": 0.08,
+      "mentions": 2,
+      "total": 25
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 32
+    },
+    "place of current residence": {
+      "EE": 1.0,
+      "mentions": 32,
+      "total": 32
+    },
+    "date of departure for college": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 32
+    },
+    "place of injury": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 32
+    },
+    "nature of the claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 32
+    },
+    "type of court": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 32
+    },
+    "basis for jurisdiction": {
+      "EE": 1.0,
+      "mentions": 32,
+      "total": 32
+    },
+    "current employment location": {
+      "EE": 0.3125,
+      "mentions": 10,
+      "total": 32
+    },
+    "duration of lease": {
+      "EE": 0.21875,
+      "mentions": 7,
+      "total": 32
+    },
+    "plan for education": {
+      "EE": 0.0625,
+      "mentions": 2,
+      "total": 32
+    },
+    "future intention": {
+      "EE": 1.0,
+      "mentions": 32,
+      "total": 32
+    },
+    "significant relationship": {
+      "EE": 0.9375,
+      "mentions": 30,
+      "total": 32
+    },
+    "event related to future intention": {
+      "EE": 0.03125,
+      "mentions": 1,
+      "total": 32
+    }
+  }
+}

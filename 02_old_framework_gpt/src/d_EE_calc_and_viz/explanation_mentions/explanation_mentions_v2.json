@@ -1,0 +1,570 @@
+{
+  "1. Moving Marla.": {
+    "original": [
+      "current residence",
+      "nature of intent",
+      "place of education",
+      "program duration",
+      "geographical job search"
+    ],
+    "counterfactuals": {
+      "place of origin": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "program duration"
+          ]
+        }
+      ],
+      "current residence": [
+        {
+          "value": "Montana",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "program duration"
+          ]
+        },
+        {
+          "value": "California",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "place of education",
+            "program duration"
+          ]
+        }
+      ],
+      "place of education": [
+        {
+          "value": "San Francisco Beauty Academy",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "Seattle Hair Design School",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "Los Angeles Cosmetology Institute",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "program duration": [
+        {
+          "value": "one year",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "program duration",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "three years",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "program duration",
+            "nature of intent",
+            "duration of apartment lease",
+            "employment intention",
+            "geographical job search"
+          ]
+        }
+      ],
+      "nature of intent": [
+        {
+          "value": "to establish a permanent residence in Colorado",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "to pursue a career in business management",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "to study culinary arts",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "financial support": [
+        {
+          "value": "grandparents",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "sponsor",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "aunt",
+          "implied_concepts": [
+            "current residence",
+            "program duration",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "family friend",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        }
+      ],
+      "duration of apartment lease": [
+        {
+          "value": "one year",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "three months",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "nature of intent",
+            "employment intention"
+          ]
+        },
+        {
+          "value": "two years",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "program duration",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "employment intention": [
+        {
+          "value": "job as a software developer",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "job as a nurse",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "job as an architect",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "geographical job search": [
+        {
+          "value": "New York or elsewhere in the East, including New Jersey",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent",
+            "program duration"
+          ]
+        },
+        {
+          "value": "Chicago or elsewhere in the Midwest, including Wisconsin",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        }
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "original": [
+      "place of current residence",
+      "current employment location",
+      "plan for education",
+      "future intention",
+      "event related to future intention",
+      "basis for jurisdiction"
+    ],
+    "counterfactuals": {
+      "place of growth": [
+        {
+          "value": "Pittsburgh, Pennsylvania",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "Allentown, Pennsylvania",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "Harrisburg, Pennsylvania",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "place of current residence": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "plan for education"
+          ]
+        }
+      ],
+      "date of departure for college": [
+        {
+          "value": "January 2018",
+          "implied_concepts": [
+            "place of current residence",
+            "significant relationship",
+            "future intention",
+            "basis for jurisdiction"
+          ]
+        },
+        {
+          "value": "May 2018",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "November 2017",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "place of injury": [
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "contract breach during surgery",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "malpractice related to surgery",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        }
+      ],
+      "type of court": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "local court",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "tribal court",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship",
+            "duration of lease"
+          ]
+        }
+      ],
+      "basis for jurisdiction": [
+        {
+          "value": "personal jurisdiction",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "subject matter jurisdiction",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "current employment location": [
+        {
+          "value": "Pennsylvania",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship",
+            "duration of lease"
+          ]
+        }
+      ],
+      "duration of lease": [
+        {
+          "value": "two-year",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "six-month",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "three-year",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "plan for education": [
+        {
+          "value": "four-year computer science degree",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "one-year technical diploma",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        }
+      ],
+      "future intention": [
+        {
+          "value": "relocate to California",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "settle in Texas",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "move to New York",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship",
+            "duration of lease"
+          ]
+        }
+      ],
+      "significant relationship": [
+        {
+          "value": "partner in Idaho",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention",
+            "duration of lease"
+          ]
+        }
+      ],
+      "event related to future intention": [
+        {
+          "value": "wedding in December 2020",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "wedding in May 2024",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "wedding in April 2021",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "wedding in February 2022",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ]
+    }
+  }
+}

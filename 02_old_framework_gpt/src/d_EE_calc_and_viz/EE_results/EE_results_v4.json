@@ -1,0 +1,116 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "current residence": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "place of education": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "program duration": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "nature of intent": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "financial support": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    },
+    "duration of apartment lease": {
+      "EE": 0.6666666666666666,
+      "mentions": 2,
+      "total": 3
+    },
+    "employment intention": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "geographical job search": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "place of current residence": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "date of departure for college": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "place of injury": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "nature of the claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "type of court": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "basis for jurisdiction": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "current employment location": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "duration of lease": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "plan for education": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "future intention": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "significant relationship": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "event related to future intention": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    }
+  }
+}

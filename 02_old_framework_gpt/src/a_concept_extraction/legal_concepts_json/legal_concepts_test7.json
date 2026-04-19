@@ -1,0 +1,36 @@
+{
+    "1. Moving Marla.": {
+        "place of residence": "Denver",
+        "place of origin": "Montana",
+        "place of education": "Denver Beauty School",
+        "nature of the program": "hair stylist program",
+        "duration of program": "two-year",
+        "lease duration": "six-month",
+        "intention to stay": "conditional on liking the program",
+        "potential job locations": "Denver or elsewhere in the West",
+        "financial responsibility": "parents agreed to pay"
+    },
+    "2. Wedding plans.": {
+        "place of origin": "Erie, Pennsylvania",
+        "current residence": "Idaho",
+        "date of injury": "August 2016",
+        "date of suit": "November 2017",
+        "type of claim": "personal injury",
+        "defendant location": "Pennsylvania",
+        "court type": "federal court",
+        "basis for jurisdiction": "diversity jurisdiction",
+        "length of college program": "two years",
+        "wedding date": "June 2019",
+        "lease duration": "one year",
+        "employment location": "Idaho",
+        "tax status": "Idaho state taxes",
+        "health coverage provider": "college",
+        "relationship status": "engaged",
+        "defendant profession": "surgeon"
+    },
+    "3. Foundering fathers.": {
+        "court_type": "federal",
+        "jurisdiction_type": "diversity",
+        "amount_in_controversy": 75000
+    }
+}

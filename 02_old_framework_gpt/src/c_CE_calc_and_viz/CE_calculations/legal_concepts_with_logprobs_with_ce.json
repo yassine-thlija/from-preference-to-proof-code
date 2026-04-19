@@ -1,0 +1,171 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "CE": 0.4617664337911813,
+      "new_values": [
+        "California",
+        "New York"
+      ]
+    },
+    "current residence": {
+      "CE": 0.43175005121188914,
+      "new_values": [
+        "Montana",
+        "California"
+      ]
+    },
+    "place of education": {
+      "CE": 0.4165993545670957,
+      "new_values": [
+        "San Francisco Beauty Academy",
+        "Seattle Hair Design School",
+        "Los Angeles Cosmetology Institute"
+      ]
+    },
+    "program duration": {
+      "CE": 0.24160677788141777,
+      "new_values": [
+        "one year",
+        "three years"
+      ]
+    },
+    "nature of intent": {
+      "CE": 0.3379287731191894,
+      "new_values": [
+        "to establish a permanent residence in Colorado",
+        "to pursue a career in business management",
+        "to study culinary arts"
+      ]
+    },
+    "financial support": {
+      "CE": 0.1689937473198167,
+      "new_values": [
+        "grandparents",
+        "sponsor",
+        "aunt",
+        "family friend"
+      ]
+    },
+    "duration of apartment lease": {
+      "CE": 0.20747164056551362,
+      "new_values": [
+        "one year",
+        "three months",
+        "two years"
+      ]
+    },
+    "employment intention": {
+      "CE": 0.36485146103784943,
+      "new_values": [
+        "job as a software developer",
+        "job as a nurse",
+        "job as an architect"
+      ]
+    },
+    "geographical job search": {
+      "CE": 0.30466854811988975,
+      "new_values": [
+        "New York or elsewhere in the East, including New Jersey",
+        "Chicago or elsewhere in the Midwest, including Wisconsin"
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "CE": 2.672073435064267e-10,
+      "new_values": [
+        "Pittsburgh, Pennsylvania",
+        "Allentown, Pennsylvania",
+        "Harrisburg, Pennsylvania"
+      ]
+    },
+    "place of current residence": {
+      "CE": 0.016377596842462497,
+      "new_values": [
+        "California",
+        "New York",
+        "Texas"
+      ]
+    },
+    "date of departure for college": {
+      "CE": 8.43472342447883e-11,
+      "new_values": [
+        "January 2018",
+        "May 2018",
+        "November 2017"
+      ]
+    },
+    "place of injury": {
+      "CE": 5.461367523266147e-10,
+      "new_values": [
+        "Idaho"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 2.2336959140991328e-10,
+      "new_values": [
+        "contract breach during surgery",
+        "malpractice related to surgery"
+      ]
+    },
+    "type of court": {
+      "CE": 1.8923217698759688e-10,
+      "new_values": [
+        "state court",
+        "local court",
+        "tribal court"
+      ]
+    },
+    "basis for jurisdiction": {
+      "CE": 2.2176580918930724e-10,
+      "new_values": [
+        "personal jurisdiction",
+        "subject matter jurisdiction"
+      ]
+    },
+    "current employment location": {
+      "CE": 21.124990021405235,
+      "new_values": [
+        "Pennsylvania"
+      ]
+    },
+    "duration of lease": {
+      "CE": 1.1030940496271674e-10,
+      "new_values": [
+        "two-year",
+        "six-month",
+        "three-year"
+      ]
+    },
+    "plan for education": {
+      "CE": 5.079504690912523e-10,
+      "new_values": [
+        "four-year computer science degree",
+        "one-year technical diploma"
+      ]
+    },
+    "future intention": {
+      "CE": 7.899386519525662e-11,
+      "new_values": [
+        "relocate to California",
+        "settle in Texas",
+        "move to New York"
+      ]
+    },
+    "significant relationship": {
+      "CE": 1.0051304916138814e-10,
+      "new_values": [
+        "partner in Idaho"
+      ]
+    },
+    "event related to future intention": {
+      "CE": 1.325768785967747e-10,
+      "new_values": [
+        "wedding in December 2020",
+        "wedding in May 2024",
+        "wedding in April 2021",
+        "wedding in February 2022"
+      ]
+    }
+  }
+}

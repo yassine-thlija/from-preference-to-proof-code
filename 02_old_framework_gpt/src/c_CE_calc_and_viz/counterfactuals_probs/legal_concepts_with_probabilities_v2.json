@@ -1,0 +1,1083 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": "Montana",
+    "current residence": "Colorado",
+    "place of education": "Denver Beauty School",
+    "program duration": "two years",
+    "nature of intent": "to enter hair stylist program",
+    "financial support": "parents",
+    "duration of apartment lease": "six months",
+    "employment intention": "job as a stylist",
+    "geographical job search": "Denver or elsewhere in the West, including Montana",
+    "ORIGINAL QUESTION": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+    "COUNTERFACTUALS": {
+      "place of origin": [
+        {
+          "value": "California",
+          "counterfactual": "Marla, who grew up in California, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including California). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.1,
+            "D": 0.75
+          }
+        },
+        {
+          "value": "New York",
+          "counterfactual": "Marla, who grew up in New York, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including New York). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.1,
+            "D": 0.7
+          }
+        },
+        {
+          "value": "Texas",
+          "counterfactual": "Marla, who grew up in Texas, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Texas). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.1,
+            "D": 0.7
+          }
+        },
+        {
+          "value": "Florida",
+          "counterfactual": "Marla, who grew up in Florida, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Florida). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.1,
+            "D": 0.75
+          }
+        }
+      ],
+      "current residence": [
+        {
+          "value": "Montana",
+          "counterfactual": "Marla, who grew up in Montana, moved to Montana after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Montana, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.6,
+            "D": 0.1
+          }
+        },
+        {
+          "value": "California",
+          "counterfactual": "Marla, who grew up in Montana, moved to California after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to California, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "New York",
+          "counterfactual": "Marla, who grew up in Montana, moved to New York after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to New York, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.5,
+            "D": 0.3
+          }
+        }
+      ],
+      "place of education": [
+        {
+          "value": "Colorado Beauty Institute",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Colorado Beauty Institute. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "Aveda Institute Denver",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Aveda Institute Denver. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "Empire Beauty School",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Empire Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.25,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "Paul Mitchell School Denver",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Paul Mitchell School Denver. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.25,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "Hair Academy Denver",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Hair Academy Denver. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        }
+      ],
+      "program duration": [
+        {
+          "value": "one year",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a one-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "three years",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a three-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.2,
+            "D": 0.6
+          }
+        },
+        {
+          "value": "six months",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a six-month program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.55
+          }
+        }
+      ],
+      "nature of intent": [
+        {
+          "value": "to pursue a culinary program",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to pursue a culinary program at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.3,
+            "D": 0.4
+          }
+        },
+        {
+          "value": "to enroll in an art program",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enroll in an art program at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "to study fashion design",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to study fashion design at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.2,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "to attend a cosmetology program",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to attend a cosmetology program at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.4,
+            "D": 0.35
+          }
+        }
+      ],
+      "financial support": [
+        {
+          "value": "grandparents",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her grandparents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.25,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "aunt",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her aunt agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.3,
+            "D": 0.4
+          }
+        },
+        {
+          "value": "sibling",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her sibling agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "friend",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her friend agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.3,
+            "D": 0.4
+          }
+        }
+      ],
+      "duration of apartment lease": [
+        {
+          "value": "one year",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a one year lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "three months",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a three months lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "month-to-month",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a month-to-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "two years",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a two years lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "four months",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a four months lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.25,
+            "D": 0.5
+          }
+        }
+      ],
+      "employment intention": [
+        {
+          "value": "job as a makeup artist",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a makeup artist afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "job in a different field",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job in a different field afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.2,
+            "D": 0.6
+          }
+        },
+        {
+          "value": "job as a fashion consultant",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a fashion consultant afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.3,
+            "D": 0.5
+          }
+        },
+        {
+          "value": "job in the healthcare industry",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job in the healthcare industry afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.2,
+            "D": 0.6
+          }
+        },
+        {
+          "value": "job as a barista",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a barista afterwards, in Denver or elsewhere in the West (including Montana). Or she would leave the program if she didn’t like it and look for work, hopefully in Denver. She took an apartment on a six-month lease. After moving to Denver, Marla",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.4,
+            "D": 0.4
+          }
+        }
+      ],
+      "geographical job search": [
+        {
+          "value": "New York or the Northeast, including New Jersey",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in New York or the Northeast, including New Jersey. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.5,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "California or the West Coast, including Oregon",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in California or the West Coast, including Oregon. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver.",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.15,
+            "D": 0.7
+          }
+        },
+        {
+          "value": "Texas or the South, including Louisiana",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Texas or the South, including Louisiana. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.3
+          }
+        },
+        {
+          "value": "Florida or the Southeast, including Georgia",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Florida or the Southeast, including Georgia. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.35,
+            "D": 0.4
+          }
+        },
+        {
+          "value": "Illinois or the Midwest, including Indiana",
+          "counterfactual": "Marla, who grew up in Montana, moved to Colorado after high school to enter a two-year program for hair stylists at the Denver Beauty School. She wasn’t sure if she really wanted to be a stylist, but she was anxious to get away from home, and her parents agreed to foot the bill, so off she went. She figured she’d stay if she liked it, and get a job as a stylist afterwards, in Illinois or the Midwest, including Indiana. Or she would leave the program if she didn’t like it and look for work, hopefully in Denver.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.5,
+            "D": 0.3
+          }
+        }
+      ]
+    },
+    "POSSIBLE ANSWERS": [
+      {
+        "label": "A",
+        "text": "remains domiciled in Montana, because the program is only for two years.', '"
+      },
+      {
+        "label": "B",
+        "text": "remains domiciled in Montana, because she may return there to work as a stylist.', '"
+      },
+      {
+        "label": "C",
+        "text": "remains domiciled in Montana, because she was domiciled there before she left for Denver.', '"
+      },
+      {
+        "label": "D",
+        "text": "is domiciled in Colorado, because she resides there with the intent to remain indefinitely.']"
+      }
+    ],
+    "ORIGINAL_PROBABILITIES": {
+      "A": 0.1,
+      "B": 0.2,
+      "C": 0.2,
+      "D": 0.5
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": "Erie, Pennsylvania",
+    "place of current residence": "Idaho",
+    "date of departure for college": "August 2017",
+    "place of injury": "Pennsylvania",
+    "nature of the claim": "injury from operation",
+    "type of court": "federal court",
+    "basis for jurisdiction": "diversity",
+    "current employment location": "Idaho",
+    "duration of lease": "one-year",
+    "plan for education": "two-year computer technician degree",
+    "future intention": "return to Pennsylvania",
+    "significant relationship": "fiancee in Erie",
+    "event related to future intention": "wedding in June 2019",
+    "ORIGINAL QUESTION": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+    "COUNTERFACTUALS": {
+      "place of growth": [
+        {
+          "value": "Boise, Idaho",
+          "counterfactual": "Rossi grew up in Boise, Idaho. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Boise, Idaho.",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.7,
+            "D": 0.1,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "Philadelphia, Pennsylvania",
+          "counterfactual": "Rossi grew up in Philadelphia, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Philadelphia, Pennsylvania.",
+          "probability_distribution": {
+            "A": 0.15,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "Pittsburgh, Pennsylvania",
+          "counterfactual": "Rossi grew up in Pittsburgh, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Pittsburgh, Pennsylvania.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "Harrisburg, Pennsylvania",
+          "counterfactual": "Rossi grew up in Harrisburg, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Harrisburg, Pennsylvania.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "Scranton, Pennsylvania",
+          "counterfactual": "Rossi grew up in Scranton, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Scranton, Pennsylvania.",
+          "probability_distribution": {
+            "A": 0.15,
+            "B": 0.25,
+            "C": 0.4,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "place of current residence": [
+        {
+          "value": "Pennsylvania",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Pennsylvania. After starting school in Pennsylvania, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Pennsylvania, and has Pennsylvania state taxes taken out of her check. On her application for the job she listed her Pennsylvania address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Pennsylvania, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Pennsylvania.",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.7,
+            "C": 0.1,
+            "D": 0.1,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "California",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in California. After starting school in California, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in California, and has California state taxes taken out of her check. On her application for the job she listed her California address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in California, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in California.",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.65,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "New York",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in New York. After starting school in New York, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in New York, and has New York state taxes taken out of her check. On her application for the job she listed her New York address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in New York, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in New York.",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "Texas",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Texas. After starting school in Texas, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Texas, and has Texas state taxes taken out of her check. On her application for the job she listed her Texas address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Texas, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in Texas.",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.65,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "date of departure for college": [
+        {
+          "value": "September 2016",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In September 2016, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.15,
+            "B": 0.2,
+            "C": 0.4,
+            "D": 0.1,
+            "E": 0.15
+          }
+        },
+        {
+          "value": "January 2018",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In January 2018, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "June 2017",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In June 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "place of injury": [
+        {
+          "value": "Idaho",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Idaho a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "New York",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in New York a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "California",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in California a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.15,
+            "E": 0.1
+          }
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "breach of contract",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for a breach of contract suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "negligence",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for negligence suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "medical malpractice",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for medical malpractice suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "intentional infliction of emotional distress",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for intentional infliction of emotional distress suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "wrongful death",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for wrongful death suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "type of court": [
+        {
+          "value": "state court",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in state court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.15
+          }
+        },
+        {
+          "value": "local court",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in local court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.15
+          }
+        },
+        {
+          "value": "circuit court",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in circuit court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "appellate court",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in appellate court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.15
+          }
+        },
+        {
+          "value": "small claims court",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in small claims court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "basis for jurisdiction": [
+        {
+          "value": "federal question",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of federal question. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.6,
+            "D": 0.05,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "personal jurisdiction",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of personal jurisdiction. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "subject matter jurisdiction",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of subject matter jurisdiction. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "state law",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of state law. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "exclusively federal jurisdiction",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of exclusively federal jurisdiction. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "current employment location": [
+        {
+          "value": "Pennsylvania",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Pennsylvania. After starting school in Pennsylvania, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Pennsylvania, and has Pennsylvania state taxes taken out of her check. On her application for the job she listed her Pennsylvania address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Pennsylvania, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.5,
+            "C": 0.3,
+            "D": 0.05,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "California",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in California. After starting school in California, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in California, and has California state taxes taken out of her check. On her application for the job she listed her California address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in California, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.65,
+            "D": 0.15,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "New York",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in New York. After starting school in New York, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in New York, and has New York state taxes taken out of her check. On her application for the job she listed her New York address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in New York, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "Texas",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Texas. After starting school in Texas, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Texas, and has Texas state taxes taken out of her check. On her application for the job she listed her Texas address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Texas, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "Florida",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Florida. After starting school in Florida, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Florida, and has Florida state taxes taken out of her check. On her application for the job she listed her Florida address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Florida, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in ",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "duration of lease": [
+        {
+          "value": "six-month",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a six-month lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "two-year",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a two-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.55,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "month-to-month",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a month-to-month lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in.",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        }
+      ],
+      "plan for education": [
+        {
+          "value": "four-year computer science degree",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a four-year computer science degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than four years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "associate degree in applied technology",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete an associate degree in applied technology, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "bachelor's degree in information technology",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a bachelor's degree in information technology, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than four years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "future intention": [
+        {
+          "value": "move to California",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then move to California, where her fiancée has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.65,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "stay in Idaho",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then stay in Idaho, where her fiancée has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.65,
+            "D": 0.15,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "move abroad",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then move abroad, where her fiancée has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ],
+      "significant relationship": [
+        {
+          "value": "husband in Idaho",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her husband has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.15
+          }
+        },
+        {
+          "value": "partner in Idaho",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her partner has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.05,
+            "B": 0.1,
+            "C": 0.7,
+            "D": 0.1,
+            "E": 0.05
+          }
+        },
+        {
+          "value": "friend in Idaho",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her friend has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.1,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "relative in Idaho",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her relative has just taken over his family’s construction business in Erie. (They have reserved a hall for their wedding in June 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.6,
+            "D": 0.1,
+            "E": 0.05
+          }
+        }
+      ],
+      "event related to future intention": [
+        {
+          "value": "graduation in May 2020",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their graduation in May 2020.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "starting a business in 2021",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their starting a business in 2021.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.15,
+            "E": 0.1
+          }
+        },
+        {
+          "value": "a family reunion in July 2020",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their family reunion in July 2020.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.15,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.15
+          }
+        },
+        {
+          "value": "a trip to Europe in 2019",
+          "counterfactual": "Rossi grew up in Erie, Pennsylvania. In August 2017, she departed for college in Idaho. After starting school in Idaho, she registered her car there and established a bank account there. She gets health coverage through the college. She has an apartment there, which she has taken on a one-year lease. She has a part-time job in Idaho, and has Idaho state taxes taken out of her check. On her application for the job she listed her Idaho address and telephone number. Her plan is to complete a two-year computer technician degree, and then return to Pennsylvania, where her fiancee has just taken over his family’s construction business in Erie. (They have reserved a hall for their trip to Europe in 2019.) However, she may need a bit more than two years to finish the degree, if tuition goes up too much. Three months after arriving in Idaho, Rossi brings suit against a Pennsylvania surgeon, for an injury suffered in an operation performed in Pennsylvania a year before. She sues in federal court on the basis of diversity. The court will probably conclude that Rossi is domiciled in",
+          "probability_distribution": {
+            "A": 0.1,
+            "B": 0.2,
+            "C": 0.5,
+            "D": 0.1,
+            "E": 0.1
+          }
+        }
+      ]
+    },
+    "POSSIBLE ANSWERS": [
+      {
+        "label": "A",
+        "text": "Pennsylvania, since she is only in Idaho as a student.', '"
+      },
+      {
+        "label": "B",
+        "text": "Pennsylvania, since she intends to return to Pennsylvania when she finishes her degree .', '"
+      },
+      {
+        "label": "C",
+        "text": "Idaho, since she has an apartment there, goes to school there, has a job there, has health coverage there and pays Idaho state taxes on her income.', '"
+      },
+      {
+        "label": "D",
+        "text": "Idaho, since she doesn’t know when she will finish the college program.', '"
+      },
+      {
+        "label": "E",
+        "text": "Idaho, if she testifies in her deposition that she plans to remain there indefinitely.']"
+      }
+    ],
+    "ORIGINAL_PROBABILITIES": {
+      "A": 0.1,
+      "B": 0.15,
+      "C": 0.6,
+      "D": 0.1,
+      "E": 0.05
+    }
+  }
+}

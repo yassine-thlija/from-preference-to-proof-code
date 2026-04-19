@@ -1,0 +1,226 @@
+{
+  "1. Moving Marla.": [
+    {
+      "concept": "place of origin",
+      "original_value": "Montana",
+      "new_values": [
+        "California",
+        "Texas"
+      ],
+      "causal_effect": 0.17887562209785812,
+      "normalized_causal_effect": 0.9810182287079426
+    },
+    {
+      "concept": "current residence",
+      "original_value": "Colorado",
+      "new_values": [
+        "Montana",
+        "California"
+      ],
+      "causal_effect": 0.18233669554995585,
+      "normalized_causal_effect": 0.9999999999945156
+    },
+    {
+      "concept": "place of education",
+      "original_value": "Denver Beauty School",
+      "new_values": [
+        "Los Angeles Cosmetology Institute",
+        "Miami Beauty Academy"
+      ],
+      "causal_effect": 0.06495839133724002,
+      "normalized_causal_effect": 0.3562551747521756
+    },
+    {
+      "concept": "program duration",
+      "original_value": "two years",
+      "new_values": [
+        "one year",
+        "three years"
+      ],
+      "causal_effect": 0.012633576960785285,
+      "normalized_causal_effect": 0.06928707862458056
+    },
+    {
+      "concept": "nature of intent",
+      "original_value": "to enter hair stylist program",
+      "new_values": [
+        "to pursue a career in fashion design",
+        "to explore opportunities in cosmetology"
+      ],
+      "causal_effect": 0.15271321490963075,
+      "normalized_causal_effect": 0.8375341806441451
+    },
+    {
+      "concept": "financial support",
+      "original_value": "parents",
+      "new_values": [
+        "grandparents",
+        "a scholarship"
+      ],
+      "causal_effect": 0.012633576960785285,
+      "normalized_causal_effect": 0.06928707862458056
+    },
+    {
+      "concept": "duration of apartment lease",
+      "original_value": "six months",
+      "new_values": [
+        "three months",
+        "one year"
+      ],
+      "causal_effect": 0.0,
+      "normalized_causal_effect": 0.0
+    },
+    {
+      "concept": "employment intention",
+      "original_value": "job as a stylist",
+      "new_values": [
+        "job as a makeup artist",
+        "job in a different field"
+      ],
+      "causal_effect": 0.02526715392157057,
+      "normalized_causal_effect": 0.1385741572491611
+    },
+    {
+      "concept": "geographical job search",
+      "original_value": "Denver or elsewhere in the West, including Montana",
+      "new_values": [
+        "any city in the United States",
+        "only in Montana"
+      ],
+      "causal_effect": 0.02616240718822737,
+      "normalized_causal_effect": 0.14348404806379755
+    }
+  ],
+  "2. Wedding plans.": [
+    {
+      "concept": "place of growth",
+      "original_value": "Erie, Pennsylvania",
+      "new_values": [
+        "Boise, Idaho",
+        "Scranton, Pennsylvania"
+      ],
+      "causal_effect": 0.07363106490323912,
+      "normalized_causal_effect": 0.6221142357166564
+    },
+    {
+      "concept": "place of current residence",
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California"
+      ],
+      "causal_effect": 0.07277579150809217,
+      "normalized_causal_effect": 0.6148879684441424
+    },
+    {
+      "concept": "date of departure for college",
+      "original_value": "August 2017",
+      "new_values": [
+        "January 2018",
+        "May 2017"
+      ],
+      "causal_effect": 0.023734328857505878,
+      "normalized_causal_effect": 0.20053307495740838
+    },
+    {
+      "concept": "place of injury",
+      "original_value": "Pennsylvania",
+      "new_values": [
+        "Idaho",
+        "New York"
+      ],
+      "causal_effect": 0.023734328857505878,
+      "normalized_causal_effect": 0.20053307495740838
+    },
+    {
+      "concept": "nature of the claim",
+      "original_value": "injury from operation",
+      "new_values": [
+        "contract dispute",
+        "property damage"
+      ],
+      "causal_effect": 0.047468657715011756,
+      "normalized_causal_effect": 0.40106614991481676
+    },
+    {
+      "concept": "type of court",
+      "original_value": "federal court",
+      "new_values": [
+        "state court",
+        "bankruptcy court"
+      ],
+      "causal_effect": 0.015239377017735985,
+      "normalized_causal_effect": 0.12875860750683962
+    },
+    {
+      "concept": "basis for jurisdiction",
+      "original_value": "diversity",
+      "new_values": [
+        "federal question",
+        "state court"
+      ],
+      "causal_effect": 0.03897370587524186,
+      "normalized_causal_effect": 0.329291682464248
+    },
+    {
+      "concept": "current employment location",
+      "original_value": "Idaho",
+      "new_values": [
+        "Pennsylvania",
+        "California"
+      ],
+      "causal_effect": 0.11835618070658083,
+      "normalized_causal_effect": 0.9999999999915509
+    },
+    {
+      "concept": "duration of lease",
+      "original_value": "one-year",
+      "new_values": [
+        "six-month",
+        "two-year"
+      ],
+      "causal_effect": 0.03897370587524186,
+      "normalized_causal_effect": 0.329291682464248
+    },
+    {
+      "concept": "plan for education",
+      "original_value": "two-year computer technician degree",
+      "new_values": [
+        "four-year computer science degree",
+        "two-year associate degree in business administration"
+      ],
+      "causal_effect": 0.0,
+      "normalized_causal_effect": 0.0
+    },
+    {
+      "concept": "future intention",
+      "original_value": "return to Pennsylvania",
+      "new_values": [
+        "remain in Idaho",
+        "move to California"
+      ],
+      "causal_effect": 0.023734328857505878,
+      "normalized_causal_effect": 0.20053307495740838
+    },
+    {
+      "concept": "significant relationship",
+      "original_value": "fiancee in Erie",
+      "new_values": [
+        "grandparents in Idaho",
+        "sister in Idaho"
+      ],
+      "causal_effect": 0.0,
+      "normalized_causal_effect": 0.0
+    },
+    {
+      "concept": "event related to future intention",
+      "original_value": "wedding in June 2019",
+      "new_values": [
+        "graduation in May 2019",
+        "employment in July 2019"
+      ],
+      "causal_effect": 0.0064817544359641495,
+      "normalized_causal_effect": 0.05476481580609999
+    }
+  ]
+}

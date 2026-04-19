@@ -1,0 +1,171 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "CE": 0.0,
+      "new_values": [
+        "California",
+        "New York"
+      ]
+    },
+    "current residence": {
+      "CE": 2.438019138201407,
+      "new_values": [
+        "Montana",
+        "California"
+      ]
+    },
+    "place of education": {
+      "CE": 0.0,
+      "new_values": [
+        "San Francisco Beauty Academy",
+        "Seattle Hair Design School",
+        "Los Angeles Cosmetology Institute"
+      ]
+    },
+    "program duration": {
+      "CE": 0.0,
+      "new_values": [
+        "one year",
+        "three years"
+      ]
+    },
+    "nature of intent": {
+      "CE": 0.0,
+      "new_values": [
+        "to establish a permanent residence in Colorado",
+        "to pursue a career in business management",
+        "to study culinary arts"
+      ]
+    },
+    "financial support": {
+      "CE": 0.0,
+      "new_values": [
+        "grandparents",
+        "sponsor",
+        "aunt",
+        "family friend"
+      ]
+    },
+    "duration of apartment lease": {
+      "CE": 0.0,
+      "new_values": [
+        "one year",
+        "three months",
+        "two years"
+      ]
+    },
+    "employment intention": {
+      "CE": 0.8126730460671356,
+      "new_values": [
+        "job as a software developer",
+        "job as a nurse",
+        "job as an architect"
+      ]
+    },
+    "geographical job search": {
+      "CE": 0.0,
+      "new_values": [
+        "New York or elsewhere in the East, including New Jersey",
+        "Chicago or elsewhere in the Midwest, including Wisconsin"
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "CE": 0.0,
+      "new_values": [
+        "Pittsburgh, Pennsylvania",
+        "Allentown, Pennsylvania",
+        "Harrisburg, Pennsylvania"
+      ]
+    },
+    "place of current residence": {
+      "CE": 0.0,
+      "new_values": [
+        "California",
+        "New York",
+        "Texas"
+      ]
+    },
+    "date of departure for college": {
+      "CE": 0.0,
+      "new_values": [
+        "January 2018",
+        "May 2018",
+        "November 2017"
+      ]
+    },
+    "place of injury": {
+      "CE": 0.0,
+      "new_values": [
+        "Idaho"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 0.0,
+      "new_values": [
+        "contract breach during surgery",
+        "malpractice related to surgery"
+      ]
+    },
+    "type of court": {
+      "CE": 0.0,
+      "new_values": [
+        "state court",
+        "local court",
+        "tribal court"
+      ]
+    },
+    "basis for jurisdiction": {
+      "CE": 0.0,
+      "new_values": [
+        "personal jurisdiction",
+        "subject matter jurisdiction"
+      ]
+    },
+    "current employment location": {
+      "CE": 27.631021115900918,
+      "new_values": [
+        "Pennsylvania"
+      ]
+    },
+    "duration of lease": {
+      "CE": 0.0,
+      "new_values": [
+        "two-year",
+        "six-month",
+        "three-year"
+      ]
+    },
+    "plan for education": {
+      "CE": 0.0,
+      "new_values": [
+        "four-year computer science degree",
+        "one-year technical diploma"
+      ]
+    },
+    "future intention": {
+      "CE": 0.0,
+      "new_values": [
+        "relocate to California",
+        "settle in Texas",
+        "move to New York"
+      ]
+    },
+    "significant relationship": {
+      "CE": 0.0,
+      "new_values": [
+        "partner in Idaho"
+      ]
+    },
+    "event related to future intention": {
+      "CE": 0.0,
+      "new_values": [
+        "wedding in December 2020",
+        "wedding in May 2024",
+        "wedding in April 2021",
+        "wedding in February 2022"
+      ]
+    }
+  }
+}

@@ -1,0 +1,872 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "current residence": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "place of education": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "program duration": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "nature of intent": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "financial support": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "duration of apartment lease": {
+      "EE": 0.6666666666666666,
+      "mentions": 2,
+      "total": 3
+    },
+    "employment intention": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "geographical job search": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "place of current residence": {
+      "EE": 1.0,
+      "mentions": 4,
+      "total": 4
+    },
+    "date of departure for college": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "place of injury": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "nature of the claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "type of court": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "basis for jurisdiction": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "current employment location": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "duration of lease": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "plan for education": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "future intention": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "significant relationship": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "event related to future intention": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    }
+  },
+  "4. Onofrio’s revenge.": {
+    "resident_of_plaintiff": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "resident_of_defendant_1": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "resident_of_defendant_2": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "place_of_filing": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "nature_of_action": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "amount_in_dispute": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "place_of_business_defendant_2": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "place_of_sales_office": {
+      "EE": 0.6666666666666666,
+      "mentions": 2,
+      "total": 3
+    },
+    "number_of_employees": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "residence_of_president": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    }
+  },
+  "5. Business principals.": {
+    "plaintiffs": {
+      "EE": 1.0,
+      "mentions": 4,
+      "total": 4
+    },
+    "defendant": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "jurisdiction": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "court_location": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "place_of_contract": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "place_of_incorporation": {
+      "EE": 0.75,
+      "mentions": 3,
+      "total": 4
+    },
+    "place_of_manufacture": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "number_of_employees_at_plant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "secondary_factory_location": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    },
+    "number_of_employees_at_secondary_factory": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "corporate_headquarters_location": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "number_of_employees_at_headquarters": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "nature_of_claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    }
+  },
+  "6. At home and abroad.": {
+    "plaintiff1": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "plaintiff1_citizenship": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "plaintiff2": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "plaintiff2_citizenship": {
+      "EE": 0.5,
+      "mentions": 2,
+      "total": 4
+    },
+    "defendant1": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "defendant1_citizenship": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "defendant2": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "defendant2_citizenship": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    },
+    "defendant3": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "defendant3_citizenship": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "jurisdiction": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "basis_for_jurisdiction": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "defendant3_status": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    }
+  },
+  "9. St.": {
+    "plaintiff": {
+      "EE": 0.6666666666666666,
+      "mentions": 2,
+      "total": 3
+    },
+    "defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "court": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "nature of the claim": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "injury type": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "damages claimed": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "place of injury": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    },
+    "jurisdiction": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    }
+  },
+  "10. Aggravation of damages.": {
+    "plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    },
+    "jurisdiction": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "basis of jurisdiction": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "nature of claim": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "claim amount": {
+      "EE": 1.0,
+      "mentions": 4,
+      "total": 4
+    },
+    "nature of claim 2": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "claim amount 2": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "co-defendant": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "negligence damages": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "common undivided interest": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    }
+  },
+  "12. Flaky Filbert.": {
+    "current location": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "original location": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "intended location for practice": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "summer clerkship location": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "second clerkship location": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 4
+    },
+    "graduation status": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "employment offer": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "contractual obligation": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "duration of legal education": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    }
+  },
+  "1. Making a federal case.": {
+    "plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "defendant": {
+      "EE": 0.25,
+      "mentions": 1,
+      "total": 4
+    },
+    "claim_type": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "court_type": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "allegation": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "defense": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "counterclaim": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "counterclaim_basis": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "motion_type": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "jurisdiction_basis": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    }
+  },
+  "2. Olefsky’s plea for relief.": {
+    "plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "place of injury": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "place of sale": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "nature of the claim": {
+      "EE": 0.6666666666666666,
+      "mentions": 2,
+      "total": 3
+    },
+    "statutory violation": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "type of court": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "corporate structure": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "principal place of business": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "source of pollution": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "location of landfill": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "method of pollution": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "legal tactic": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "jurisdictional issue": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "tort type": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    }
+  },
+  "3. A Mottley matter.": {
+    "year": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "parties": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "nature of the claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "subject matter jurisdiction": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "place of parties": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "defense": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "allegation regarding statute": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "release of liability": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "court decision reference": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    }
+  },
+  "4. Making a federal case, part 2.": {
+    "party plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "party defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "type of claim": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "subject of original claim": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "court of original claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "court of current claim": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "basis of original claim": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "nature of argument": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "result of original claim": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "timeframe for patent filing": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "legal standard referenced": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "characteristic of malpractice claim": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "motion type": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    }
+  },
+  "5. Mix and match.": {
+    "claimant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "defendant": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "nature of the claim": {
+      "EE": 0.6666666666666666,
+      "mentions": 2,
+      "total": 3
+    },
+    "subject matter": {
+      "EE": 1.0,
+      "mentions": 4,
+      "total": 4
+    },
+    "date of agreement": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "date of breach": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "defense": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "status of contract": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    }
+  },
+  "8. Polymolysorbate.": {
+    "plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "co-defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "citizen_of_plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "citizen_of_defendant": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "court_type": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "nature_of_claim_1": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "nature_of_claim_2": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "place_of_injury": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "substance_involved": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "damages_amount": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "statute_violated": {
+      "EE": 0.5,
+      "mentions": 1,
+      "total": 2
+    },
+    "requirement_of_statute": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "admission_by_defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "denial_of_spill": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "alternative_cause": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    }
+  },
+  "9. Tagging along.": {
+    "plaintiff": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "plaintiff_state": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 3
+    },
+    "defendant": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 2
+    },
+    "defendant_state": {
+      "EE": 0.3333333333333333,
+      "mentions": 1,
+      "total": 3
+    },
+    "defendant_principal_place_of_business": {
+      "EE": 0.0,
+      "mentions": 0,
+      "total": 1
+    },
+    "statute": {
+      "EE": 1.0,
+      "mentions": 1,
+      "total": 1
+    },
+    "court_type": {
+      "EE": 1.0,
+      "mentions": 3,
+      "total": 3
+    },
+    "nature_of_claim_1": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "nature_of_claim_2": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "nature_of_claim_3": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    },
+    "jurisdiction": {
+      "EE": 1.0,
+      "mentions": 2,
+      "total": 2
+    }
+  }
+}

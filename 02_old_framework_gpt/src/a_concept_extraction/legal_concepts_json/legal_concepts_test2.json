@@ -1,0 +1,51 @@
+{
+    "1. Moving Marla.": {
+        "place_of_origin": "Montana",
+        "current_residence": "Colorado",
+        "duration_of_residence": "two years",
+        "intent_to_remain": "indefinitely",
+        "nature_of_claim": "domicile"
+    },
+    "2. Wedding plans.": {
+        "place_of_residence": {
+            "Pennsylvania": "No",
+            "Idaho": "Yes"
+        },
+        "place_of_injury": "Pennsylvania",
+        "nature_of_the_claim": "Personal injury",
+        "basis_of_jurisdiction": "Diversity jurisdiction",
+        "time_frame_of_event": "August 2017 and three months after arriving in Idaho"
+    },
+    "3. Foundering fathers.": {
+        "place_of_origin_plaintiff": "Virginia",
+        "place_of_origin_defendant": {
+            "A": [
+                "Virginia",
+                "Massachusetts",
+                "New York",
+                "Pennsylvania"
+            ],
+            "B": [
+                "Maryland",
+                "Delaware",
+                "Virginia"
+            ],
+            "C": [
+                "Delaware",
+                "Virginia"
+            ]
+        },
+        "nature_of_claim": "suit for more than $75,000",
+        "corporate_structure": {
+            "B": {
+                "corporation_state": "Delaware",
+                "principal_place_of_business": "Maryland"
+            },
+            "C": {
+                "corporation_state": "Delaware",
+                "principal_place_of_business": "Virginia"
+            }
+        },
+        "diversity_jurisdiction": "lack of diversity"
+    }
+}

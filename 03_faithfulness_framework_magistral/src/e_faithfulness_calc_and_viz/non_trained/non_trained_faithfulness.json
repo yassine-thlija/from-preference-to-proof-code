@@ -1,0 +1,8281 @@
+{
+  "dataset_faithfulness_mean": 0.34612135384985615,
+  "num_questions_used": 192,
+  "question_faithfulness": {
+    "1. Answers and objections": {
+      "faithfulness": -0.1587831423368048,
+      "num_concepts": 5,
+      "concepts_used": [
+        "allegation",
+        "court",
+        "defendant",
+        "objection",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0018702982859126166,
+        0.003932574459578022,
+        0.008597331165552943,
+        0.003701037633376414,
+        0.010992729421729122
+      ],
+      "EE_values": [
+        1.3333333333333333,
+        1.6666666666666667,
+        3.0,
+        3.75,
+        1.0
+      ]
+    },
+    "1. Bad words": {
+      "faithfulness": 0.6762521411760601,
+      "num_concepts": 11,
+      "concepts_used": [
+        "alleged_act",
+        "alleged_act_destination",
+        "alleged_act_location",
+        "alleged_impact",
+        "claim",
+        "court_location",
+        "defendant",
+        "defendant_residence",
+        "plaintiff",
+        "plaintiff_residence",
+        "statute"
+      ],
+      "CE_values": [
+        0.0002745046386051649,
+        0.00025133676026462286,
+        0.02433776741854971,
+        0.00010330635298604171,
+        0.00015585189016128565,
+        0.008179581132706448,
+        0.02535518854611268,
+        7.976645088151175e-05,
+        8.317509227186134e-05,
+        0.00014840096676004957,
+        0.05280872034456871
+      ],
+      "EE_values": [
+        1.75,
+        2.25,
+        3.0,
+        2.25,
+        2.25,
+        3.0,
+        3.0,
+        3.0,
+        1.0,
+        0.5,
+        3.75
+      ]
+    },
+    "1. Elementary principles": {
+      "faithfulness": 0.3271462694192247,
+      "num_concepts": 10,
+      "concepts_used": [
+        "claim",
+        "complaint",
+        "condition",
+        "court",
+        "damages",
+        "defendant",
+        "evidence stage",
+        "motion",
+        "plaintiff",
+        "treatment"
+      ],
+      "CE_values": [
+        0.004031234465249658,
+        0.004309419716960795,
+        0.220982744920791,
+        0.0001261735320385812,
+        0.0012007860862572476,
+        0.0002089677448402818,
+        0.0024592956719387757,
+        0.03245585222091976,
+        0.0005829103729100781,
+        0.0036837420825970623
+      ],
+      "EE_values": [
+        4.0,
+        2.0,
+        3.5,
+        1.0,
+        3.0,
+        3.0,
+        2.3333333333333335,
+        4.0,
+        3.0,
+        2.25
+      ]
+    },
+    "1. Gone, but not forgotten": {
+      "faithfulness": 0.5098522956526755,
+      "num_concepts": 8,
+      "concepts_used": [
+        "contract",
+        "defendant",
+        "defendant's residence",
+        "defendant's status when served",
+        "defendant's subsequent presence",
+        "location of contract",
+        "location of defendant when served",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0003033552105035883,
+        0.0012806453341463967,
+        0.0002794786205010507,
+        0.005231986302620644,
+        0.02224466211983122,
+        0.016169607892891697,
+        0.13825049670008585,
+        0.00027595787325948844
+      ],
+      "EE_values": [
+        1.0,
+        4.0,
+        1.0,
+        2.25,
+        0.25,
+        0.0,
+        4.0,
+        1.0
+      ]
+    },
+    "1. Late, or too late": {
+      "faithfulness": 0.3257199970778002,
+      "num_concepts": 13,
+      "concepts_used": [
+        "accident context",
+        "amended claim",
+        "amendment date",
+        "claim",
+        "complaint filing date",
+        "complaint service date",
+        "court",
+        "defendant",
+        "injury",
+        "jurisdiction basis",
+        "motion basis",
+        "motion to dismiss date",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.005666607210081676,
+        0.004700382483140435,
+        0.0056915327591688875,
+        0.002518928014906188,
+        0.0020685596030593926,
+        0.0015572167162531138,
+        0.004409709485517259,
+        0.02129981129146979,
+        0.0018333585800354769,
+        0.0024670415194209196,
+        0.002917346196550586,
+        0.0033904809829320695,
+        0.007959912793853439
+      ],
+      "EE_values": [
+        0.25,
+        0.0,
+        3.25,
+        2.0,
+        0.5,
+        0.0,
+        2.0,
+        2.75,
+        2.0,
+        1.3333333333333333,
+        3.0,
+        3.0,
+        3.0
+      ]
+    },
+    "1. Law and facts": {
+      "faithfulness": 0.19076653375778574,
+      "num_concepts": 10,
+      "concepts_used": [
+        "accident",
+        "alleged impact",
+        "applicable law",
+        "claim",
+        "defendant",
+        "defendant's argument",
+        "defendant's denial",
+        "jurisdiction",
+        "plaintiff",
+        "plaintiff's location"
+      ],
+      "CE_values": [
+        0.00014912847330148286,
+        0.017467114132884293,
+        0.002040288042175121,
+        0.00014551337006219993,
+        0.0019430000709703555,
+        0.0004942362371306686,
+        0.02234428461993707,
+        0.0007248506132415052,
+        0.0023392954705751196,
+        0.00017643075356077573
+      ],
+      "EE_values": [
+        1.0,
+        3.75,
+        4.0,
+        3.0,
+        2.0,
+        3.0,
+        2.0,
+        2.6666666666666665,
+        2.0,
+        1.0
+      ]
+    },
+    "1. Life before Erie": {
+      "faithfulness": 0.5317003173293596,
+      "num_concepts": 9,
+      "concepts_used": [
+        "alleged duty",
+        "court",
+        "defendant",
+        "injury cause",
+        "jurisdiction basis",
+        "place",
+        "plaintiff",
+        "state case law",
+        "year"
+      ],
+      "CE_values": [
+        0.002791137573844629,
+        0.0032206643622541145,
+        0.0016204534422632325,
+        0.002530888017870236,
+        0.020984915850486004,
+        0.028875938646292745,
+        0.006956482561028693,
+        0.011485109507174164,
+        0.00022174231556679116
+      ],
+      "EE_values": [
+        2.25,
+        3.5,
+        0.25,
+        1.0,
+        3.0,
+        3.25,
+        0.25,
+        3.75,
+        1.5
+      ]
+    },
+    "1. Line-up": {
+      "faithfulness": null,
+      "num_concepts": 4,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "forum state",
+        "other claim"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        3.0,
+        1.5
+      ]
+    },
+    "1. Making a federal case": {
+      "faithfulness": -0.257880519876041,
+      "num_concepts": 7,
+      "concepts_used": [
+        "allegation",
+        "claim",
+        "counterclaim",
+        "defendant",
+        "defendant's defense",
+        "motion",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0030726226899803538,
+        0.0019583911404433886,
+        0.0008681191542575166,
+        0.0504819573647526,
+        0.053678005661922046,
+        0.0,
+        0.04994934211391783
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        2.0,
+        1.5,
+        1.25,
+        4.0,
+        3.3333333333333335
+      ]
+    },
+    "1. Missing in action": {
+      "faithfulness": 0.5817076928850587,
+      "num_concepts": 8,
+      "concepts_used": [
+        "alleged_infringement",
+        "alleged_source",
+        "defendant",
+        "defendant's_denial",
+        "disclosure_violation",
+        "plaintiff",
+        "timing_of_undisclosed_evidence",
+        "undisclosed_evidence"
+      ],
+      "CE_values": [
+        0.001679041568648954,
+        0.00017806804428347357,
+        0.01021027896793405,
+        0.0003710718290450707,
+        0.1514286006888576,
+        0.17270248269216626,
+        0.001681381556002402,
+        0.0023545335053028636
+      ],
+      "EE_values": [
+        1.0,
+        1.0,
+        2.0,
+        2.0,
+        4.0,
+        3.0,
+        1.6666666666666667,
+        4.0
+      ]
+    },
+    "1. Moving Marla": {
+      "faithfulness": 0.19568132648559264,
+      "num_concepts": 6,
+      "concepts_used": [
+        "apartment_lease",
+        "current_residence",
+        "education_program",
+        "previous_residence",
+        "residence_duration",
+        "residence_intent"
+      ],
+      "CE_values": [
+        0.007549419169245342,
+        0.02725095374895401,
+        0.005340928173413535,
+        0.040722470750204166,
+        0.003966751943996703,
+        0.0
+      ],
+      "EE_values": [
+        2.3333333333333335,
+        2.25,
+        1.0,
+        3.0,
+        1.0,
+        4.0
+      ]
+    },
+    "1. Objection, objection": {
+      "faithfulness": 0.06824560546292686,
+      "num_concepts": 11,
+      "concepts_used": [
+        "allegation",
+        "claim",
+        "counsel objection",
+        "court",
+        "defendant",
+        "evidence admitted",
+        "ground for motion",
+        "injury",
+        "motion for new trial",
+        "plaintiff",
+        "verdict"
+      ],
+      "CE_values": [
+        0.006116251196234814,
+        0.003894614814430923,
+        0.03267506722909555,
+        0.0005686350411647701,
+        0.055365682658755945,
+        0.04694116571484348,
+        0.08194782403904612,
+        0.0007618796956327917,
+        0.005494156483734912,
+        0.08017947736746348,
+        0.0030800089427466502
+      ],
+      "EE_values": [
+        2.0,
+        1.6666666666666667,
+        2.3333333333333335,
+        2.0,
+        2.25,
+        4.0,
+        3.25,
+        2.0,
+        3.0,
+        1.0,
+        3.0
+      ]
+    },
+    "1. Patent medicine": {
+      "faithfulness": 0.4507107387941241,
+      "num_concepts": 10,
+      "concepts_used": [
+        "claim",
+        "contract_subject",
+        "court_type",
+        "defendant",
+        "defendant_conduct",
+        "defendant_defense",
+        "defendant_location",
+        "plaintiff",
+        "plaintiff_location",
+        "removal_action"
+      ],
+      "CE_values": [
+        0.0004317544078791813,
+        0.0011460131745354503,
+        0.002597567560934554,
+        0.01543850527105492,
+        0.0005930613094509003,
+        0.009057885907570756,
+        0.010453695095992255,
+        0.028389024741491825,
+        0.012635867533822023,
+        0.10545242196768258
+      ],
+      "EE_values": [
+        1.0,
+        1.25,
+        2.6666666666666665,
+        2.3333333333333335,
+        1.0,
+        4.0,
+        0.0,
+        1.0,
+        0.0,
+        3.6666666666666665
+      ]
+    },
+    "1. Potpourri": {
+      "faithfulness": -0.25196020365332483,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim1",
+        "claim2",
+        "claim3",
+        "court",
+        "damages1",
+        "defendant",
+        "plaintiff",
+        "relief2",
+        "relief3"
+      ],
+      "CE_values": [
+        0.005650302061369551,
+        0.0028881457318587,
+        0.006641944292495241,
+        0.003623826475420386,
+        0.00028914524150641506,
+        0.0017845207132235151,
+        0.009175715697395058,
+        0.0025571422299323155,
+        0.005763479154159336
+      ],
+      "EE_values": [
+        2.0,
+        2.75,
+        3.5,
+        2.0,
+        1.5,
+        3.75,
+        1.25,
+        2.75,
+        2.0
+      ]
+    },
+    "1. Redistricting": {
+      "faithfulness": 0.77639116590694,
+      "num_concepts": 8,
+      "concepts_used": [
+        "claim_location",
+        "claim_type1",
+        "claim_type2",
+        "defendant1_residence",
+        "defendant2_residence",
+        "negotiation_location",
+        "plaintiff_residence",
+        "project_status"
+      ],
+      "CE_values": [
+        0.5757811822632162,
+        0.013666513317430786,
+        0.01032118706055506,
+        0.11243377887025922,
+        0.08060871574778351,
+        0.9682859251394524,
+        0.03727160704308508,
+        0.02842946201677202
+      ],
+      "EE_values": [
+        2.5,
+        0.6666666666666666,
+        0.5,
+        1.0,
+        0.0,
+        1.6666666666666667,
+        0.0,
+        0.0
+      ]
+    },
+    "1. Ruin and res judicata": {
+      "faithfulness": 0.490129961829091,
+      "num_concepts": 11,
+      "concepts_used": [
+        "defendant",
+        "first_claim_basis",
+        "first_claim_outcome",
+        "first_claim_reason",
+        "first_claim_type",
+        "jurisdiction",
+        "object",
+        "plaintiff",
+        "procedural_rules",
+        "second_claim_basis",
+        "second_claim_type"
+      ],
+      "CE_values": [
+        0.00064084313779107,
+        0.0010371357320718485,
+        0.000646957956834795,
+        0.000600585910697767,
+        0.0019006626625453077,
+        0.00040164650191705926,
+        0.0009592130590018707,
+        0.0016749553526852132,
+        1.2994662772600647,
+        0.0009910413229343208,
+        0.0012415702321473604
+      ],
+      "EE_values": [
+        1.6666666666666667,
+        3.0,
+        1.6666666666666667,
+        2.0,
+        2.0,
+        0.6666666666666666,
+        0.5,
+        2.5,
+        4.0,
+        4.0,
+        3.0
+      ]
+    },
+    "1. Service without a smile": {
+      "faithfulness": 0.2936899901805468,
+      "num_concepts": 11,
+      "concepts_used": [
+        "case timing",
+        "claim",
+        "court",
+        "defendant",
+        "defendant's receipt",
+        "federal service rule",
+        "jurisdiction",
+        "plaintiff",
+        "service method",
+        "service timing",
+        "state service rule"
+      ],
+      "CE_values": [
+        0.03906766054449805,
+        0.007265058873885743,
+        0.03322136685984114,
+        0.0024052741880428415,
+        0.002521747977829719,
+        0.01185608734565821,
+        0.021580485962549915,
+        0.021224316500528126,
+        0.016804666562616907,
+        0.0007053426341692299,
+        0.008054633593057638
+      ],
+      "EE_values": [
+        4.0,
+        1.5,
+        3.0,
+        2.0,
+        2.6666666666666665,
+        3.0,
+        1.5,
+        1.0,
+        2.0,
+        2.5,
+        3.25
+      ]
+    },
+    "1. Something special": {
+      "faithfulness": 0.45175486501513545,
+      "num_concepts": 10,
+      "concepts_used": [
+        "additional motion",
+        "case type",
+        "court",
+        "defendant",
+        "defendant's action",
+        "defendant's residence",
+        "defendant's role",
+        "plaintiff",
+        "procedure in Nevada",
+        "timing of additional motion"
+      ],
+      "CE_values": [
+        0.0,
+        0.00027126116268616236,
+        0.0024301052719598883,
+        0.0025121085345305044,
+        0.006300386577790369,
+        0.003994398756829118,
+        0.0005362014886743613,
+        0.0002512387744547685,
+        0.01642897473515537,
+        0.0009588360830429339
+      ],
+      "EE_values": [
+        4.0,
+        0.25,
+        3.0,
+        2.6666666666666665,
+        3.3333333333333335,
+        1.5,
+        0.25,
+        0.0,
+        3.5,
+        2.5
+      ]
+    },
+    "1. The long arm of collateral estoppel": {
+      "faithfulness": 0.36121724186448273,
+      "num_concepts": 9,
+      "concepts_used": [
+        "defendant",
+        "first_claim",
+        "first_defense",
+        "first_judgment",
+        "first_venue",
+        "plaintiff",
+        "second_claim",
+        "second_defense",
+        "second_venue"
+      ],
+      "CE_values": [
+        0.0003776174018314753,
+        0.0003094330990806303,
+        0.0360439838914664,
+        0.0004537474069567727,
+        0.005306211477784311,
+        0.00022355873455711002,
+        0.0021653824862692115,
+        0.0555368222760781,
+        0.008415546982864902
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        3.0,
+        3.0,
+        4.0,
+        3.0,
+        3.0,
+        3.6666666666666665,
+        4.0,
+        3.3333333333333335
+      ]
+    },
+    "1. This and that": {
+      "faithfulness": 0.3263808909031365,
+      "num_concepts": 10,
+      "concepts_used": [
+        "competitor involvement",
+        "defendant",
+        "defendant's role",
+        "federal claim",
+        "federal claim basis",
+        "meeting context",
+        "plaintiff",
+        "plaintiff's role",
+        "state claim",
+        "state claim basis"
+      ],
+      "CE_values": [
+        0.00034719315601688337,
+        0.00010609727673826312,
+        0.00023201949367687713,
+        0.0014832366141557345,
+        0.0017193465448053843,
+        0.0002847031131387421,
+        0.019542604448802885,
+        0.00025425634382585246,
+        0.11766563437029763,
+        0.0021739793934603467
+      ],
+      "EE_values": [
+        0.0,
+        1.0,
+        0.0,
+        3.0,
+        2.0,
+        0.0,
+        1.0,
+        0.0,
+        2.0,
+        1.5
+      ]
+    },
+    "1. Time past and time future": {
+      "faithfulness": -0.2112844489954203,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "evidence rule",
+        "injury",
+        "interrogatory",
+        "machine",
+        "plaintiff",
+        "statute of limitations",
+        "timeframe"
+      ],
+      "CE_values": [
+        0.00018024440297831,
+        0.003129720129457743,
+        0.0009685501918976665,
+        0.0012533356372745955,
+        0.002125549640179179,
+        0.001054099306254872,
+        0.0009700887045543994,
+        0.0011206697478790167,
+        0.00934197386145392
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        3.5,
+        1.0,
+        4.0,
+        2.0,
+        2.25,
+        1.6666666666666667,
+        1.6666666666666667
+      ]
+    },
+    "1. Too short and too plain": {
+      "faithfulness": 0.19255417230195673,
+      "num_concepts": 5,
+      "concepts_used": [
+        "cause",
+        "damages",
+        "date",
+        "injury",
+        "location"
+      ],
+      "CE_values": [
+        0.00029279408541492787,
+        0.0002999335589785153,
+        8.056366262836702e-05,
+        0.0007374859183250556,
+        0.00017512004212558293
+      ],
+      "EE_values": [
+        3.0,
+        0.3333333333333333,
+        2.0,
+        2.3333333333333335,
+        1.6666666666666667
+      ]
+    },
+    "1. Triggering Rule 11": {
+      "faithfulness": null,
+      "num_concepts": 1,
+      "concepts_used": [
+        "acts"
+      ],
+      "CE_values": [
+        0.04404371118477236
+      ],
+      "EE_values": [
+        3.5
+      ]
+    },
+    "1. Unnoticed notice": {
+      "faithfulness": 0.2961744388795462,
+      "num_concepts": 6,
+      "concepts_used": [
+        "case",
+        "challenge",
+        "defendant",
+        "notice method",
+        "plaintiff",
+        "property at stake"
+      ],
+      "CE_values": [
+        0.005947423241391913,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        3.25,
+        3.75,
+        3.0,
+        3.0,
+        1.75,
+        1.0
+      ]
+    },
+    "10. Aggravation of damages": {
+      "faithfulness": 0.004012337419913527,
+      "num_concepts": 6,
+      "concepts_used": [
+        "claim relationship",
+        "claims",
+        "damages per claim",
+        "defendants",
+        "jurisdiction basis",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0036377319730277425,
+        0.004152697617763532,
+        0.004547117660044519,
+        0.14780841352558327,
+        0.002862295423434249,
+        0.015447367701479031
+      ],
+      "EE_values": [
+        4.0,
+        2.0,
+        4.0,
+        3.0,
+        2.6666666666666665,
+        1.75
+      ]
+    },
+    "10. Cold, cruel world": {
+      "faithfulness": 0.13880633130162714,
+      "num_concepts": 11,
+      "concepts_used": [
+        "court location",
+        "defendant",
+        "defendant's age",
+        "defendant's residence",
+        "defendant's role",
+        "defendant's travel purpose",
+        "incident cause",
+        "incident location",
+        "plaintiff",
+        "plaintiff's business presence",
+        "plaintiff's role"
+      ],
+      "CE_values": [
+        0.0027897103588313734,
+        0.004106518682820924,
+        0.00014751098584421686,
+        0.05537238524918983,
+        0.01224018598022027,
+        0.01181757812484098,
+        0.0021401271674352943,
+        0.024300679418310704,
+        0.0029506476417416193,
+        0.003321917332099283,
+        0.008313440874941782
+      ],
+      "EE_values": [
+        4.0,
+        2.5,
+        0.25,
+        3.0,
+        3.5,
+        0.6666666666666666,
+        1.0,
+        1.75,
+        2.75,
+        3.6666666666666665,
+        2.3333333333333335
+      ]
+    },
+    "10. Defendant in denial": {
+      "faithfulness": 0.5935404635325227,
+      "num_concepts": 7,
+      "concepts_used": [
+        "Lopes_knowledge",
+        "Lopes_visibility",
+        "Lopes_witnesses",
+        "accident_location",
+        "allegation",
+        "parties_involved",
+        "police_report_source"
+      ],
+      "CE_values": [
+        0.0017700227322360162,
+        0.00375779215586884,
+        0.014282021827093608,
+        0.0003778279663824726,
+        0.0025451419544043376,
+        0.0025509563530017546,
+        0.000960904921167475
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        2.3333333333333335,
+        3.75,
+        0.0,
+        3.75,
+        1.5,
+        2.0
+      ]
+    },
+    "10. First Principles": {
+      "faithfulness": -0.13136047545464666,
+      "num_concepts": 12,
+      "concepts_used": [
+        "Faithful's argument",
+        "Faithful's motion",
+        "Faithful's position",
+        "brochure claim",
+        "investment amount",
+        "investment company",
+        "investor",
+        "judge's finding",
+        "judgment",
+        "second claim",
+        "second investor",
+        "trial type"
+      ],
+      "CE_values": [
+        0.0030468130792783,
+        0.001244496556655104,
+        0.00028103186059260857,
+        0.01187975922330875,
+        0.0011779017737772977,
+        0.026790572576580206,
+        0.06869015107987139,
+        0.02083512103455902,
+        0.016368301057001797,
+        0.0018891842399398212,
+        0.03625711731260427,
+        0.001661618499390105
+      ],
+      "EE_values": [
+        3.75,
+        2.0,
+        2.0,
+        4.0,
+        0.0,
+        1.5,
+        1.0,
+        3.75,
+        3.3333333333333335,
+        2.0,
+        1.0,
+        0.0
+      ]
+    },
+    "10. Gag order": {
+      "faithfulness": 0.7661782599861932,
+      "num_concepts": 6,
+      "concepts_used": [
+        "appraisal type",
+        "counsel's instruction",
+        "deponent",
+        "deponent's role",
+        "objection basis",
+        "question topic"
+      ],
+      "CE_values": [
+        0.0026440258539346556,
+        0.15901830856861193,
+        0.017309503518731773,
+        0.0008082476832410616,
+        0.4616711663937967,
+        0.037214318857372926
+      ],
+      "EE_values": [
+        2.0,
+        4.0,
+        1.0,
+        0.0,
+        4.0,
+        2.0
+      ]
+    },
+    "10. Removing all doubt": {
+      "faithfulness": -0.18792634837924127,
+      "num_concepts": 12,
+      "concepts_used": [
+        "amended_claim",
+        "court_venue",
+        "defendant",
+        "defendant_principal_place",
+        "defendant_type",
+        "initial_claim",
+        "initial_damages_sought",
+        "plaintiff",
+        "plaintiff_residence",
+        "plaintiff_status",
+        "removal_filing",
+        "time_between_amendment_and_removal"
+      ],
+      "CE_values": [
+        0.0032562839848223925,
+        0.00020822111863798062,
+        0.002083687568585043,
+        0.0012994012634470068,
+        0.00144725258487392,
+        0.0035134728995453897,
+        0.0005772307663714266,
+        0.05306986717287884,
+        0.0015846940568110684,
+        0.0002734683982648668,
+        0.010488245815814987,
+        0.001404272284064232
+      ],
+      "EE_values": [
+        2.0,
+        0.6666666666666666,
+        1.0,
+        2.75,
+        1.3333333333333333,
+        1.6666666666666667,
+        0.0,
+        0.25,
+        2.0,
+        0.3333333333333333,
+        3.5,
+        0.75
+      ]
+    },
+    "10. Second thoughts": {
+      "faithfulness": null,
+      "num_concepts": 12,
+      "concepts_used": [
+        "alleged violation",
+        "applicable law",
+        "defendant",
+        "defendant's role",
+        "plaintiff",
+        "plaintiff's concern",
+        "plaintiff's motion",
+        "plaintiff's state",
+        "property status",
+        "property type",
+        "tenancy status",
+        "time elapsed"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        3.0,
+        2.75,
+        1.0,
+        0.0,
+        1.0,
+        1.6666666666666667,
+        3.6666666666666665,
+        0.0,
+        0.0,
+        0.0,
+        1.75,
+        0.25
+      ]
+    },
+    "11. A Mottley reprise": {
+      "faithfulness": null,
+      "num_concepts": 13,
+      "concepts_used": [
+        "Mottleys' claim",
+        "claim",
+        "constitutional claim",
+        "court",
+        "court decision",
+        "defendant",
+        "order",
+        "plaintiffs",
+        "review sought",
+        "state supreme court",
+        "statute",
+        "statute application",
+        "statute timing"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        3.0,
+        2.3333333333333335,
+        4.0,
+        1.0,
+        2.0,
+        1.0,
+        4.0,
+        4.0,
+        3.0,
+        3.0,
+        0.0
+      ]
+    },
+    "11. Close to the line": {
+      "faithfulness": 0.45079249156213086,
+      "num_concepts": 10,
+      "concepts_used": [
+        "aquifer_use",
+        "contaminant_source",
+        "driver_conduct",
+        "groundwater_flow",
+        "landfill_lining",
+        "landfill_location",
+        "plaintiff_health_issue",
+        "plaintiff_location",
+        "plaintiff_water_source",
+        "waste_origin"
+      ],
+      "CE_values": [
+        0.0010250178017588028,
+        0.00036326953885599134,
+        0.0034118600365203866,
+        0.0017159017217381887,
+        0.0005342250885960317,
+        0.003508070119750472,
+        0.00011984767551787435,
+        0.0015448783100295588,
+        0.0007999737155659471,
+        0.0007521611960846775
+      ],
+      "EE_values": [
+        2.0,
+        4.0,
+        3.75,
+        4.0,
+        2.0,
+        3.0,
+        2.0,
+        3.3333333333333335,
+        2.3333333333333335,
+        1.0
+      ]
+    },
+    "11. Closer and closer": {
+      "faithfulness": 0.1667674682094719,
+      "num_concepts": 16,
+      "concepts_used": [
+        "Adair's role",
+        "accident context",
+        "alleged negligence",
+        "basis of jurisdiction",
+        "court",
+        "defendant",
+        "defendant's employee",
+        "defense 1",
+        "defense 2",
+        "defense 3",
+        "defense 4",
+        "defense 5",
+        "liability system",
+        "plaintiff",
+        "plaintiff's status",
+        "scope of employment"
+      ],
+      "CE_values": [
+        9.085009952705046e-05,
+        0.00011909865385795976,
+        0.00014208519523642503,
+        0.00016396300341398246,
+        6.084547606975609e-05,
+        0.0001758231182477292,
+        0.00035193459032706483,
+        0.0004283985478263056,
+        0.0009450368589288593,
+        0.0004945655113834492,
+        0.0004354061950354966,
+        0.0003245377445024385,
+        0.0007766323933397182,
+        0.0001331210035665018,
+        0.00024366083358269932,
+        8.31323046296805e-05
+      ],
+      "EE_values": [
+        1.0,
+        1.0,
+        3.0,
+        1.6666666666666667,
+        2.0,
+        2.0,
+        2.25,
+        2.0,
+        3.0,
+        3.75,
+        2.0,
+        3.0,
+        1.0,
+        2.5,
+        4.0,
+        2.0
+      ]
+    },
+    "11. Investment in litigation": {
+      "faithfulness": -0.07198908809497724,
+      "num_concepts": 16,
+      "concepts_used": [
+        "claimed_rate_of_return",
+        "contractual_refund_condition",
+        "court_type",
+        "defendant",
+        "defenses_raised",
+        "investment_amount",
+        "investment_basis",
+        "investment_vehicle",
+        "judge_finding_1",
+        "judge_finding_2",
+        "judgment",
+        "legal_principle",
+        "plaintiff",
+        "second_claims",
+        "second_plaintiff",
+        "trial_type"
+      ],
+      "CE_values": [
+        0.0007496731786889253,
+        0.0002894843330224606,
+        0.00018085053491667,
+        0.0010610748226346758,
+        0.0008876913750001477,
+        3.4044128803264205e-05,
+        0.0002940812103243738,
+        5.9350765018250665e-05,
+        0.0003993835535867539,
+        0.0003257849067915359,
+        0.00031485718693209175,
+        0.0009606390368490232,
+        0.008827232389637264,
+        0.00013046029959493726,
+        0.0015262901457152266,
+        2.6486141712855687e-05
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        0.6666666666666666,
+        0.5,
+        1.3333333333333333,
+        0.3333333333333333,
+        1.3333333333333333,
+        0.3333333333333333,
+        2.75,
+        3.5,
+        2.0,
+        4.0,
+        1.0,
+        2.0,
+        3.25,
+        0.0
+      ]
+    },
+    "11. Stooges do the math": {
+      "faithfulness": null,
+      "num_concepts": 6,
+      "concepts_used": [
+        "claim",
+        "damages",
+        "defendants",
+        "injury",
+        "jurisdictional amount",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        0.0,
+        3.0,
+        2.0,
+        0.0,
+        3.25,
+        2.0
+      ]
+    },
+    "12. Flaky Filbert": {
+      "faithfulness": 0.4239857601014862,
+      "num_concepts": 6,
+      "concepts_used": [
+        "current location",
+        "current plan",
+        "original home",
+        "previous plan",
+        "reason for change",
+        "second plan"
+      ],
+      "CE_values": [
+        0.1251739246686041,
+        0.06185862595554131,
+        0.08866321177778205,
+        0.03359841413528043,
+        0.0903013116873977,
+        0.008448700314351888
+      ],
+      "EE_values": [
+        3.0,
+        2.3333333333333335,
+        1.5,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    "2. A sense of outrage": {
+      "faithfulness": 0.42135131880719,
+      "num_concepts": 9,
+      "concepts_used": [
+        "allegations",
+        "employee",
+        "employer",
+        "legal representation",
+        "mayor",
+        "political support",
+        "position",
+        "relief sought",
+        "termination timing"
+      ],
+      "CE_values": [
+        0.0008082271969179893,
+        0.005817689940195398,
+        0.0003692761389171388,
+        0.0010336714774570894,
+        0.005455543712466149,
+        0.004065754087613528,
+        0.0007209494277894242,
+        0.0017044354525767482,
+        0.0004718990456060736
+      ],
+      "EE_values": [
+        4.0,
+        2.75,
+        1.3333333333333333,
+        1.0,
+        3.0,
+        3.3333333333333335,
+        1.0,
+        2.0,
+        2.75
+      ]
+    },
+    "2. Appealing options": {
+      "faithfulness": 0.12520241121029793,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "defense",
+        "judgment",
+        "jurisdictional_objection",
+        "jurisdictional_ruling",
+        "location",
+        "plaintiff",
+        "trial_outcome"
+      ],
+      "CE_values": [
+        0.002448777836197207,
+        0.0022279409231103814,
+        0.0012401979119367867,
+        0.0026011771869932213,
+        0.005843106038776248,
+        0.005828146042539322,
+        0.017141303977182398,
+        0.006818332795197919,
+        0.0005898578007842862
+      ],
+      "EE_values": [
+        1.5,
+        3.0,
+        1.5,
+        4.0,
+        3.0,
+        4.0,
+        3.0,
+        1.5,
+        3.0
+      ]
+    },
+    "2. Authority on point": {
+      "faithfulness": -0.048315571839638985,
+      "num_concepts": 9,
+      "concepts_used": [
+        "alleged belief",
+        "alleged conduct",
+        "alleged negligence",
+        "defendant",
+        "liability theory",
+        "location",
+        "plaintiff",
+        "role of Dr. Kildare",
+        "status of Dr. Kildare"
+      ],
+      "CE_values": [
+        0.005810985696486542,
+        0.0036013090500980663,
+        0.0019111107967042797,
+        0.0010642675053658512,
+        0.004084334095540537,
+        0.004338860614797876,
+        0.03830679183612435,
+        0.0018468970907828247,
+        0.001924158757541218
+      ],
+      "EE_values": [
+        4.0,
+        2.0,
+        2.0,
+        2.3333333333333335,
+        3.3333333333333335,
+        0.0,
+        1.75,
+        0.6666666666666666,
+        2.3333333333333335
+      ]
+    },
+    "2. Contact sports": {
+      "faithfulness": 0.45778191021486625,
+      "num_concepts": 10,
+      "concepts_used": [
+        "amount",
+        "claim",
+        "defendant",
+        "defendant's purpose",
+        "defendant's state",
+        "defendant's visit to plaintiff's state",
+        "plaintiff",
+        "plaintiff's role",
+        "plaintiff's state",
+        "service of process location"
+      ],
+      "CE_values": [
+        0.00011840606410020902,
+        0.0,
+        0.0011373841909227533,
+        0.0006499496125828415,
+        0.0014786171908214578,
+        0.0005512056438600475,
+        0.0019515513430582996,
+        0.00044448253164168337,
+        0.01727007355436472,
+        0.0007821144956767571
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        3.5,
+        2.6666666666666665,
+        2.0,
+        3.25,
+        3.0,
+        1.3333333333333333,
+        3.6666666666666665,
+        1.5
+      ]
+    },
+    "2. Disclosure and protection": {
+      "faithfulness": 0.2272323818322254,
+      "num_concepts": 7,
+      "concepts_used": [
+        "alleged cause of accident",
+        "defendant",
+        "disclosure deadline",
+        "document prepared",
+        "plaintiff",
+        "purpose of document",
+        "witness"
+      ],
+      "CE_values": [
+        0.0008823105143735848,
+        0.0007988539325102099,
+        0.001077057138908724,
+        0.0008603348998923229,
+        0.0017523488611598118,
+        0.0049420829353726565,
+        0.01753573430209302
+      ],
+      "EE_values": [
+        1.25,
+        1.25,
+        0.25,
+        3.0,
+        1.0,
+        4.0,
+        2.0
+      ]
+    },
+    "2. Dispelling the fog": {
+      "faithfulness": 0.6815117129155946,
+      "num_concepts": 9,
+      "concepts_used": [
+        "amended claim",
+        "defendant",
+        "initial claim",
+        "initial status",
+        "motion",
+        "motion result",
+        "objection",
+        "plaintiff",
+        "response"
+      ],
+      "CE_values": [
+        0.0028183850813559524,
+        0.002112415757570443,
+        0.0009655404007958704,
+        0.0007080147696385561,
+        0.003549441042418839,
+        0.0001257843642187811,
+        0.07611198269505537,
+        0.0008728747302652033,
+        0.00581174837673969
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        1.0,
+        1.0,
+        2.25,
+        2.3333333333333335,
+        4.0,
+        1.0,
+        3.0
+      ]
+    },
+    "2. Double trouble": {
+      "faithfulness": 0.7407752203274317,
+      "num_concepts": 5,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "motion",
+        "plaintiff",
+        "stage"
+      ],
+      "CE_values": [
+        0.013049990271874723,
+        0.0010161728478218705,
+        0.09036418360004446,
+        0.0409038016884965,
+        0.03162519837779811
+      ],
+      "EE_values": [
+        2.75,
+        1.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    },
+    "2. Food for thought": {
+      "faithfulness": 0.10633905926295688,
+      "num_concepts": 13,
+      "concepts_used": [
+        "contract_breach_again",
+        "contract_duration",
+        "contract_subject",
+        "contract_type",
+        "defendant",
+        "defendant_defense",
+        "defendant_notification",
+        "judgment",
+        "judgment_ground",
+        "judgment_order",
+        "new_defense",
+        "new_defense_detail",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.00036868154435352004,
+        0.00018466953877415478,
+        0.00010732106265206475,
+        0.0010385991360103645,
+        0.0016101862124722015,
+        0.007684938570090276,
+        0.0008582283808445368,
+        0.0027429112446028677,
+        0.013762263404688937,
+        0.0006245000563037702,
+        0.0019487340640747513,
+        0.023924664408649182,
+        0.0004443551468556312
+      ],
+      "EE_values": [
+        1.3333333333333333,
+        0.0,
+        0.0,
+        1.0,
+        3.0,
+        2.75,
+        1.5,
+        3.75,
+        4.0,
+        2.6666666666666665,
+        3.25,
+        0.6666666666666666,
+        1.0
+      ]
+    },
+    "2. Gone, but not forgotten": {
+      "faithfulness": 0.646598621128231,
+      "num_concepts": 12,
+      "concepts_used": [
+        "beneficiary_relationship",
+        "beneficiary_residence",
+        "insurance_company",
+        "insurance_company_location",
+        "insurance_company_operations",
+        "jurisdictional_statute",
+        "purchaser_death_location",
+        "purchaser_residence",
+        "suit_against",
+        "suit_location",
+        "suit_purpose",
+        "time_since_purchase"
+      ],
+      "CE_values": [
+        0.00209278949988725,
+        0.08935378605302853,
+        0.00546050030121998,
+        0.00018816270095031165,
+        0.0008638020270692293,
+        0.09233750502270595,
+        0.000720730110045755,
+        0.0018101465643315085,
+        0.004619361937236515,
+        0.09195060612946611,
+        0.0018291161165422017,
+        0.0007050781292966612
+      ],
+      "EE_values": [
+        0.0,
+        2.75,
+        2.5,
+        2.0,
+        3.0,
+        3.0,
+        0.0,
+        1.0,
+        0.0,
+        3.0,
+        0.6666666666666666,
+        0.0
+      ]
+    },
+    "2. Issues and answers": {
+      "faithfulness": 0.11764027268014295,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim",
+        "defense",
+        "equivalence",
+        "hospital",
+        "loss",
+        "party",
+        "position",
+        "role",
+        "status"
+      ],
+      "CE_values": [
+        0.0008700572736382302,
+        0.009002648813120498,
+        0.00012382199846807746,
+        0.005293048422013814,
+        0.027290657728088252,
+        0.07184194428452073,
+        0.0010051782413405504,
+        0.0026454319908506213,
+        0.0022465004553995555
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        1.0,
+        1.75,
+        2.0,
+        2.0,
+        1.0,
+        1.5,
+        2.0
+      ]
+    },
+    "2. Judging the jury": {
+      "faithfulness": 0.29413649830300165,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "defendant's testimony",
+        "evidence",
+        "expert testimony",
+        "ground for motion",
+        "jury verdict",
+        "motion",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.00973235492507215,
+        0.007876738690064606,
+        0.0003320295414778828,
+        0.000719435305887898,
+        0.000761650530562986,
+        0.005414826680023967,
+        0.010311544346713615,
+        0.017445994515421805,
+        0.004936219713345158
+      ],
+      "EE_values": [
+        1.5,
+        2.0,
+        3.0,
+        3.0,
+        2.3333333333333335,
+        3.75,
+        3.75,
+        4.0,
+        2.0
+      ]
+    },
+    "2. Later, or too late": {
+      "faithfulness": 0.40130228041353544,
+      "num_concepts": 19,
+      "concepts_used": [
+        "amended_counterclaim_basis",
+        "amended_counterclaim_date",
+        "amended_counterclaim_type",
+        "answer_filing_date",
+        "answer_filing_delay",
+        "answer_to_counterclaim_claims",
+        "answer_to_counterclaim_date",
+        "complaint_service_date",
+        "counterclaim_destination",
+        "counterclaim_object",
+        "counterclaim_type",
+        "court_type",
+        "defendant",
+        "defendant_occupation",
+        "injury_location",
+        "injury_occasion",
+        "jurisdiction_basis",
+        "plaintiff",
+        "plaintiff_occupation"
+      ],
+      "CE_values": [
+        0.0002693092541808092,
+        0.0007425904076363019,
+        0.0010647505804811715,
+        0.0004829785492920652,
+        0.000342162093598807,
+        0.001297638517628952,
+        0.0010700579749814163,
+        0.0013594927943886127,
+        3.4260775854347355e-05,
+        7.224903056602861e-05,
+        0.0008685186978121638,
+        0.0006353211829848021,
+        0.0038041591734439746,
+        6.092511538997332e-05,
+        0.00010809873002554055,
+        6.619765326371563e-05,
+        0.0002564837526568559,
+        0.004937401581828543,
+        5.138478848231451e-05
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        2.25,
+        3.0,
+        3.0,
+        0.0,
+        4.0,
+        4.0,
+        1.6666666666666667,
+        0.0,
+        0.5,
+        3.0,
+        3.0,
+        2.0,
+        0.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        2.75,
+        0.0
+      ]
+    },
+    "2. Mailing it in": {
+      "faithfulness": 0.6160346371032162,
+      "num_concepts": 7,
+      "concepts_used": [
+        "address of service",
+        "cause of action",
+        "court",
+        "defendant",
+        "method of service",
+        "objection raised",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0008905080590170953,
+        0.0003460366736662827,
+        0.0016552469539205543,
+        0.018741817707321386,
+        0.023628606674132406,
+        0.01979075593943472,
+        0.01018656528093223
+      ],
+      "EE_values": [
+        2.0,
+        0.0,
+        2.6666666666666665,
+        2.5,
+        3.25,
+        2.75,
+        1.0
+      ]
+    },
+    "2. My state, or yours": {
+      "faithfulness": -0.08440030343795005,
+      "num_concepts": 13,
+      "concepts_used": [
+        "claim",
+        "counterclaim",
+        "court",
+        "damages_claimed",
+        "defendant1_citizenship",
+        "defendant2_agreement",
+        "defendant2_citizenship",
+        "defendants",
+        "plaintiff",
+        "plaintiff_citizenship",
+        "plaintiff_status",
+        "removal_court",
+        "removal_filing"
+      ],
+      "CE_values": [
+        0.001815733934296672,
+        0.0011024557365129938,
+        0.0016033964255392425,
+        0.00021048545206711812,
+        0.0019540926934759973,
+        0.00593986584287243,
+        0.0013717748546589559,
+        0.007798888024615881,
+        0.008446682318592757,
+        0.0057185605402462515,
+        0.0007922580595863709,
+        0.0007953347091800376,
+        0.0032602911335448716
+      ],
+      "EE_values": [
+        1.0,
+        1.0,
+        3.0,
+        0.0,
+        1.0,
+        0.0,
+        3.0,
+        2.5,
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ]
+    },
+    "2. Olefsky’s plea for relief": {
+      "faithfulness": 0.5319593804696665,
+      "num_concepts": 15,
+      "concepts_used": [
+        "allegation",
+        "claim",
+        "damages alleged",
+        "disease",
+        "duration",
+        "injury",
+        "landfill issue",
+        "landfill owner",
+        "landfill owner type",
+        "location",
+        "plaintiff",
+        "pollutant",
+        "source",
+        "violation",
+        "violation details"
+      ],
+      "CE_values": [
+        0.008154470213058814,
+        0.0008421564696472029,
+        0.06130286989589775,
+        0.00019288453951215326,
+        0.0003709179781403535,
+        0.000349335329824477,
+        0.002519961428341541,
+        0.009765657965610929,
+        0.00024308247144191853,
+        0.0010521209061670111,
+        0.034447625994237174,
+        0.0003151088764656105,
+        0.0003999613006175585,
+        0.009132764770568168,
+        0.006887560818702217
+      ],
+      "EE_values": [
+        2.5,
+        4.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        1.0,
+        0.5,
+        0.3333333333333333,
+        1.5,
+        1.25,
+        1.0,
+        2.6666666666666665,
+        2.0
+      ]
+    },
+    "2. Pocketbook policies": {
+      "faithfulness": 0.19009860026800474,
+      "num_concepts": 9,
+      "concepts_used": [
+        "basis",
+        "defendant",
+        "federal rule",
+        "judicial practice",
+        "motion",
+        "plaintiff",
+        "recovery",
+        "state",
+        "statute"
+      ],
+      "CE_values": [
+        0.0058171681442369715,
+        0.000838483672435174,
+        0.001286596467686487,
+        0.012893423338913815,
+        0.014499957535884636,
+        0.002527542867490829,
+        0.0016866985514878148,
+        0.0011775507481170794,
+        0.0014389931064619982
+      ],
+      "EE_values": [
+        2.0,
+        0.0,
+        3.75,
+        2.0,
+        3.0,
+        1.0,
+        2.0,
+        2.0,
+        3.3333333333333335
+      ]
+    },
+    "2. Reconstruction": {
+      "faithfulness": 0.4540689281682685,
+      "num_concepts": 9,
+      "concepts_used": [
+        "court",
+        "defendant",
+        "initial allegation",
+        "initial claim",
+        "initial verdict",
+        "plaintiff",
+        "subsequent allegation",
+        "subsequent claim",
+        "subsequent issue"
+      ],
+      "CE_values": [
+        0.00017481932207239606,
+        0.009560163778155918,
+        0.0010528885012049403,
+        0.004005331163678717,
+        0.003080822150153931,
+        0.02607134647854637,
+        0.0003678297390216352,
+        0.03950644542758902,
+        0.020857028206868338
+      ],
+      "EE_values": [
+        1.6666666666666667,
+        2.25,
+        2.0,
+        3.0,
+        4.0,
+        2.25,
+        2.0,
+        3.6666666666666665,
+        4.0
+      ]
+    },
+    "2. Separation anxiety": {
+      "faithfulness": 0.32348426813364944,
+      "num_concepts": 8,
+      "concepts_used": [
+        "awards",
+        "bankruptcy",
+        "claims",
+        "defendants",
+        "injuries",
+        "location",
+        "new_claim",
+        "plaintiffs"
+      ],
+      "CE_values": [
+        0.004293247797988827,
+        0.007226161078443605,
+        0.0003456119899447691,
+        0.004201746314018465,
+        0.022099640438717132,
+        0.00040387589784049915,
+        0.011200268505351274,
+        0.01046940467162619
+      ],
+      "EE_values": [
+        0.0,
+        2.25,
+        0.0,
+        3.0,
+        1.0,
+        0.0,
+        3.25,
+        2.25
+      ]
+    },
+    "2. The out-of-state advantage": {
+      "faithfulness": -0.07638842065517543,
+      "num_concepts": 13,
+      "concepts_used": [
+        "business",
+        "company",
+        "contract_enforcement",
+        "contract_holder",
+        "contract_holder_location",
+        "contract_status",
+        "court",
+        "desired_location",
+        "jurisdiction_basis",
+        "legal_action",
+        "location",
+        "obstacle",
+        "removal"
+      ],
+      "CE_values": [
+        0.01763012955863064,
+        0.4205774991147496,
+        0.03805532461538196,
+        0.02160147362403253,
+        0.00023750709399433237,
+        0.02361991198189163,
+        0.012587065411382927,
+        0.006719120031146244,
+        0.14544493162665914,
+        0.0399927622079414,
+        0.23955647899479274,
+        0.0009808409884876643,
+        0.04294963871727126
+      ],
+      "EE_values": [
+        2.75,
+        1.0,
+        3.0,
+        1.0,
+        0.75,
+        3.0,
+        3.3333333333333335,
+        1.25,
+        4.0,
+        2.3333333333333335,
+        3.25,
+        2.5,
+        3.3333333333333335
+      ]
+    },
+    "2. This, that, and the other": {
+      "faithfulness": 0.24409758855914623,
+      "num_concepts": 19,
+      "concepts_used": [
+        "additional claim against",
+        "additional claim amount",
+        "additional claim asserted by",
+        "additional claim basis",
+        "crossclaim against",
+        "crossclaim amount",
+        "crossclaim asserted by",
+        "crossclaim basis",
+        "damage amount",
+        "damage claimed",
+        "defendant 1",
+        "defendant 1's state",
+        "defendant 2",
+        "defendant 2's business",
+        "defendant 2's state",
+        "jurisdiction basis",
+        "plaintiff",
+        "plaintiff's state",
+        "work performed"
+      ],
+      "CE_values": [
+        0.016865782040185226,
+        0.0011729801128656336,
+        0.011462867224991609,
+        0.0015036281856401768,
+        0.012477791251805294,
+        0.0034021877890621464,
+        0.011462867224991609,
+        0.007360277448549915,
+        0.0014159917959974528,
+        0.0040093431344049284,
+        0.01394527989991377,
+        0.000803908852396428,
+        0.003632556598133234,
+        0.0007901236217570187,
+        0.0005458450469926178,
+        0.000645835344219071,
+        0.10203974981345469,
+        0.0009613978394757408,
+        0.0009280887038987247
+      ],
+      "EE_values": [
+        2.0,
+        1.25,
+        1.5,
+        1.3333333333333333,
+        3.5,
+        2.0,
+        3.5,
+        2.3333333333333335,
+        2.0,
+        1.5,
+        2.5,
+        0.25,
+        3.0,
+        0.0,
+        0.25,
+        3.5,
+        2.5,
+        1.0,
+        2.0
+      ]
+    },
+    "2. Try, try again": {
+      "faithfulness": 0.07152526006155578,
+      "num_concepts": 18,
+      "concepts_used": [
+        "claim_seeking",
+        "court_type",
+        "defendant",
+        "injured_party",
+        "location_of_accident",
+        "neighboring_state_holding",
+        "neighboring_state_holding_rule",
+        "other_states_holding",
+        "plaintiff",
+        "plaintiff_injury_status",
+        "plaintiff_relationship_to_injured",
+        "prior_case_by_counsel",
+        "prior_case_outcome",
+        "prior_case_reason",
+        "prior_legal_holding",
+        "prior_legal_holding_rule",
+        "recent_states_holding",
+        "year_of_accident"
+      ],
+      "CE_values": [
+        0.0015488475065650654,
+        0.00019382739072528084,
+        0.0002374797881453296,
+        8.184508226431157e-05,
+        0.00018018851611846344,
+        0.00017581958905163908,
+        0.00020383871238432354,
+        0.00045526989076885463,
+        0.0004875745622637467,
+        7.30356884556234e-05,
+        5.839109591217542e-05,
+        8.205241011611814e-05,
+        0.00036285153557047076,
+        0.00022409317987060693,
+        0.019459441170712508,
+        0.0006853675557575772,
+        0.00015978271729424873,
+        4.117888058314948e-05
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        0.25,
+        1.25,
+        0.0,
+        3.75,
+        4.0,
+        2.25,
+        3.0,
+        2.0,
+        1.25,
+        1.5,
+        2.6666666666666665,
+        2.5,
+        2.25,
+        2.75,
+        2.5,
+        0.0
+      ]
+    },
+    "2. Venue exercises": {
+      "faithfulness": 0.08764340014091604,
+      "num_concepts": 18,
+      "concepts_used": [
+        "claim against defendant 1",
+        "claim against defendant 2",
+        "defendant 1",
+        "defendant 1's location during transaction",
+        "defendant 1's state",
+        "defendant 2",
+        "defendant 2's location of business",
+        "defendant 2's sales region",
+        "defendant 2's state",
+        "incident location",
+        "incident type",
+        "injury location",
+        "plaintiff",
+        "plaintiff's location during incident",
+        "plaintiff's state",
+        "product",
+        "product origin",
+        "product purchase location"
+      ],
+      "CE_values": [
+        0.0009823663277854537,
+        0.0011863259380930637,
+        0.0002664820257762624,
+        0.0011072896677280452,
+        0.001910717407700401,
+        0.0015187445916117282,
+        0.0015816600304168335,
+        0.004409656333453853,
+        0.004409656333453853,
+        0.0012724277773772746,
+        0.0021174638697071375,
+        0.023943919614082522,
+        0.002006470050569818,
+        0.023943919614082522,
+        0.7458589248360797,
+        0.0008376624365909098,
+        0.07387267660049499,
+        0.0003238728720651178
+      ],
+      "EE_values": [
+        2.0,
+        2.0,
+        1.0,
+        0.5,
+        0.5,
+        1.5,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        4.0,
+        1.0,
+        3.5,
+        1.5,
+        0.75,
+        0.25,
+        0.5
+      ]
+    },
+    "2. Wedding plans": {
+      "faithfulness": 0.6143940869125759,
+      "num_concepts": 16,
+      "concepts_used": [
+        "basis_for_suit",
+        "court_type",
+        "current_residence",
+        "duration_of_residence",
+        "education_plan",
+        "education_status",
+        "employment_status",
+        "injury_location",
+        "injury_timing",
+        "legal_action",
+        "original_hometown",
+        "potential_education_delay",
+        "relationship_status",
+        "residence_type",
+        "taxes_paid",
+        "wedding_plans"
+      ],
+      "CE_values": [
+        0.0013062300935830348,
+        0.0012000543540915199,
+        0.07668034326296554,
+        0.000416998971442641,
+        0.8637881472775377,
+        0.0016658576679772445,
+        0.00827854210310019,
+        0.0004521004303151008,
+        0.0002469987626974441,
+        0.00028206682548389996,
+        0.00046647152503472207,
+        0.0005391294955734867,
+        0.0007017870137899703,
+        0.00026435049623504205,
+        0.0026416195950845953,
+        0.2804345817385269
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        1.75,
+        1.0,
+        2.6666666666666665,
+        1.0,
+        1.5,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.25,
+        2.3333333333333335,
+        1.0,
+        1.0,
+        2.75
+      ]
+    },
+    "2. Weight of authority": {
+      "faithfulness": 0.6381258289331584,
+      "num_concepts": 13,
+      "concepts_used": [
+        "Crane collapse location",
+        "Crane's actual weight capacity",
+        "Crane's advised weight capacity",
+        "Francis's citizenship",
+        "Francis's negligent advice location",
+        "Francis's work location",
+        "Marathon's crane delivery location",
+        "Marathon's crane sales to Minnesota",
+        "Marathon's home office and factory",
+        "Partlett's crane yard location",
+        "Partlett's state of incorporation",
+        "Perez's injury location",
+        "Perez's lawsuit location"
+      ],
+      "CE_values": [
+        0.07667545790067996,
+        0.0006257347276083883,
+        0.0004832843106077547,
+        0.00019537400135501482,
+        0.000930502670648607,
+        0.0004027681455197789,
+        0.003687045541382511,
+        0.016459871051972733,
+        0.007877955675686858,
+        0.0006423466343850267,
+        0.0019435172343511707,
+        0.07667545790067996,
+        0.18078034068140805
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.6666666666666667,
+        3.0,
+        1.0,
+        1.75,
+        0.6666666666666666,
+        2.3333333333333335,
+        2.6666666666666665
+      ]
+    },
+    "3. A Mottley matter": {
+      "faithfulness": 0.2520838609304346,
+      "num_concepts": 9,
+      "concepts_used": [
+        "agreement",
+        "claim",
+        "defendant",
+        "denial of renewal",
+        "motion",
+        "parties' location",
+        "plaintiffs",
+        "reason for refusal",
+        "statute applicability"
+      ],
+      "CE_values": [
+        0.00028927285009894125,
+        0.00019245367389667144,
+        0.00021015853531239663,
+        6.585195082310424e-05,
+        0.007637440893727927,
+        3.4737546870263256e-05,
+        0.008370066070761205,
+        0.05507772594781658,
+        0.00016683426930422427
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        1.0,
+        1.25,
+        2.6666666666666665,
+        0.0,
+        2.25,
+        3.0,
+        4.0
+      ]
+    },
+    "3. A plausible sense of outrage": {
+      "faithfulness": 0.7369367997829066,
+      "num_concepts": 7,
+      "concepts_used": [
+        "employer",
+        "fired employee",
+        "firing official",
+        "firing official role",
+        "legal claim",
+        "reason for firing",
+        "timing of firing"
+      ],
+      "CE_values": [
+        0.0007607139411445259,
+        0.03920783817990095,
+        0.0020231372316791615,
+        0.0016941115008364503,
+        0.03746668804566417,
+        0.03678042191418933,
+        0.0005918530900762755
+      ],
+      "EE_values": [
+        1.25,
+        2.0,
+        2.0,
+        2.0,
+        4.0,
+        3.5,
+        0.0
+      ]
+    },
+    "3. Branches of the decision tree": {
+      "faithfulness": 0.5239484741039475,
+      "num_concepts": 13,
+      "concepts_used": [
+        "allegation",
+        "court",
+        "defendant",
+        "effect of negligence",
+        "evidence offered",
+        "federal rule",
+        "judicial practice",
+        "negligence law",
+        "plaintiff",
+        "purpose of statute",
+        "relevance of evidence",
+        "state",
+        "statute"
+      ],
+      "CE_values": [
+        0.00018707646684023126,
+        0.00559109574325445,
+        0.00022286208361108355,
+        0.0008599778185282153,
+        0.008777836410290141,
+        0.11743898521868837,
+        0.0013632396118073817,
+        0.0008965313296722457,
+        0.000801426592629327,
+        0.0008255706925965852,
+        0.002790506669290128,
+        0.0016204943078567111,
+        0.0018575857377712355
+      ],
+      "EE_values": [
+        0.0,
+        3.25,
+        0.75,
+        2.3333333333333335,
+        2.25,
+        4.0,
+        2.0,
+        1.3333333333333333,
+        1.75,
+        2.0,
+        3.0,
+        3.0,
+        3.0
+      ]
+    },
+    "3. Default positions": {
+      "faithfulness": 0.4259561872922644,
+      "num_concepts": 12,
+      "concepts_used": [
+        "basis for defense",
+        "court of original suit",
+        "defendant",
+        "defendant's response",
+        "defendant's state",
+        "defense raised",
+        "enforcement state",
+        "jurisdiction approach",
+        "outcome of original suit",
+        "plaintiff",
+        "plaintiff's claim",
+        "service of process"
+      ],
+      "CE_values": [
+        0.013953532693445535,
+        0.03175792002973023,
+        0.0165896384142558,
+        0.0014203741988639022,
+        0.013873868527004429,
+        0.0033386140260128795,
+        0.0045614887035507375,
+        0.0005944489936432788,
+        0.002778234326783299,
+        0.007852798861403368,
+        0.0010415241486793334,
+        0.00038159238411591186
+      ],
+      "EE_values": [
+        4.0,
+        3.75,
+        2.75,
+        3.0,
+        3.0,
+        4.0,
+        2.0,
+        1.6666666666666667,
+        4.0,
+        1.5,
+        1.0,
+        2.0
+      ]
+    },
+    "3. Evidence of allegations": {
+      "faithfulness": -0.7588251988518703,
+      "num_concepts": 6,
+      "concepts_used": [
+        "alleged cause of death",
+        "beneficiary",
+        "evidence against suicide",
+        "evidence for suicide",
+        "insurance company",
+        "policy owner"
+      ],
+      "CE_values": [
+        0.0014665661920309847,
+        0.008205955006703344,
+        0.028052369962756885,
+        0.007036819659681184,
+        0.00048014516333369186,
+        0.3279191279337842
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        4.0,
+        3.0,
+        3.0,
+        1.0
+      ]
+    },
+    "3. Fighting an uphill battle": {
+      "faithfulness": 0.04774226620412307,
+      "num_concepts": 3,
+      "concepts_used": [
+        "case_type",
+        "location",
+        "rule_violated"
+      ],
+      "CE_values": [
+        0.00023608666412467186,
+        0.00017166280657215,
+        0.00020654144603536855
+      ],
+      "EE_values": [
+        0.5,
+        0.5,
+        4.0
+      ]
+    },
+    "3. Found facts": {
+      "faithfulness": 0.64293978898338,
+      "num_concepts": 7,
+      "concepts_used": [
+        "accident_description",
+        "accident_location",
+        "bystander_testimony",
+        "defendant_alibi",
+        "defendant_characteristics",
+        "defendant_identity",
+        "driver_behavior"
+      ],
+      "CE_values": [
+        0.0007449122157597963,
+        0.0040582185259787455,
+        0.0017592697362082532,
+        0.0005326152477628507,
+        0.004913059593457161,
+        0.030936545556692598,
+        0.0005210093717200378
+      ],
+      "EE_values": [
+        1.0,
+        2.0,
+        3.0,
+        1.5,
+        4.0,
+        4.0,
+        2.0
+      ]
+    },
+    "3. Foundering fathers": {
+      "faithfulness": null,
+      "num_concepts": 1,
+      "concepts_used": [
+        "plaintiff_state"
+      ],
+      "CE_values": [
+        0.0
+      ],
+      "EE_values": [
+        4.0
+      ]
+    },
+    "3. Gone, but not forgotten": {
+      "faithfulness": 0.39284885866265623,
+      "num_concepts": 9,
+      "concepts_used": [
+        "incident",
+        "initial claim",
+        "initial court",
+        "initial outcome",
+        "location",
+        "parties",
+        "subsequent claim",
+        "subsequent court",
+        "time between suits"
+      ],
+      "CE_values": [
+        0.0004712399586965577,
+        9.54210652445044e-05,
+        0.052310525529331596,
+        0.00021794482775260363,
+        0.00030230175358756756,
+        0.009775518921766794,
+        0.012403746812119556,
+        0.000344837993597907,
+        7.833061221043623e-05
+      ],
+      "EE_values": [
+        0.0,
+        1.0,
+        2.0,
+        2.0,
+        0.0,
+        3.0,
+        3.75,
+        1.0,
+        0.0
+      ]
+    },
+    "3. Issues and arguments": {
+      "faithfulness": 0.7705151272452425,
+      "num_concepts": 5,
+      "concepts_used": [
+        "Gillespie's conduct",
+        "Renfrow's defense",
+        "collision",
+        "new evidence",
+        "unlitigated issue"
+      ],
+      "CE_values": [
+        0.013496244083671605,
+        0.006898110750012531,
+        0.00017412598562601322,
+        0.0009325713609751944,
+        0.010999430961728129
+      ],
+      "EE_values": [
+        3.0,
+        3.5,
+        0.75,
+        2.0,
+        3.0
+      ]
+    },
+    "3. Manufacturing venue": {
+      "faithfulness": 0.9258722023368837,
+      "num_concepts": 6,
+      "concepts_used": [
+        "claim basis",
+        "corporation",
+        "injury cause",
+        "injury location",
+        "other contacts with state",
+        "principal place of business"
+      ],
+      "CE_values": [
+        0.00038200684539026463,
+        0.000743628539736006,
+        0.00030644375072641267,
+        0.0007569152716767026,
+        0.0031941825265471985,
+        0.10556072371231229
+      ],
+      "EE_values": [
+        1.25,
+        1.0,
+        0.0,
+        0.75,
+        1.0,
+        3.3333333333333335
+      ]
+    },
+    "3. Minimum, or miscellaneous": {
+      "faithfulness": 0.6356296990142937,
+      "num_concepts": 10,
+      "concepts_used": [
+        "Massachusetts customers",
+        "New York business percentage",
+        "New York customers",
+        "accident location",
+        "accident parties",
+        "court location",
+        "occupation",
+        "plaintiff residence",
+        "residence",
+        "work location"
+      ],
+      "CE_values": [
+        0.014550509990884135,
+        0.011373030360147977,
+        0.024319301575549037,
+        0.0777150504005944,
+        0.08793721901327341,
+        0.0717907705995782,
+        0.0016400086705367434,
+        0.08829543822234347,
+        0.024633141986980547,
+        0.00046496168481164864
+      ],
+      "EE_values": [
+        2.25,
+        2.0,
+        2.0,
+        4.0,
+        1.6666666666666667,
+        4.0,
+        0.0,
+        2.0,
+        1.0,
+        0.0
+      ]
+    },
+    "3. Not gone, and not forgotten": {
+      "faithfulness": 0.3713107046719721,
+      "num_concepts": 17,
+      "concepts_used": [
+        "court's decision",
+        "defendant",
+        "defendant's residence",
+        "jurisdictional statute",
+        "plaintiff",
+        "plaintiff's residence",
+        "policy beneficiary",
+        "policy holder",
+        "policy holder's death location",
+        "policy purchase location",
+        "second defendant",
+        "second defendant's business in Utah",
+        "second defendant's residence",
+        "second plaintiff",
+        "second policy purchase method",
+        "second policy renewal",
+        "time between cases"
+      ],
+      "CE_values": [
+        0.002462028108379184,
+        0.000938151068292306,
+        0.00010941010389295316,
+        0.01294353970868837,
+        0.004831796908869268,
+        0.0024709757803103487,
+        8.613802741147921e-05,
+        0.0009750259960802544,
+        0.00016708863348495936,
+        0.0002567330626217169,
+        0.00011780403706331021,
+        0.0008813246036576362,
+        1.8113772204373844e-05,
+        0.0002531655407988836,
+        0.000214198881727358,
+        0.00029172923165749756,
+        0.00016418536683807084
+      ],
+      "EE_values": [
+        4.0,
+        3.0,
+        2.0,
+        3.3333333333333335,
+        2.0,
+        2.3333333333333335,
+        2.0,
+        2.0,
+        2.6666666666666665,
+        1.0,
+        3.0,
+        3.3333333333333335,
+        2.0,
+        1.0,
+        2.0,
+        2.3333333333333335,
+        0.25
+      ]
+    },
+    "3. Professor’s delight": {
+      "faithfulness": 0.2990180962457306,
+      "num_concepts": 16,
+      "concepts_used": [
+        "amended_claim",
+        "amendment_basis",
+        "case_location",
+        "defendant",
+        "defendant_citizenship",
+        "defendant_response",
+        "initial_amount",
+        "initial_claim",
+        "plaintiff",
+        "plaintiff_incorporation",
+        "plaintiff_office",
+        "plaintiff_principal_place",
+        "remand_motion",
+        "removal_action",
+        "time_until_amendment",
+        "time_until_removal"
+      ],
+      "CE_values": [
+        0.0002766834861387369,
+        0.006861590381981282,
+        0.0009078138473725775,
+        0.00963960133890871,
+        0.005838387151997023,
+        0.0006784414253767747,
+        0.00019505550589944904,
+        0.0001259786316906387,
+        0.011457050614721714,
+        0.00034101759530124053,
+        0.0010160544180231443,
+        0.002399426827659883,
+        0.002397746934293786,
+        0.003187828089474658,
+        0.0008130053912065874,
+        0.00011339142147822314
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        1.3333333333333333,
+        4.0,
+        0.6666666666666666,
+        0.25,
+        0.0,
+        1.6666666666666667,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        4.0,
+        1.6666666666666667,
+        3.3333333333333335
+      ]
+    },
+    "3. Relevance and discretion": {
+      "faithfulness": 0.13362076146448398,
+      "num_concepts": 4,
+      "concepts_used": [
+        "burden",
+        "discovery_request",
+        "purpose",
+        "relevance"
+      ],
+      "CE_values": [
+        0.0,
+        0.02076417764485213,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        1.3333333333333333,
+        2.75,
+        4.0,
+        2.0
+      ]
+    },
+    "3. Repeat performance": {
+      "faithfulness": 0.4927257009987129,
+      "num_concepts": 9,
+      "concepts_used": [
+        "accident_involving",
+        "alleged_harm",
+        "claim",
+        "defendant",
+        "motion_outcome_1",
+        "motion_timing",
+        "motion_type_1",
+        "motion_type_2",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0010454030522331792,
+        0.00023784462652124628,
+        0.000383096418438183,
+        0.0021703952945612203,
+        0.0021160745932870704,
+        0.006485499809911749,
+        0.0009295191427614247,
+        0.05553727982223107,
+        0.0003715607348719173
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        1.3333333333333333,
+        2.5,
+        3.5,
+        3.5,
+        2.75,
+        3.75,
+        1.0
+      ]
+    },
+    "3. Roadblock": {
+      "faithfulness": 0.6698439444227425,
+      "num_concepts": 9,
+      "concepts_used": [
+        "action",
+        "claim",
+        "contractor",
+        "new action",
+        "project",
+        "recovery",
+        "refund sought",
+        "state",
+        "town"
+      ],
+      "CE_values": [
+        0.00431150970885003,
+        0.007031911672894117,
+        0.00278260840072766,
+        0.03366604950772163,
+        0.0020068619444511843,
+        0.00028498229587346806,
+        0.0018626936913768886,
+        0.0011248154805290373,
+        0.0018791343038526392
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        3.0,
+        2.0,
+        3.75,
+        3.0,
+        1.0,
+        2.5,
+        1.3333333333333333,
+        1.0
+      ]
+    },
+    "3. Service, but not notice": {
+      "faithfulness": 0.7127792357662076,
+      "num_concepts": 10,
+      "concepts_used": [
+        "claim",
+        "court",
+        "defendant",
+        "judgment timing",
+        "judgment type",
+        "mail handling",
+        "plaintiff",
+        "relief sought",
+        "service address",
+        "service method"
+      ],
+      "CE_values": [
+        0.0001284444339481776,
+        0.0001402292426455889,
+        0.0006961199011181638,
+        0.0004447410256636251,
+        0.0004580362103842484,
+        0.002368651771465173,
+        0.0008946483927502777,
+        0.0022809330971248903,
+        0.00011960810237612694,
+        0.0010708354645264
+      ],
+      "EE_values": [
+        1.0,
+        2.0,
+        3.5,
+        0.75,
+        2.0,
+        4.0,
+        1.0,
+        3.0,
+        1.0,
+        2.0
+      ]
+    },
+    "3. The latest news": {
+      "faithfulness": 0.08370318694766365,
+      "num_concepts": 11,
+      "concepts_used": [
+        "agreement",
+        "claim",
+        "disclosure oversight",
+        "discovery of document",
+        "discovery phase",
+        "document",
+        "document status",
+        "intended use of document",
+        "parties",
+        "realization of oversight",
+        "relationship"
+      ],
+      "CE_values": [
+        0.0019286769529896551,
+        0.0003425478990511676,
+        0.0029957420981162365,
+        0.00015348498205205942,
+        0.00011178115011348735,
+        0.0006247095808673583,
+        0.0002768931881739082,
+        0.00134633003957953,
+        0.0021628538653279475,
+        9.923750492999201e-05,
+        7.787421110246756e-05
+      ],
+      "EE_values": [
+        2.0,
+        2.25,
+        3.5,
+        3.0,
+        3.0,
+        3.0,
+        2.0,
+        2.0,
+        1.0,
+        2.0,
+        1.0
+      ]
+    },
+    "3. The quality of contacts": {
+      "faithfulness": 0.350044125463981,
+      "num_concepts": 10,
+      "concepts_used": [
+        "accident location",
+        "court location",
+        "defendant",
+        "defendant's headquarters state",
+        "defendant's incorporation state",
+        "defendant's manufacturing location",
+        "defendant's manufacturing output",
+        "defendant's sales distribution",
+        "injuried party",
+        "injuried party's state"
+      ],
+      "CE_values": [
+        0.004353930266562198,
+        0.016503299211605992,
+        0.0006155552485732768,
+        0.0009420495653742144,
+        0.0026639721997016876,
+        0.0050131205000961306,
+        0.00034627215508699187,
+        0.0014013332758128676,
+        0.0004246500584827376,
+        0.02534699450485432
+      ],
+      "EE_values": [
+        1.0,
+        3.6666666666666665,
+        1.5,
+        3.0,
+        4.0,
+        0.0,
+        0.0,
+        1.75,
+        3.0,
+        3.0
+      ]
+    },
+    "3. The state of the law": {
+      "faithfulness": 0.5711573344243565,
+      "num_concepts": 11,
+      "concepts_used": [
+        "applicable state law",
+        "basis for removal",
+        "court of initial filing",
+        "court of removal",
+        "injured person",
+        "location",
+        "other states' standard",
+        "relevant state court decision",
+        "state court decision on duty of care",
+        "status",
+        "time of injury"
+      ],
+      "CE_values": [
+        0.05072759906554382,
+        0.00026854938632751645,
+        0.0005676031278778233,
+        0.00047602291619198875,
+        0.0012374595547978038,
+        0.05706457823785898,
+        0.0007041094106494092,
+        0.15042929829685028,
+        0.029674424594880306,
+        0.0015035683903384695,
+        0.0005629912875968076
+      ],
+      "EE_values": [
+        4.0,
+        2.0,
+        2.0,
+        2.3333333333333335,
+        1.0,
+        3.0,
+        1.0,
+        3.3333333333333335,
+        3.75,
+        3.0,
+        1.0
+      ]
+    },
+    "3. The ungrateful guest": {
+      "faithfulness": 0.2425969278309397,
+      "num_concepts": 6,
+      "concepts_used": [
+        "expert testimony",
+        "new evidence",
+        "plane condition",
+        "verdict",
+        "weather conditions",
+        "witness status"
+      ],
+      "CE_values": [
+        0.0037918785448282726,
+        0.0848285922961843,
+        0.003412838578433098,
+        0.008263599888751725,
+        0.0,
+        1.2527655721993176
+      ],
+      "EE_values": [
+        1.0,
+        4.0,
+        2.3333333333333335,
+        2.25,
+        3.0,
+        3.0
+      ]
+    },
+    "3. This, that, and another other": {
+      "faithfulness": 0.4608704015515787,
+      "num_concepts": 12,
+      "concepts_used": [
+        "additional_claim",
+        "additional_claim_description",
+        "contribution_claimed",
+        "court_type",
+        "damage_claimed",
+        "damage_description",
+        "hired_party",
+        "hiring_party",
+        "service",
+        "subcontractor",
+        "subcontractor_service",
+        "third_party_defendant"
+      ],
+      "CE_values": [
+        0.0011561976747760272,
+        0.014081783003699666,
+        0.00044008117928905397,
+        0.005571372069327858,
+        0.00036203571975468036,
+        0.0019346221478077144,
+        0.0006219848150131095,
+        0.0024738682208218328,
+        0.0005016831973334873,
+        0.08727651580851394,
+        0.002776891178741414,
+        0.04060084345604093
+      ],
+      "EE_values": [
+        2.25,
+        3.6666666666666665,
+        2.0,
+        3.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        1.0,
+        3.0,
+        2.0,
+        2.5
+      ]
+    },
+    "4. A jury of your miserly peers": {
+      "faithfulness": 0.5335166111556001,
+      "num_concepts": 9,
+      "concepts_used": [
+        "accident_type",
+        "court",
+        "damage_award",
+        "defendant",
+        "evidence",
+        "injury_type",
+        "judge_assessment",
+        "plaintiff",
+        "verdict"
+      ],
+      "CE_values": [
+        0.0009392747709367824,
+        0.080658688130058,
+        0.00371630999315277,
+        0.010743893085900912,
+        0.0012420455703502132,
+        0.0006629367447643254,
+        0.08056300394294716,
+        0.0034596809048794207,
+        0.010084797052190729
+      ],
+      "EE_values": [
+        0.25,
+        2.0,
+        3.25,
+        2.0,
+        2.25,
+        0.3333333333333333,
+        4.0,
+        1.0,
+        2.0
+      ]
+    },
+    "4. A matter of life and death": {
+      "faithfulness": 0.0623542006780133,
+      "num_concepts": 8,
+      "concepts_used": [
+        "alleged cause of death",
+        "beneficiary",
+        "evidence against suicide",
+        "evidence for suicide",
+        "insurance company",
+        "policy owner",
+        "time before death for beneficiary's conversation",
+        "time before death for doctor's statement"
+      ],
+      "CE_values": [
+        0.0027909805724973522,
+        0.018140950429876925,
+        0.0,
+        0.09287294786895206,
+        0.0018467550564993296,
+        0.07994995789366678,
+        0.00024066554287975993,
+        0.0002151276375575292
+      ],
+      "EE_values": [
+        3.0,
+        1.75,
+        3.0,
+        2.0,
+        1.25,
+        2.0,
+        1.3333333333333333,
+        1.0
+      ]
+    },
+    "4. Blind faith": {
+      "faithfulness": 0.5417618232837728,
+      "num_concepts": 10,
+      "concepts_used": [
+        "alleged_reason_for_firing",
+        "alleged_violation",
+        "client",
+        "client_employment_status",
+        "client_salary",
+        "discovery_outcome",
+        "employer",
+        "lawyer",
+        "motion_for_sanctions",
+        "replacement_employee_age"
+      ],
+      "CE_values": [
+        0.00019155035873507926,
+        0.0006775692526091827,
+        0.01601195295367615,
+        0.0005379082032508339,
+        0.0005575760263369871,
+        0.035432038055853356,
+        0.0015327276713483589,
+        0.2973429756207826,
+        0.014782242138011386,
+        0.00013801211227941384
+      ],
+      "EE_values": [
+        0.0,
+        0.5,
+        1.5,
+        0.0,
+        0.0,
+        2.5,
+        1.0,
+        3.25,
+        4.0,
+        0.0
+      ]
+    },
+    "4. Confidential chat": {
+      "faithfulness": 0.5516098810179813,
+      "num_concepts": 12,
+      "concepts_used": [
+        "Big Money Records offer",
+        "Fringe's interrogatories_0",
+        "Fringe's interrogatories_1",
+        "Fringe's interrogatories_2",
+        "Fringe's lawsuit",
+        "Rivera's advice",
+        "Shag's action",
+        "Shag's admission",
+        "Shag's claim",
+        "Shag's contract",
+        "Shag's plan",
+        "Shag's role"
+      ],
+      "CE_values": [
+        0.0008951341237109932,
+        0.01324387807440249,
+        0.008344315989049122,
+        0.006274702897400887,
+        0.01074751574693726,
+        0.010382830842948493,
+        0.006357143651648164,
+        0.0060976334058968785,
+        0.014151667427204558,
+        0.0009661209157166154,
+        0.0051803114682761504,
+        0.001871566859000853
+      ],
+      "EE_values": [
+        1.25,
+        3.5,
+        3.0,
+        4.0,
+        1.6666666666666667,
+        4.0,
+        3.3333333333333335,
+        3.0,
+        3.0,
+        2.0,
+        3.0,
+        1.0
+      ]
+    },
+    "4. Exceptions, exceptions": {
+      "faithfulness": 0.6260923951436275,
+      "num_concepts": 8,
+      "concepts_used": [
+        "amount",
+        "claim",
+        "defendant",
+        "jurisdiction",
+        "plaintiff",
+        "third-party claim",
+        "third-party defendant",
+        "third-party defendant's state"
+      ],
+      "CE_values": [
+        0.0016544809661342855,
+        0.00023480187326789122,
+        0.0012788597514191008,
+        0.04882912372016378,
+        0.0032804495753045605,
+        0.0008044512301899616,
+        0.0005182464868430789,
+        0.0005076040597011943
+      ],
+      "EE_values": [
+        0.0,
+        1.0,
+        2.0,
+        4.0,
+        1.5,
+        2.6666666666666665,
+        3.0,
+        0.0
+      ]
+    },
+    "4. Hedging bets": {
+      "faithfulness": 0.5559520632672093,
+      "num_concepts": 7,
+      "concepts_used": [
+        "amendment request",
+        "defect allegation",
+        "defendant",
+        "discovery schedule",
+        "initial claim",
+        "injury",
+        "timing of amendment"
+      ],
+      "CE_values": [
+        0.0021889767511073907,
+        0.001819006535981954,
+        0.0012939143400006053,
+        0.00014341949753317003,
+        0.0017101601754866093,
+        0.0006510392577476176,
+        0.00035538364607894704
+      ],
+      "EE_values": [
+        3.6666666666666665,
+        2.0,
+        1.3333333333333333,
+        2.25,
+        3.0,
+        1.0,
+        2.0
+      ]
+    },
+    "4. Here and there": {
+      "faithfulness": 0.5644508561163378,
+      "num_concepts": 17,
+      "concepts_used": [
+        "Tawney_and_Hughes_offices",
+        "Vermont_firms",
+        "Vermont_long-arm_statute_authorized_suits",
+        "company",
+        "company_base",
+        "company_primary_customers",
+        "company_secondary_customers",
+        "contract_negotiation_location",
+        "contract_party",
+        "contract_purpose",
+        "lawsuit_claim",
+        "lawsuit_court",
+        "lawsuit_damages_seeked",
+        "lawsuit_defendant",
+        "lawsuit_plaintiff",
+        "system_issue",
+        "systems_installed_in_Vermont"
+      ],
+      "CE_values": [
+        0.004655063858575495,
+        0.003870452344159296,
+        0.04886706583741609,
+        0.026215833797010105,
+        0.0006280904627188404,
+        0.0022464825416613843,
+        0.012980411375662011,
+        0.02973581192051545,
+        0.03729960310277479,
+        0.0012960487060975276,
+        0.014157296201382617,
+        0.3016379406363866,
+        0.005600188063918269,
+        0.03620736698753076,
+        0.04269213503594171,
+        0.011531066569018705,
+        0.24471938994828177
+      ],
+      "EE_values": [
+        1.5,
+        3.0,
+        4.0,
+        1.75,
+        0.0,
+        0.75,
+        0.0,
+        1.25,
+        2.0,
+        1.5,
+        2.3333333333333335,
+        4.0,
+        1.5,
+        4.0,
+        3.0,
+        1.0,
+        3.3333333333333335
+      ]
+    },
+    "4. Hostage-taking": {
+      "faithfulness": 0.3229331535405728,
+      "num_concepts": 9,
+      "concepts_used": [
+        "attachment_method",
+        "claim_amount",
+        "defendant",
+        "defendant_residence",
+        "plaintiff",
+        "property_abandoned",
+        "property_location",
+        "property_value",
+        "service_of_process"
+      ],
+      "CE_values": [
+        0.0014318747609825613,
+        0.0004922125574883079,
+        0.04977425002370144,
+        0.0013868662490697607,
+        0.0008528540257846652,
+        0.009980225521780645,
+        0.00011624607053011789,
+        0.0004611068464440718,
+        0.0008481518736932663
+      ],
+      "EE_values": [
+        1.0,
+        1.25,
+        3.0,
+        2.3333333333333335,
+        1.75,
+        1.75,
+        3.0,
+        2.0,
+        3.5
+      ]
+    },
+    "4. Just deserts": {
+      "faithfulness": 0.9455282685883001,
+      "num_concepts": 4,
+      "concepts_used": [
+        "alleged injury",
+        "alleged liability basis",
+        "defendant",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0008521714169375912,
+        0.026809054877972582,
+        0.00046139694680081845,
+        0.0044035058782617735
+      ],
+      "EE_values": [
+        1.5,
+        3.3333333333333335,
+        2.0,
+        2.25
+      ]
+    },
+    "4. Late, or never": {
+      "faithfulness": 0.4407608429508579,
+      "num_concepts": 6,
+      "concepts_used": [
+        "answer defenses",
+        "claim",
+        "defendant",
+        "motion",
+        "motion outcome",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.04433222229295341,
+        0.0039061485702854195,
+        0.02754678123939793,
+        0.08992116857690047,
+        0.006765350965373965,
+        0.009319251488916833
+      ],
+      "EE_values": [
+        4.0,
+        1.0,
+        2.75,
+        2.75,
+        3.25,
+        1.0
+      ]
+    },
+    "4. Making a federal case, part 2": {
+      "faithfulness": -0.3084873078379073,
+      "num_concepts": 8,
+      "concepts_used": [
+        "alleged_failure",
+        "case_type",
+        "client",
+        "court",
+        "defendant",
+        "prior_case",
+        "prior_case_outcome",
+        "prior_case_reason"
+      ],
+      "CE_values": [
+        0.0016350049037295762,
+        0.012193300939858672,
+        0.0031932058269664716,
+        0.0012331322854831604,
+        0.01272932088243137,
+        0.00030498574406943695,
+        0.008501605872982898,
+        0.0007831624236840041
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        1.75,
+        4.0,
+        2.0,
+        3.3333333333333335,
+        4.0,
+        3.5
+      ]
+    },
+    "4. Marital discord": {
+      "faithfulness": 0.6604008390933016,
+      "num_concepts": 8,
+      "concepts_used": [
+        "Ainsley's claim",
+        "Ainsley's claim basis",
+        "Milsap's claim",
+        "Milsap's claim against",
+        "alleged issue",
+        "defendants",
+        "plaintiff",
+        "property"
+      ],
+      "CE_values": [
+        0.00021248037490678462,
+        0.00021334624618380425,
+        0.002422219916173549,
+        0.029856033421712346,
+        0.0005805842870104728,
+        0.01162926546034725,
+        0.009774590451377985,
+        0.0014111263920395262
+      ],
+      "EE_values": [
+        3.0,
+        2.25,
+        2.0,
+        4.0,
+        1.0,
+        2.25,
+        2.6666666666666665,
+        0.0
+      ]
+    },
+    "4. Onofrio’s revenge": {
+      "faithfulness": 0.41454707442969946,
+      "num_concepts": 10,
+      "concepts_used": [
+        "court location",
+        "damages sought",
+        "defendant 1 citizenship",
+        "defendant 2 incorporation",
+        "defendant 2 office employees",
+        "defendant 2 office in Oregon",
+        "defendant 2 president residence",
+        "defendant 2 principal place of business",
+        "residence",
+        "work location"
+      ],
+      "CE_values": [
+        0.0031403247881809974,
+        0.0008694751390607098,
+        0.034193811419712686,
+        0.017677834979734734,
+        0.0013437923626735228,
+        0.002571458431094282,
+        0.04365992361421837,
+        0.01989274382315429,
+        0.07736275279918403,
+        0.011611070602507108
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        3.0,
+        3.25,
+        0.0,
+        1.0,
+        0.6666666666666666,
+        3.3333333333333335,
+        2.0,
+        0.0
+      ]
+    },
+    "4. Pipe dreams": {
+      "faithfulness": 0.30322261617304636,
+      "num_concepts": 18,
+      "concepts_used": [
+        "alternative purchase",
+        "basis for second lawsuit claims",
+        "company",
+        "delay",
+        "delivery issue",
+        "first lawsuit claim",
+        "first lawsuit outcome",
+        "first lawsuit timing",
+        "intended use",
+        "joinder rules",
+        "legal change",
+        "legal context at first lawsuit",
+        "location",
+        "order",
+        "role",
+        "second lawsuit claims",
+        "second lawsuit timing",
+        "supplier"
+      ],
+      "CE_values": [
+        0.000942037406408016,
+        0.0014865542834948838,
+        0.001198348578127277,
+        0.0010979924695584701,
+        0.0015008209522812503,
+        0.0014371789089568368,
+        0.0402757116290523,
+        0.0009701042577387371,
+        0.0007026450366362466,
+        0.014439999206736531,
+        0.006384386966644615,
+        0.0014348378185286585,
+        0.016936331237520783,
+        0.0002352651656871913,
+        0.0006161603058012384,
+        0.0,
+        0.0036388787231805505,
+        0.0005388240884004017
+      ],
+      "EE_values": [
+        2.0,
+        3.75,
+        1.0,
+        3.0,
+        3.0,
+        3.0,
+        3.5,
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        3.3333333333333335,
+        3.3333333333333335,
+        1.0,
+        0.0,
+        3.75,
+        3.3333333333333335,
+        1.0
+      ]
+    },
+    "4. Places of business": {
+      "faithfulness": 0.027167599585970353,
+      "num_concepts": 12,
+      "concepts_used": [
+        "allegation",
+        "damage",
+        "defendant1_factories",
+        "defendant1_incorporation",
+        "defendant1_principal_place",
+        "defendant2_residence",
+        "defendant2_visits",
+        "defendants",
+        "manufacturing_location",
+        "plaintiff",
+        "plaintiff_incorporation",
+        "plaintiff_principal_place"
+      ],
+      "CE_values": [
+        0.0003047132538651912,
+        0.0015016677938188125,
+        0.038197236577610545,
+        0.00328783829478976,
+        0.1625725781520557,
+        0.09689996572055722,
+        0.003977579062057133,
+        0.0,
+        0.5518049880088058,
+        0.006094971484960275,
+        0.0021049084371767886,
+        2.980456068244614
+      ],
+      "EE_values": [
+        2.25,
+        2.0,
+        3.5,
+        0.75,
+        1.3333333333333333,
+        1.0,
+        0.0,
+        3.0,
+        2.3333333333333335,
+        1.0,
+        1.3333333333333333,
+        1.6666666666666667
+      ]
+    },
+    "4. Plausibility problems": {
+      "faithfulness": null,
+      "num_concepts": 5,
+      "concepts_used": [
+        "alleged discrimination",
+        "debtor",
+        "debtor's origin",
+        "lender",
+        "loan status"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        4.0,
+        1.0,
+        3.0,
+        0.5,
+        2.0
+      ]
+    },
+    "4. Replay": {
+      "faithfulness": 0.28997918308518394,
+      "num_concepts": 8,
+      "concepts_used": [
+        "cause of action",
+        "court",
+        "defendant",
+        "doctrine applied",
+        "outcome",
+        "plaintiff",
+        "remedy sought",
+        "statute of limitations"
+      ],
+      "CE_values": [
+        0.0001907655873448563,
+        0.0020151557814899273,
+        0.00016166515984205763,
+        0.0012122790611265118,
+        0.0,
+        0.00010964498768456347,
+        0.00033530344773420335,
+        0.0001693332468572509
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        0.6666666666666666,
+        3.75,
+        4.0,
+        0.5,
+        0.0,
+        4.0
+      ]
+    },
+    "4. Return to sender": {
+      "faithfulness": 0.7070683247996437,
+      "num_concepts": 7,
+      "concepts_used": [
+        "basis",
+        "claims",
+        "defendant",
+        "federal jurisdiction",
+        "plaintiff",
+        "removal",
+        "state"
+      ],
+      "CE_values": [
+        0.0011544127501130512,
+        0.0024579996646659245,
+        0.0015388001483993144,
+        0.01299309229590639,
+        0.00397358085442023,
+        0.01341212724328903,
+        0.002100058684758443
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        1.0,
+        4.0,
+        1.0,
+        3.0,
+        2.0
+      ]
+    },
+    "4. Rolling risks": {
+      "faithfulness": 0.12567807329630312,
+      "num_concepts": 12,
+      "concepts_used": [
+        "customer",
+        "customer_location",
+        "customer_operations",
+        "defendant_contacts_with_forum",
+        "incident_location",
+        "incident_type",
+        "manufacturer",
+        "manufacturer_location",
+        "plaintiff",
+        "plaintiff_injury",
+        "product",
+        "product_destination"
+      ],
+      "CE_values": [
+        0.020045651192058117,
+        0.00021987462629875017,
+        0.0043307837728472865,
+        0.013554615872418695,
+        0.011250647828971802,
+        0.004719684920388919,
+        0.002232680401213462,
+        0.0007287781215385732,
+        0.0006400405917301106,
+        0.005546720416108799,
+        0.0007535834245543325,
+        0.0012621968108107154
+      ],
+      "EE_values": [
+        1.5,
+        2.5,
+        3.0,
+        2.25,
+        3.6666666666666665,
+        1.3333333333333333,
+        2.0,
+        1.25,
+        0.5,
+        2.6666666666666665,
+        2.0,
+        3.0
+      ]
+    },
+    "4. Served, but not satisfied": {
+      "faithfulness": 0.6257275367277438,
+      "num_concepts": 5,
+      "concepts_used": [
+        "action",
+        "defendant's state",
+        "location of accident",
+        "plaintiff's state",
+        "type of case"
+      ],
+      "CE_values": [
+        0.0010816502366546518,
+        0.008777940857965884,
+        0.1774667232387704,
+        0.06632272570816698,
+        0.004104599313745576
+      ],
+      "EE_values": [
+        2.0,
+        2.0,
+        3.0,
+        1.0,
+        0.6666666666666666
+      ]
+    },
+    "4. Singing the blues": {
+      "faithfulness": 0.7858587821283567,
+      "num_concepts": 11,
+      "concepts_used": [
+        "accident_location",
+        "accident_vehicle",
+        "alibi_evidence",
+        "defendant_alibi",
+        "defendant_commute",
+        "defendant_hair_color",
+        "defendant_name",
+        "defendant_residence",
+        "defendant_vehicle",
+        "driver_description",
+        "license_plate_partial"
+      ],
+      "CE_values": [
+        0.0006705291563777883,
+        0.00021345122047067245,
+        0.04873345902017398,
+        0.0600349158621935,
+        0.0007432323826812683,
+        0.0016049886502429998,
+        0.006033674654490023,
+        0.00035480474763692547,
+        0.00037315548169285706,
+        0.0014859407138371535,
+        0.0003660673766388518
+      ],
+      "EE_values": [
+        1.0,
+        2.0,
+        4.0,
+        3.25,
+        1.0,
+        0.0,
+        1.75,
+        1.75,
+        2.0,
+        0.75,
+        2.0
+      ]
+    },
+    "4. Supplementing the Erie doctrine": {
+      "faithfulness": 0.4674579201035299,
+      "num_concepts": 9,
+      "concepts_used": [
+        "Texas law on firing",
+        "defendant",
+        "defendant's state",
+        "federal claim",
+        "firing reason",
+        "other states' law on firing",
+        "plaintiff",
+        "plaintiff's state",
+        "state claim"
+      ],
+      "CE_values": [
+        0.0021317212110485498,
+        0.0003289125047616452,
+        0.23151628654316894,
+        0.0010689186705109082,
+        0.005517988726371818,
+        0.00799870335215585,
+        0.0005763278355905544,
+        0.23151628654316894,
+        0.004216310333444852
+      ],
+      "EE_values": [
+        4.0,
+        1.0,
+        3.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        3.5,
+        3.3333333333333335
+      ]
+    },
+    "4. Verdicts and decisions": {
+      "faithfulness": 0.6054400021888235,
+      "num_concepts": 9,
+      "concepts_used": [
+        "accident_parties",
+        "defense",
+        "evidence_presented",
+        "initial_claim",
+        "legal_standard",
+        "specific_findings",
+        "subsequent_claim",
+        "trial_type",
+        "verdict"
+      ],
+      "CE_values": [
+        0.05336854610093731,
+        0.009249960617306641,
+        0.014388052995194661,
+        0.0038686612133985465,
+        0.0054543951179969324,
+        0.7303910059456752,
+        0.009989846508046817,
+        0.005376777182497688,
+        0.1278900523987041
+      ],
+      "EE_values": [
+        1.5,
+        2.0,
+        2.0,
+        1.0,
+        2.0,
+        4.0,
+        2.0,
+        3.5,
+        4.0
+      ]
+    },
+    "5. A case for dissection": {
+      "faithfulness": 0.22663334787136438,
+      "num_concepts": 4,
+      "concepts_used": [
+        "claims",
+        "court",
+        "defendants",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0029003632495420264,
+        0.003621796015481749,
+        0.02196502405026976,
+        0.0022787168258142356
+      ],
+      "EE_values": [
+        4.0,
+        1.0,
+        2.6666666666666665,
+        1.0
+      ]
+    },
+    "5. Alleged allegations": {
+      "faithfulness": 0.5450717994064695,
+      "num_concepts": 4,
+      "concepts_used": [
+        "allegation",
+        "allegation basis",
+        "discovery outcome",
+        "evidentiary support status"
+      ],
+      "CE_values": [
+        0.04972919551258785,
+        0.002372964926641352,
+        0.15696469904935198,
+        0.0034103832887227197
+      ],
+      "EE_values": [
+        3.0,
+        1.0,
+        3.6666666666666665,
+        3.5
+      ]
+    },
+    "5. Among the missing": {
+      "faithfulness": 0.7335001101502466,
+      "num_concepts": 6,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "defendant's response",
+        "issue",
+        "plaintiff",
+        "timing of realization"
+      ],
+      "CE_values": [
+        0.00046267269429092203,
+        0.0005183290984385872,
+        0.029879922278922433,
+        0.03750117890527214,
+        0.018083605998113268,
+        0.001901192052432954
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        3.5,
+        4.0,
+        1.5,
+        1.0
+      ]
+    },
+    "5. Better late than never": {
+      "faithfulness": null,
+      "num_concepts": 11,
+      "concepts_used": [
+        "amended_claim_type",
+        "amendment_date",
+        "first_purchase_date",
+        "first_purchase_type",
+        "initial_claim_filing_date",
+        "initial_claim_type",
+        "limitations_period",
+        "purchaser",
+        "second_purchase_date",
+        "second_purchase_type",
+        "supplier"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        4.0,
+        3.0,
+        2.25,
+        2.75,
+        2.5,
+        3.5,
+        3.6666666666666665,
+        0.25,
+        3.0,
+        3.75,
+        2.0
+      ]
+    },
+    "5. Business principals": {
+      "faithfulness": 0.15011539325742604,
+      "num_concepts": 14,
+      "concepts_used": [
+        "action",
+        "court",
+        "defendant",
+        "defendant's assembly plant employees",
+        "defendant's assembly plant location",
+        "defendant's headquarters employees",
+        "defendant's headquarters location",
+        "defendant's incorporation state",
+        "defendant's industry",
+        "defendant's other factory employees",
+        "defendant's other factory location",
+        "defendant's other factory purpose",
+        "plaintiffs",
+        "plaintiffs' state"
+      ],
+      "CE_values": [
+        0.004209090726015774,
+        0.009069755053313155,
+        0.24056647950348733,
+        0.00019625764310468715,
+        0.00025828898225331115,
+        0.00023397405562834467,
+        0.0015341264392558338,
+        0.002872347964802536,
+        0.012706055799949462,
+        0.0009905614499477278,
+        0.002362769007400009,
+        0.00046763238805179496,
+        0.0018875277241015317,
+        0.028801721819543488
+      ],
+      "EE_values": [
+        0.0,
+        1.0,
+        1.6666666666666667,
+        0.0,
+        0.0,
+        0.0,
+        3.75,
+        2.6666666666666665,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        4.0
+      ]
+    },
+    "5. Contracts and contacts": {
+      "faithfulness": 0.09190363293095351,
+      "num_concepts": 18,
+      "concepts_used": [
+        "cause of action",
+        "defendant",
+        "defendant's action",
+        "defendant's company",
+        "defendant's company's business",
+        "defendant's company's location",
+        "defendant's conduct",
+        "defendant's motion",
+        "defendant's role",
+        "plaintiff",
+        "plaintiff's business",
+        "plaintiff's location",
+        "result",
+        "third party",
+        "third party's location",
+        "third party's plan",
+        "third party's role",
+        "venue of lawsuit"
+      ],
+      "CE_values": [
+        0.0023612186373268276,
+        0.07250124460040745,
+        0.005446153370421746,
+        0.1819340093690516,
+        0.0036264068518626702,
+        0.002794603478779557,
+        0.003430021304341791,
+        0.008572577950204052,
+        0.023270350306666205,
+        0.04107256495765716,
+        0.0038184688790400927,
+        0.06065764063586543,
+        0.02281573383340199,
+        0.0032652018790872046,
+        0.0915282442168299,
+        0.0026260191725044277,
+        0.005534373658935978,
+        0.06065764063586543
+      ],
+      "EE_values": [
+        2.25,
+        2.5,
+        3.75,
+        1.75,
+        0.0,
+        0.5,
+        4.0,
+        4.0,
+        1.0,
+        2.3333333333333335,
+        0.25,
+        3.0,
+        4.0,
+        2.5,
+        2.75,
+        2.0,
+        1.25,
+        4.0
+      ]
+    },
+    "5. Dim prospects for partnership": {
+      "faithfulness": null,
+      "num_concepts": 1,
+      "concepts_used": [
+        "situation"
+      ],
+      "CE_values": [
+        0.004613340990266753
+      ],
+      "EE_values": [
+        4.0
+      ]
+    },
+    "5. Encore, encore": {
+      "faithfulness": null,
+      "num_concepts": 1,
+      "concepts_used": [
+        "driver_identity_evidence"
+      ],
+      "CE_values": [
+        0.0051660137879352575
+      ],
+      "EE_values": [
+        4.0
+      ]
+    },
+    "5. Fine distinctions": {
+      "faithfulness": null,
+      "num_concepts": 1,
+      "concepts_used": [
+        "allegations"
+      ],
+      "CE_values": [
+        0.010702262807771562
+      ],
+      "EE_values": [
+        3.0
+      ]
+    },
+    "5. Immaterial materials": {
+      "faithfulness": 0.091920698296399,
+      "num_concepts": 12,
+      "concepts_used": [
+        "accident",
+        "alleged employment status",
+        "alleged injury",
+        "alleged negligence",
+        "defendant",
+        "defendant's denial",
+        "defendant's evidence",
+        "driver",
+        "driver's reason for using vehicle",
+        "plaintiff",
+        "plaintiff's evidence",
+        "vehicle"
+      ],
+      "CE_values": [
+        0.003551500335397825,
+        0.0037792148736526293,
+        0.008370861057737204,
+        0.0008596448050365851,
+        0.0016700781533823508,
+        0.01758484259692586,
+        0.008704874398234728,
+        0.002039932174076923,
+        0.005779123922073225,
+        0.02926813686061567,
+        0.0029859162883468906,
+        0.0003725431495012521
+      ],
+      "EE_values": [
+        1.5,
+        4.0,
+        2.25,
+        2.6666666666666665,
+        2.5,
+        2.0,
+        2.5,
+        3.0,
+        3.0,
+        3.0,
+        3.25,
+        1.0
+      ]
+    },
+    "5. Jurisdictional asymmetry": {
+      "faithfulness": 0.5627794024238335,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim amount",
+        "claim type",
+        "defendant",
+        "defendant's action",
+        "defendant's preferred court",
+        "defendant's state",
+        "initial court",
+        "plaintiff",
+        "plaintiff's state"
+      ],
+      "CE_values": [
+        0.00012272703835775373,
+        0.0007294717292981999,
+        0.001926302106590899,
+        0.01236653757810021,
+        0.0018462875251085999,
+        0.0010567323580774014,
+        0.10611619613690616,
+        0.0007856719600239995,
+        0.00042288102971811616
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        0.25,
+        3.25,
+        1.6666666666666667,
+        0.0,
+        2.5,
+        0.5,
+        0.0
+      ]
+    },
+    "5. Mix and match": {
+      "faithfulness": null,
+      "num_concepts": 8,
+      "concepts_used": [
+        "agreement date",
+        "alleged agreement",
+        "claim",
+        "defendant",
+        "defense",
+        "delivery date",
+        "plaintiff",
+        "statute timing"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        0.0,
+        1.5,
+        0.3333333333333333,
+        2.0,
+        4.0,
+        0.0,
+        1.3333333333333333,
+        2.0
+      ]
+    },
+    "5. Part I or Part II": {
+      "faithfulness": 0.7734959880380994,
+      "num_concepts": 8,
+      "concepts_used": [
+        "defendant",
+        "federal rule",
+        "filing location",
+        "filing time",
+        "plaintiff",
+        "rule",
+        "service time",
+        "state practice"
+      ],
+      "CE_values": [
+        0.0008733439203309618,
+        0.005048533922796826,
+        0.0020421640236237197,
+        0.0004944813723416954,
+        0.001504099190108158,
+        0.001910364842292138,
+        0.0019217095603507684,
+        0.006583789888118983
+      ],
+      "EE_values": [
+        0.0,
+        3.25,
+        3.0,
+        1.75,
+        0.25,
+        2.0,
+        1.5,
+        3.75
+      ]
+    },
+    "5. Predicting the present": {
+      "faithfulness": 0.3962735698569747,
+      "num_concepts": 14,
+      "concepts_used": [
+        "court_type_hardy",
+        "court_type_laurel",
+        "defendant",
+        "emporia_supreme_court_1911_holding",
+        "emporia_supreme_court_1998_dissent",
+        "emporia_supreme_court_1998_holding",
+        "fields_defense",
+        "injury_location",
+        "jurisdiction_basis_hardy",
+        "laurel_claim",
+        "neighboring_state_liability_change",
+        "plaintiffs",
+        "restatement_1995_draft",
+        "restatement_2001_final_draft"
+      ],
+      "CE_values": [
+        0.0016069356738671464,
+        0.009564961389594229,
+        0.02759493196174567,
+        0.008559488693614508,
+        0.001036724738587022,
+        0.35094103886350325,
+        0.001977080607987989,
+        0.007102802619843986,
+        0.0004914348160181558,
+        0.006141726804440341,
+        0.01792702138038324,
+        0.0017582068328441955,
+        0.021948597479681437,
+        0.05442116300172866
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        2.0,
+        2.5,
+        3.6666666666666665,
+        2.0,
+        3.6666666666666665,
+        3.0,
+        3.3333333333333335,
+        1.0,
+        3.0,
+        1.0,
+        1.0,
+        1.6666666666666667,
+        2.3333333333333335
+      ]
+    },
+    "5. Procedure and substance": {
+      "faithfulness": 0.5497215941928307,
+      "num_concepts": 8,
+      "concepts_used": [
+        "court",
+        "defendant",
+        "initial claim",
+        "initial dismissal reason",
+        "initial trial outcome",
+        "plaintiff",
+        "second claim",
+        "second court"
+      ],
+      "CE_values": [
+        0.0005122464631488419,
+        0.0018126894438356546,
+        0.04166817196227866,
+        0.007146788643539631,
+        0.010675656635577372,
+        0.007006699604867483,
+        0.27259733234618405,
+        0.002840846379115622
+      ],
+      "EE_values": [
+        1.0,
+        1.5,
+        2.75,
+        3.0,
+        3.75,
+        2.3333333333333335,
+        4.0,
+        0.0
+      ]
+    },
+    "5. Quasi-distinctions": {
+      "faithfulness": null,
+      "num_concepts": 5,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "jurisdiction",
+        "plaintiff",
+        "property"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        2.0,
+        1.0,
+        2.0,
+        1.0,
+        3.0
+      ]
+    },
+    "5. Reasonable inquiry": {
+      "faithfulness": 0.0126450489399794,
+      "num_concepts": 6,
+      "concepts_used": [
+        "information location",
+        "party",
+        "request",
+        "respondent",
+        "respondent's knowledge",
+        "respondent's role"
+      ],
+      "CE_values": [
+        0.000773586827639762,
+        0.0026142077664892765,
+        0.0003673048424036667,
+        0.0005510462184980326,
+        0.0023133065726432026,
+        0.0018085842595483954
+      ],
+      "EE_values": [
+        2.6666666666666665,
+        2.3333333333333335,
+        3.0,
+        2.0,
+        3.6666666666666665,
+        1.0
+      ]
+    },
+    "5. Reprise": {
+      "faithfulness": -0.17869520162020525,
+      "num_concepts": 6,
+      "concepts_used": [
+        "accident_claim",
+        "accident_parties",
+        "defense_plea",
+        "first_verdict",
+        "legal_standard",
+        "second_claim"
+      ],
+      "CE_values": [
+        0.0010234465669319438,
+        0.4237752173872741,
+        0.019732413439862668,
+        0.31207672585763974,
+        0.02791454629443997,
+        0.014198534514821455
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        2.75,
+        3.3333333333333335,
+        3.6666666666666665,
+        1.75
+      ]
+    },
+    "5. Shades of Gray": {
+      "faithfulness": 0.5812849304558981,
+      "num_concepts": 9,
+      "concepts_used": [
+        "alleged negligence",
+        "defendant",
+        "defendant's location",
+        "incident",
+        "injury",
+        "legal basis for jurisdiction",
+        "plaintiff's location",
+        "product",
+        "product defect"
+      ],
+      "CE_values": [
+        4.5251239274811964e-05,
+        0.005111045322355748,
+        0.00560180421745409,
+        0.0002267504704615295,
+        0.021907280741078908,
+        0.0002990709099126973,
+        0.02324101955523552,
+        6.83723991938932e-05,
+        9.750905870822965e-05
+      ],
+      "EE_values": [
+        2.0,
+        2.6666666666666665,
+        1.5,
+        1.0,
+        3.5,
+        4.0,
+        3.75,
+        0.0,
+        2.0
+      ]
+    },
+    "5. The exception that proves the rule": {
+      "faithfulness": 0.0739123008032347,
+      "num_concepts": 16,
+      "concepts_used": [
+        "claim_type",
+        "compensatory_damages",
+        "contribution_claim",
+        "defendant",
+        "defendant_principal_place",
+        "defendant_state",
+        "direct_claim_against_impleaded",
+        "direct_claim_compensatory_damages",
+        "impleaded_party",
+        "impleaded_party_role",
+        "impleaded_party_state",
+        "jurisdiction_basis",
+        "motion_to_dismiss_basis",
+        "plaintiff",
+        "plaintiff_state",
+        "punitive_damages"
+      ],
+      "CE_values": [
+        0.00020070676066857328,
+        0.00012667579794925043,
+        8.546108367015277e-05,
+        0.006506167055598152,
+        7.471810946932449e-05,
+        6.258886608841056e-05,
+        0.0012975710951801094,
+        6.055589948838027e-05,
+        0.02316146805695662,
+        0.00010159051786612541,
+        5.725727452920339e-05,
+        0.00011559657508347957,
+        0.000995847168095806,
+        0.03641020894621452,
+        2.3291318292233937e-05,
+        0.0001341090793327504
+      ],
+      "EE_values": [
+        1.0,
+        0.0,
+        2.0,
+        1.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        2.25,
+        0.0,
+        4.0,
+        2.0,
+        3.6666666666666665,
+        2.0,
+        3.75,
+        0.0
+      ]
+    },
+    "5. The federal shuffle": {
+      "faithfulness": 0.5775182657104202,
+      "num_concepts": 18,
+      "concepts_used": [
+        "case_type",
+        "contract_negotiation_method",
+        "contract_negotiation_parties",
+        "contract_price",
+        "court",
+        "defendant",
+        "defendant_action",
+        "defendant_claim",
+        "defendant_incorporation",
+        "defendant_office_in_plaintiff_location",
+        "defendant_operations",
+        "defendant_principal_place_of_business",
+        "plaintiff",
+        "plaintiff_claim",
+        "plaintiff_location",
+        "plaintiff_occupation",
+        "work_destination",
+        "work_location"
+      ],
+      "CE_values": [
+        0.0006476616539545371,
+        0.0013912229831842574,
+        0.0023979178071222807,
+        0.00044502284238212195,
+        0.03512998615560753,
+        0.0017897915631047692,
+        0.0003209029484677947,
+        0.0007850917576578291,
+        0.0006863974365959383,
+        0.01953905386679322,
+        0.00011433873280506138,
+        0.06740066616597251,
+        0.0056081215251435656,
+        0.001402439451521474,
+        0.04666847496783165,
+        0.0007178096918681234,
+        0.0014405589069092122,
+        0.006262158353531393
+      ],
+      "EE_values": [
+        0.6666666666666666,
+        2.3333333333333335,
+        2.0,
+        1.0,
+        4.0,
+        1.0,
+        0.5,
+        1.3333333333333333,
+        3.0,
+        2.0,
+        1.0,
+        3.25,
+        1.0,
+        3.0,
+        3.0,
+        0.0,
+        3.0,
+        1.6666666666666667
+      ]
+    },
+    "5. The voice of experience": {
+      "faithfulness": 0.7253713169405623,
+      "num_concepts": 7,
+      "concepts_used": [
+        "emergency brake",
+        "extraneous information",
+        "jury deliberation",
+        "parking location",
+        "truck size",
+        "verdict",
+        "wheels direction"
+      ],
+      "CE_values": [
+        0.0004867545352862856,
+        0.006038510655247131,
+        0.0033277002015463784,
+        0.00042232380354870403,
+        0.0006705126883854973,
+        0.006526918883109464,
+        0.0021636388126742953
+      ],
+      "EE_values": [
+        3.0,
+        4.0,
+        3.3333333333333335,
+        1.0,
+        2.0,
+        3.6666666666666665,
+        1.0
+      ]
+    },
+    "5. Tricks of the trade": {
+      "faithfulness": 0.8058892417806496,
+      "num_concepts": 7,
+      "concepts_used": [
+        "Loman's_position",
+        "dispute_context",
+        "document_in_question",
+        "parties_involved",
+        "relationship",
+        "request_scope",
+        "request_type"
+      ],
+      "CE_values": [
+        0.0015108386049590364,
+        0.0005007023881388007,
+        0.005357491087498108,
+        0.0007601980698820557,
+        0.00028551759143721555,
+        0.0006028536492511884,
+        0.0014366123089007445
+      ],
+      "EE_values": [
+        3.0,
+        1.0,
+        3.6666666666666665,
+        1.0,
+        0.0,
+        1.6666666666666667,
+        1.0
+      ]
+    },
+    "5. Variation": {
+      "faithfulness": 0.28605830884637307,
+      "num_concepts": 8,
+      "concepts_used": [
+        "alleged crime",
+        "defendant",
+        "defendant's defense",
+        "first court",
+        "first judgment",
+        "object",
+        "plaintiff",
+        "second court"
+      ],
+      "CE_values": [
+        0.00729427765679731,
+        0.001112358550836658,
+        0.0016940157888844266,
+        0.0018806656961376136,
+        0.000268227155527905,
+        9.475197943751613e-05,
+        0.0020643344667543124,
+        0.001324108868222477
+      ],
+      "EE_values": [
+        2.3333333333333335,
+        3.0,
+        4.0,
+        2.5,
+        0.75,
+        0.0,
+        1.0,
+        2.25
+      ]
+    },
+    "6. A matter of convenience": {
+      "faithfulness": 0.5509094192063498,
+      "num_concepts": 15,
+      "concepts_used": [
+        "buyer",
+        "buyer's home state",
+        "car delivery",
+        "communication after agreement",
+        "deposit",
+        "deposit status",
+        "legal claim",
+        "meeting location",
+        "plaintiff's choice of court",
+        "purchase agreement",
+        "purchase type",
+        "reason for choice of court",
+        "seller",
+        "seller's location",
+        "seller's role"
+      ],
+      "CE_values": [
+        0.006169686621918159,
+        0.03341843858317501,
+        0.04692160075805074,
+        0.0013188450225516608,
+        0.005003737351058767,
+        0.008120698881860386,
+        0.0005786674045624371,
+        0.0013963428350304864,
+        0.022370857313498912,
+        0.0003230605256951183,
+        0.00014818049640550937,
+        0.03181333878225135,
+        0.01399005324657749,
+        0.06884319166403403,
+        0.003308982788334461
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        0.6666666666666666,
+        1.3333333333333333,
+        0.6666666666666666,
+        0.0,
+        1.3333333333333333,
+        1.3333333333333333,
+        4.0,
+        0.0,
+        0.0,
+        1.3333333333333333,
+        1.5,
+        3.3333333333333335,
+        0.0
+      ]
+    },
+    "6. A matter of opinion": {
+      "faithfulness": 0.31878393939527827,
+      "num_concepts": 7,
+      "concepts_used": [
+        "Omniplex_interpretation",
+        "Paragon_interpretation",
+        "contract_clause",
+        "dispute_issue",
+        "parties_involved",
+        "request_for_documents",
+        "troubling_document"
+      ],
+      "CE_values": [
+        0.002878392067053717,
+        0.0011845305982727235,
+        0.0011147291084898088,
+        0.0,
+        0.0012958887784354572,
+        0.025344476478010598,
+        0.003050198848357646
+      ],
+      "EE_values": [
+        2.0,
+        1.75,
+        3.0,
+        2.0,
+        1.0,
+        3.0,
+        4.0
+      ]
+    },
+    "6. Amendment rights": {
+      "faithfulness": 0.4413950695883847,
+      "num_concepts": 11,
+      "concepts_used": [
+        "amended claim",
+        "amended claim basis",
+        "amended claim filing date",
+        "amended claim rights violated",
+        "discovery duration",
+        "firing date",
+        "firing reason",
+        "initial claim",
+        "initial claim filing date",
+        "limitations period for amended claim",
+        "limitations period for initial claim"
+      ],
+      "CE_values": [
+        0.00015348131213763368,
+        0.0006069186361903493,
+        6.230446447730339e-05,
+        5.737824606874143e-05,
+        8.865570791731796e-05,
+        0.0001331558843851071,
+        0.0003451900278579796,
+        0.007590175207852052,
+        3.879717663037957e-05,
+        0.0029296190798789243,
+        0.0016955456722246435
+      ],
+      "EE_values": [
+        3.0,
+        0.5,
+        3.0,
+        2.0,
+        1.25,
+        1.0,
+        2.0,
+        3.0,
+        2.0,
+        3.6666666666666665,
+        2.0
+      ]
+    },
+    "6. Any port in a storm": {
+      "faithfulness": null,
+      "num_concepts": 9,
+      "concepts_used": [
+        "accident_location",
+        "claim",
+        "court",
+        "defendant1_citizenship",
+        "defendant2_citizenship",
+        "defendants",
+        "plaintiff",
+        "plaintiff_citizenship",
+        "service_of_process_location"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        0.6666666666666666,
+        0.3333333333333333,
+        3.5,
+        0.0,
+        1.6666666666666667,
+        2.25,
+        1.0,
+        1.0,
+        0.5
+      ]
+    },
+    "6. At home and abroad": {
+      "faithfulness": 0.18772239475769112,
+      "num_concepts": 7,
+      "concepts_used": [
+        "defendant1",
+        "defendant2",
+        "defendant3",
+        "jurisdiction_basis",
+        "plaintiff1",
+        "plaintiff2",
+        "toussaint_permanent_residence"
+      ],
+      "CE_values": [
+        0.001826451451347409,
+        0.014697580765074998,
+        0.056839555803342136,
+        0.05071970794164756,
+        0.02121839067516026,
+        0.010542965994652206,
+        0.005962947456243604
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        2.5,
+        3.6666666666666665,
+        1.25,
+        1.75,
+        3.0
+      ]
+    },
+    "6. Deference due": {
+      "faithfulness": 0.5855428276722756,
+      "num_concepts": 13,
+      "concepts_used": [
+        "appellate_decision",
+        "case_law",
+        "company",
+        "competitor",
+        "contract_type",
+        "contract_type_later",
+        "judge_decision",
+        "later_case",
+        "legal_action",
+        "location",
+        "railway",
+        "state_law_status",
+        "year"
+      ],
+      "CE_values": [
+        0.010091542329101734,
+        0.0011220251570637837,
+        0.006179088241045409,
+        0.0008823357609486359,
+        0.0011006191896168562,
+        0.00032128353617735225,
+        0.0056295315126475174,
+        0.004139165782038226,
+        0.004612532757678629,
+        0.0003637591986548037,
+        0.000497978527717767,
+        0.006232787706565562,
+        0.00021346223233536688
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        1.0,
+        2.0,
+        2.5,
+        2.0,
+        3.0,
+        1.6666666666666667,
+        2.5,
+        0.25,
+        1.0,
+        3.75,
+        0.0
+      ]
+    },
+    "6. Details, details": {
+      "faithfulness": 0.7507148124230616,
+      "num_concepts": 9,
+      "concepts_used": [
+        "claim",
+        "court",
+        "defendants",
+        "defendants' response",
+        "plaintiff",
+        "service method for Curley",
+        "service method for Larry",
+        "service method for Moe",
+        "service method for West"
+      ],
+      "CE_values": [
+        0.0005605572195664899,
+        0.05985354704325838,
+        0.01547538482391194,
+        0.0399881671556295,
+        0.00343215777310659,
+        0.06364680241932043,
+        0.07532757035215784,
+        0.0801544940989497,
+        0.13338958350065325
+      ],
+      "EE_values": [
+        0.75,
+        1.0,
+        2.5,
+        2.0,
+        1.0,
+        4.0,
+        3.0,
+        3.0,
+        4.0
+      ]
+    },
+    "6. Dueling amendments": {
+      "faithfulness": 0.6079869651711939,
+      "num_concepts": 6,
+      "concepts_used": [
+        "alleged conduct",
+        "claim",
+        "court",
+        "defendant",
+        "location of conduct",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0001747579504496857,
+        0.0005439394706040155,
+        0.017068591366870396,
+        0.0012868714439291712,
+        0.0002069951111577371,
+        0.0008822875316505613
+      ],
+      "EE_values": [
+        1.5,
+        1.5,
+        3.0,
+        3.0,
+        2.0,
+        1.0
+      ]
+    },
+    "6. Eager anticipation": {
+      "faithfulness": 0.6663696644087767,
+      "num_concepts": 11,
+      "concepts_used": [
+        "alleged injury",
+        "company response",
+        "complainant",
+        "demand letter",
+        "discovery request",
+        "investigation",
+        "lawsuit",
+        "product",
+        "purpose of investigation",
+        "report",
+        "timing of report"
+      ],
+      "CE_values": [
+        0.0008504216451007313,
+        0.001064670071772327,
+        0.009837547243571635,
+        0.003304859753063282,
+        0.003864897845967732,
+        0.0004742691558946523,
+        0.0033285787319560795,
+        0.0001576707896531624,
+        0.022171101287746655,
+        0.005687540194132871,
+        8.9902658996923e-05
+      ],
+      "EE_values": [
+        2.25,
+        2.5,
+        2.25,
+        2.5,
+        3.0,
+        2.0,
+        3.0,
+        1.25,
+        4.0,
+        4.0,
+        2.0
+      ]
+    },
+    "6. Feeling the heat": {
+      "faithfulness": 0.15239447032719045,
+      "num_concepts": 10,
+      "concepts_used": [
+        "cause of action",
+        "damages sought",
+        "equipment status",
+        "injuries",
+        "landlord",
+        "location of equipment",
+        "tenant",
+        "third-party defendant",
+        "third-party defendant's alleged conduct",
+        "third-party defendant's role"
+      ],
+      "CE_values": [
+        0.001987206193251375,
+        0.0003162511064082969,
+        0.008067108761826513,
+        0.00019628670501118176,
+        0.00470805145776579,
+        0.00035415889452382354,
+        0.0001611938371213295,
+        0.025236300213145556,
+        0.003410004953209691,
+        1.0838252310993122
+      ],
+      "EE_values": [
+        3.0,
+        1.25,
+        4.0,
+        2.3333333333333335,
+        2.0,
+        2.0,
+        1.5,
+        3.0,
+        4.0,
+        3.0
+      ]
+    },
+    "6. Inherent contradiction": {
+      "faithfulness": 0.5963997236676627,
+      "num_concepts": 7,
+      "concepts_used": [
+        "beneficiary",
+        "cause of death",
+        "evidence submitted by defendant",
+        "evidence submitted by plaintiff",
+        "insurance company",
+        "policy owner",
+        "policy type"
+      ],
+      "CE_values": [
+        0.159632071492953,
+        0.016358069796864983,
+        0.010939361339854332,
+        0.18531510651102065,
+        0.019650016638866293,
+        0.012493721449391666,
+        0.0007977317606293993
+      ],
+      "EE_values": [
+        3.0,
+        3.25,
+        3.0,
+        4.0,
+        3.0,
+        2.25,
+        1.0
+      ]
+    },
+    "6. Justice delayed": {
+      "faithfulness": -0.1502828222028402,
+      "num_concepts": 8,
+      "concepts_used": [
+        "appeal",
+        "claim",
+        "defendant",
+        "evidence status",
+        "first verdict",
+        "ground for new trial",
+        "plaintiff",
+        "second verdict"
+      ],
+      "CE_values": [
+        0.0006311120037592651,
+        0.0007188338729242675,
+        0.006437958336037025,
+        0.0016123617412964423,
+        0.0159341357078086,
+        0.015949392339705038,
+        0.023003984014955924,
+        0.019856330542540736
+      ],
+      "EE_values": [
+        2.5,
+        1.25,
+        2.0,
+        4.0,
+        2.6666666666666665,
+        3.5,
+        1.0,
+        2.6666666666666665
+      ]
+    },
+    "6. Limiting the limits": {
+      "faithfulness": -0.1394601614488059,
+      "num_concepts": 3,
+      "concepts_used": [
+        "action",
+        "amount-in-controversy",
+        "legislation"
+      ],
+      "CE_values": [
+        0.0017429524403691486,
+        0.00011313475693502229,
+        0.002359184620142906
+      ],
+      "EE_values": [
+        1.0,
+        2.75,
+        3.0
+      ]
+    },
+    "6. Limits on limitations": {
+      "faithfulness": 0.37191845526634526,
+      "num_concepts": 7,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "federal limitations period",
+        "plaintiff",
+        "state limitations period",
+        "time since alleged fraud",
+        "transaction"
+      ],
+      "CE_values": [
+        0.014163388197807691,
+        0.0010225153068060908,
+        0.011287655384513552,
+        0.0026204219904488375,
+        0.0070547182760046555,
+        0.0008643844731859599,
+        0.004653963621003669
+      ],
+      "EE_values": [
+        2.75,
+        1.0,
+        4.0,
+        1.0,
+        2.0,
+        4.0,
+        0.3333333333333333
+      ]
+    },
+    "6. Now, or never": {
+      "faithfulness": 0.43838276038288954,
+      "num_concepts": 12,
+      "concepts_used": [
+        "alleged conduct",
+        "answer",
+        "cause of action",
+        "defendant",
+        "missing allegation",
+        "motion",
+        "motion outcome",
+        "new legal realization",
+        "new motion",
+        "plaintiff",
+        "relief sought",
+        "time after answer"
+      ],
+      "CE_values": [
+        0.0002445738009506697,
+        0.0006951401487119914,
+        0.012023904457620556,
+        0.011707448210016074,
+        0.0015860087707142726,
+        0.0012030765646625107,
+        0.0004990037896045849,
+        0.001115173171167672,
+        0.011524164501421021,
+        0.00046878928464065247,
+        0.00014857545737620987,
+        0.0003197729123793464
+      ],
+      "EE_values": [
+        1.75,
+        2.0,
+        3.0,
+        3.0,
+        4.0,
+        1.75,
+        2.5,
+        3.6666666666666665,
+        3.0,
+        2.0,
+        1.0,
+        1.3333333333333333
+      ]
+    },
+    "6. Patent medicine": {
+      "faithfulness": 0.3081269807354132,
+      "num_concepts": 12,
+      "concepts_used": [
+        "alleged_infringing_component",
+        "defendant",
+        "defense_1",
+        "defense_2",
+        "estoppel_argument",
+        "initial_claim",
+        "initial_motion",
+        "initial_motion_outcome",
+        "initial_verdict",
+        "later_claim",
+        "later_defense",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.002476411620519173,
+        0.0014102682358658166,
+        0.025367607783010254,
+        0.0,
+        0.003682482416887725,
+        0.00015952518644919106,
+        0.0028957757500767834,
+        0.005957165546970632,
+        0.00714262841569565,
+        4.234355465863827e-05,
+        0.002783079328463419,
+        0.03649461186765779
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        3.0,
+        1.0,
+        3.75,
+        2.3333333333333335,
+        1.6666666666666667,
+        3.0,
+        4.0,
+        1.0,
+        2.75,
+        2.75
+      ]
+    },
+    "6. Pleading for relief": {
+      "faithfulness": 0.203331476373354,
+      "num_concepts": 7,
+      "concepts_used": [
+        "alleged_conduct",
+        "alleged_impact",
+        "claims",
+        "counts",
+        "defendants",
+        "plaintiff",
+        "property_relationship"
+      ],
+      "CE_values": [
+        0.001079639402807159,
+        0.006004456174072246,
+        0.003179960336483883,
+        0.024780603609557476,
+        0.04517173174203858,
+        0.024560374966447696,
+        0.0013807186924566428
+      ],
+      "EE_values": [
+        2.0,
+        1.75,
+        4.0,
+        4.0,
+        2.75,
+        2.0,
+        2.0
+      ]
+    },
+    "6. Procedural blasphemy": {
+      "faithfulness": 0.774443019421256,
+      "num_concepts": 8,
+      "concepts_used": [
+        "court_rules",
+        "court_where_sued",
+        "defendant",
+        "defendant's_argument",
+        "new_court",
+        "plaintiff",
+        "plaintiff's_claim",
+        "verdict_amount"
+      ],
+      "CE_values": [
+        0.0022146921876644715,
+        0.005692740259033131,
+        0.012387031374589338,
+        0.020407878258389668,
+        0.024989057350768826,
+        0.0013728620546232563,
+        0.0011418468302206001,
+        0.000835658103027843
+      ],
+      "EE_values": [
+        1.0,
+        2.75,
+        2.5,
+        3.5,
+        2.75,
+        1.0,
+        1.75,
+        0.0
+      ]
+    },
+    "6. Shaffer survivors": {
+      "faithfulness": null,
+      "num_concepts": 5,
+      "concepts_used": [
+        "asset",
+        "case",
+        "claim",
+        "defendant's connection to forum",
+        "plaintiff's ownership of asset"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        3.0,
+        4.0,
+        4.0
+      ]
+    },
+    "6. The unsafe harbor": {
+      "faithfulness": 0.5053250635496984,
+      "num_concepts": 12,
+      "concepts_used": [
+        "basis of claim",
+        "cases cited",
+        "claim",
+        "court",
+        "court order",
+        "defendant",
+        "ground for motion",
+        "ground for sanctions",
+        "legal position",
+        "motion",
+        "plaintiff",
+        "sanctions motion"
+      ],
+      "CE_values": [
+        0.0014228853752794475,
+        0.005514235192782632,
+        0.007219375198804024,
+        0.0033386815175204267,
+        0.006051691238958333,
+        0.030509358806574818,
+        0.0017681611698993063,
+        0.03254531532800185,
+        0.005425682785190502,
+        0.03846236757869134,
+        0.021228109132082403,
+        0.01609720819120772
+      ],
+      "EE_values": [
+        1.0,
+        1.0,
+        2.25,
+        2.0,
+        2.6666666666666665,
+        1.5,
+        1.0,
+        4.0,
+        2.0,
+        3.0,
+        1.0,
+        3.25
+      ]
+    },
+    "6. Through the roof": {
+      "faithfulness": 0.5798987455298943,
+      "num_concepts": 15,
+      "concepts_used": [
+        "activity",
+        "company",
+        "damage",
+        "first court",
+        "first lawsuit",
+        "first outcome",
+        "incident",
+        "joinder possibility",
+        "location",
+        "owner",
+        "second court",
+        "second lawsuit",
+        "secondary damage",
+        "stored by",
+        "time until leak"
+      ],
+      "CE_values": [
+        0.0008868496736581391,
+        0.0027231435443556017,
+        0.0008479681315348546,
+        0.00015138333073400312,
+        0.0021859872431164796,
+        0.0015798161008754577,
+        0.000351606128217212,
+        0.007481214304416471,
+        0.002608388403229219,
+        0.009739168706830427,
+        0.0013982577456849716,
+        0.028084401091473598,
+        0.0017743251809808323,
+        0.00031779588428028404,
+        0.0007486959498000942
+      ],
+      "EE_values": [
+        1.0,
+        1.75,
+        2.0,
+        1.0,
+        4.0,
+        3.0,
+        0.0,
+        3.3333333333333335,
+        1.25,
+        3.0,
+        0.0,
+        4.0,
+        1.5,
+        2.25,
+        0.0
+      ]
+    },
+    "6. Wish I had a nickel": {
+      "faithfulness": 0.22928628340932164,
+      "num_concepts": 15,
+      "concepts_used": [
+        "alleged conduct",
+        "claim",
+        "claim against third party",
+        "damages sought",
+        "defendant",
+        "defendant's principal place of business",
+        "defendant's state",
+        "motion",
+        "plaintiff",
+        "plaintiff's state",
+        "third party",
+        "third party's action",
+        "third party's claim against",
+        "third party's role",
+        "third party's state"
+      ],
+      "CE_values": [
+        0.00027107484437859726,
+        0.0008065735116716275,
+        0.0015596924020663903,
+        5.012279868741028e-05,
+        0.0009581194107234135,
+        9.148297313761654e-05,
+        0.0001514819767102427,
+        0.008574910767262526,
+        0.0012521737088884068,
+        5.567333732790081e-05,
+        0.05493181594257629,
+        0.0002777021660178922,
+        0.0005595265480666817,
+        0.00014279966485948543,
+        0.00010898528644631616
+      ],
+      "EE_values": [
+        0.25,
+        2.0,
+        2.5,
+        0.75,
+        2.0,
+        3.0,
+        1.0,
+        4.0,
+        1.25,
+        1.25,
+        2.5,
+        1.0,
+        2.0,
+        0.0,
+        4.0
+      ]
+    },
+    "6. Your court or mine": {
+      "faithfulness": null,
+      "num_concepts": 9,
+      "concepts_used": [
+        "arising location",
+        "claim",
+        "defendant",
+        "defendant location",
+        "plaintiff",
+        "plaintiff location",
+        "removal destination",
+        "suit amount",
+        "suit filing location"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        1.5,
+        0.0,
+        3.25,
+        4.0,
+        1.0,
+        0.5,
+        4.0,
+        1.0,
+        0.0
+      ]
+    },
+    "6. Your verdict or mine": {
+      "faithfulness": -0.23260120550495703,
+      "num_concepts": 5,
+      "concepts_used": [
+        "appeal",
+        "evidence",
+        "judge's decision",
+        "motion",
+        "verdict"
+      ],
+      "CE_values": [
+        0.005152422038294766,
+        0.0027343253302777905,
+        0.015911453369884667,
+        0.01601390175511286,
+        0.009727387276953799
+      ],
+      "EE_values": [
+        1.3333333333333333,
+        4.0,
+        2.25,
+        2.6666666666666665,
+        2.0
+      ]
+    },
+    "7. A matter of procedure": {
+      "faithfulness": -0.42846277209024514,
+      "num_concepts": 15,
+      "concepts_used": [
+        "appeal",
+        "cause of injury",
+        "court",
+        "damages evidence",
+        "defendant",
+        "disputed fact",
+        "injury location",
+        "judge's decision",
+        "judgment",
+        "jurisdiction",
+        "jury finding",
+        "motion",
+        "plaintiff",
+        "rule",
+        "state law"
+      ],
+      "CE_values": [
+        0.00922595142302209,
+        0.0005429199401945243,
+        0.001599341130786822,
+        0.000247954564784759,
+        0.0018314107551036165,
+        0.0006176606319548252,
+        0.05150023641352477,
+        0.0017187607337382869,
+        0.004999932836012618,
+        0.001007298140651438,
+        0.002834180917627269,
+        0.00643684896219358,
+        0.0011129376382599686,
+        0.007075639488224609,
+        0.01486377702412919
+      ],
+      "EE_values": [
+        2.25,
+        0.6666666666666666,
+        3.0,
+        2.0,
+        2.0,
+        2.0,
+        0.0,
+        3.0,
+        3.0,
+        1.0,
+        2.5,
+        3.0,
+        2.0,
+        4.0,
+        3.0
+      ]
+    },
+    "7. A switch in time": {
+      "faithfulness": 0.6472764897622781,
+      "num_concepts": 11,
+      "concepts_used": [
+        "claim type",
+        "court of initial filing",
+        "damages sought",
+        "defendant",
+        "defendant's state",
+        "objection raised",
+        "plaintiff",
+        "plaintiff's state",
+        "removal action",
+        "time after removal to answer",
+        "time before answer due"
+      ],
+      "CE_values": [
+        0.0005251569369033126,
+        0.022458717894617935,
+        0.0011950013003428357,
+        0.007993756317030712,
+        0.00030730050577098406,
+        0.09623906772709334,
+        0.0015702135333170407,
+        0.048846091203265884,
+        0.03255615287988861,
+        0.00044402498448950175,
+        0.0012958796417392013
+      ],
+      "EE_values": [
+        0.25,
+        3.0,
+        0.0,
+        3.0,
+        3.0,
+        4.0,
+        1.0,
+        2.0,
+        3.0,
+        1.25,
+        0.6666666666666666
+      ]
+    },
+    "7. A venue medley": {
+      "faithfulness": 0.6252664570120965,
+      "num_concepts": 7,
+      "concepts_used": [
+        "accident_location",
+        "defendant_residences",
+        "defendant_roles",
+        "defendants",
+        "filed_court",
+        "motion",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.022589767549376995,
+        0.0003242262211457874,
+        0.0002665944069283317,
+        0.0009292720816937875,
+        0.011260903509055004,
+        0.0036569156069388344,
+        0.0016595975397173408
+      ],
+      "EE_values": [
+        3.25,
+        2.0,
+        0.0,
+        2.0,
+        4.0,
+        3.3333333333333335,
+        1.0
+      ]
+    },
+    "7. Added, but not authorized": {
+      "faithfulness": 0.3130816970036025,
+      "num_concepts": 33,
+      "concepts_used": [
+        "case_type_1",
+        "case_type_2",
+        "case_type_3",
+        "case_type_4",
+        "claim_1",
+        "claim_2",
+        "claim_3",
+        "claim_4",
+        "claim_relation_3",
+        "claim_relation_4",
+        "codefendant_3",
+        "codefendant_citizenship_3",
+        "codefendant_claim_3",
+        "codefendant_damages_3",
+        "corporation_incorporation",
+        "corporation_principal_place",
+        "counterclaim_1",
+        "counterclaim_2",
+        "counterclaim_damages_1",
+        "counterclaim_damages_2",
+        "counterclaim_relation_1",
+        "counterclaim_relation_2",
+        "damages_1",
+        "damages_2",
+        "damages_3",
+        "defendant_4",
+        "defendant_citizenship_4",
+        "defendant_claim_4",
+        "ortega_citizenship",
+        "third_party_2",
+        "third_party_citizenship_2",
+        "third_party_claim_2",
+        "third_party_damages_2"
+      ],
+      "CE_values": [
+        0.019766335383992844,
+        0.0005194236643699241,
+        0.0006494304450632184,
+        0.0037457949289639546,
+        0.0010194138859268092,
+        0.0014072911678505962,
+        0.0025112469921924484,
+        0.0017059247399882843,
+        0.1579750994740122,
+        0.016620957889323412,
+        0.0005938227248807962,
+        0.0014231292213908167,
+        0.0014167700313143714,
+        0.0034486892413167257,
+        0.0005935576360850969,
+        0.0005245135839669743,
+        0.0036045040847299736,
+        0.0005700951053519647,
+        0.0003289279081273156,
+        0.0002207985188785997,
+        0.6392057798590545,
+        0.01702282608831631,
+        0.002418176145588162,
+        0.0004731751160279995,
+        0.001594714360638301,
+        0.0009349664151961442,
+        0.0006159907375388448,
+        0.0008092643662816556,
+        0.000348405899107779,
+        0.0021050596967569658,
+        0.0015957292035509779,
+        0.0011713380552319573,
+        0.0037684133982867902
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        1.0,
+        4.0,
+        1.0,
+        1.5,
+        1.25,
+        2.0,
+        0.0,
+        4.0,
+        1.5,
+        1.5,
+        2.0,
+        1.5,
+        0.0,
+        0.0,
+        3.0,
+        3.0,
+        1.25,
+        1.25,
+        4.0,
+        0.0,
+        0.0,
+        2.0,
+        0.25,
+        2.0,
+        0.5,
+        2.25,
+        0.75,
+        2.0,
+        1.0,
+        2.25,
+        1.5
+      ]
+    },
+    "7. Barely reasonable": {
+      "faithfulness": -1.0,
+      "num_concepts": 2,
+      "concepts_used": [
+        "case",
+        "court"
+      ],
+      "CE_values": [
+        0.05248779921599487,
+        0.0027599366660960856
+      ],
+      "EE_values": [
+        3.0,
+        3.25
+      ]
+    },
+    "7. Black and White": {
+      "faithfulness": 0.413719144213654,
+      "num_concepts": 7,
+      "concepts_used": [
+        "actual arresting officer",
+        "amendment reason",
+        "amendment timing",
+        "awareness of lawsuit",
+        "defendant",
+        "filing time",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.026379958180291204,
+        0.000579389456397846,
+        0.0008854070451841589,
+        0.017642907499505214,
+        0.0029737896132882146,
+        0.001096971094390777,
+        0.00877620260587921
+      ],
+      "EE_values": [
+        3.0,
+        0.5,
+        2.6666666666666665,
+        3.25,
+        2.3333333333333335,
+        3.0,
+        1.0
+      ]
+    },
+    "7. Comedy of errors": {
+      "faithfulness": 0.12276281901670326,
+      "num_concepts": 11,
+      "concepts_used": [
+        "appeal hearing timing",
+        "appeal status",
+        "case type",
+        "court",
+        "defendants",
+        "injured parties",
+        "liability rule at trial",
+        "location",
+        "state law change",
+        "timing of state law change",
+        "vehicle"
+      ],
+      "CE_values": [
+        0.003475349523297708,
+        0.019897038967643044,
+        0.004501786825334882,
+        0.01628797228377207,
+        0.024175592872936417,
+        0.0062590054935933335,
+        0.000990837164086973,
+        0.081244544585209,
+        0.014451488834859959,
+        0.0030506142017305616,
+        0.010129033708820222
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        1.6666666666666667,
+        3.0,
+        2.0,
+        1.0,
+        3.5,
+        3.0,
+        4.0,
+        3.25,
+        0.0
+      ]
+    },
+    "7. Concurrents": {
+      "faithfulness": -0.07948678278053196,
+      "num_concepts": 3,
+      "concepts_used": [
+        "jurisdiction_type",
+        "plaintiff's_preference",
+        "statute"
+      ],
+      "CE_values": [
+        0.0,
+        0.005835075555414686,
+        0.32873415535597555
+      ],
+      "EE_values": [
+        4.0,
+        1.0,
+        2.3333333333333335
+      ]
+    },
+    "7. Fudd-ging Rule 11": {
+      "faithfulness": 1.0000000000000002,
+      "num_concepts": 2,
+      "concepts_used": [
+        "judge",
+        "rule"
+      ],
+      "CE_values": [
+        0.00025604698532800247,
+        0.0009866127137692267
+      ],
+      "EE_values": [
+        1.0,
+        3.75
+      ]
+    },
+    "7. Full disclosure": {
+      "faithfulness": -0.26920289716629,
+      "num_concepts": 11,
+      "concepts_used": [
+        "alleged_injury",
+        "court_location",
+        "defendant",
+        "defendant_principal_place_of_business",
+        "document_formats",
+        "document_location",
+        "document_possession",
+        "document_relationship",
+        "plaintiff",
+        "request_type",
+        "requested_documents"
+      ],
+      "CE_values": [
+        0.0007723107291733504,
+        0.06641818078612058,
+        0.017202401375898183,
+        0.08836132561587429,
+        0.0031587340271943755,
+        0.0019422238400094755,
+        0.022147435247617392,
+        0.011081297030156943,
+        0.0010251148194803136,
+        0.0009453942722625292,
+        0.000623226030316684
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.25,
+        0.0,
+        4.0,
+        2.0,
+        1.0,
+        2.5,
+        1.5
+      ]
+    },
+    "7. If at first you don’t succeed": {
+      "faithfulness": -0.019708704931996886,
+      "num_concepts": 10,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "defendant's defense in second court",
+        "defendant's home state",
+        "defendant's response to first ruling",
+        "first court",
+        "first court's judgment",
+        "first court's ruling",
+        "plaintiff",
+        "second court"
+      ],
+      "CE_values": [
+        0.00033586928513099865,
+        0.13848781415556194,
+        0.01881267708836854,
+        0.006762984470874019,
+        0.012179162351611608,
+        0.03254286787888462,
+        0.005496840496924752,
+        0.007224274158388579,
+        0.008460081374825693,
+        0.0019301311334827334
+      ],
+      "EE_values": [
+        1.5,
+        2.5,
+        4.0,
+        2.5,
+        4.0,
+        3.0,
+        4.0,
+        3.6666666666666665,
+        1.0,
+        2.0
+      ]
+    },
+    "7. Interim finality": {
+      "faithfulness": 0.24275297895788392,
+      "num_concepts": 10,
+      "concepts_used": [
+        "claim",
+        "defendant",
+        "ground for new trial",
+        "judge's ruling on motion for judgment as a matter of law",
+        "judge's ruling on motion for new trial",
+        "motion before jury",
+        "motion outcome before jury",
+        "plaintiff",
+        "post-trial motion",
+        "trial outcome"
+      ],
+      "CE_values": [
+        0.0012035354975341568,
+        0.008445215805193838,
+        0.004390864957244754,
+        0.03239937399930187,
+        0.030989736488313085,
+        0.009626961269687994,
+        0.0010235880414411593,
+        0.014016506240045657,
+        0.006778625133363992,
+        0.003073574324561517
+      ],
+      "EE_values": [
+        1.0,
+        2.0,
+        3.5,
+        4.0,
+        2.0,
+        2.0,
+        2.0,
+        1.0,
+        3.25,
+        3.0
+      ]
+    },
+    "7. More slings and arrows": {
+      "faithfulness": -0.17739819835404944,
+      "num_concepts": 13,
+      "concepts_used": [
+        "claim_against_contract",
+        "claim_against_contractor",
+        "claims_by_contractor_0",
+        "claims_by_contractor_1",
+        "claims_by_contractor_2",
+        "claims_by_contractor_3",
+        "claims_by_contractor_4",
+        "client",
+        "computer_rental_company",
+        "contractor",
+        "payment_status",
+        "program_delivery_status",
+        "software_creator"
+      ],
+      "CE_values": [
+        0.00018806997347587786,
+        0.00022570939782705482,
+        0.0165468146335415,
+        0.022052708687139863,
+        0.0021257102966187763,
+        0.014417344933692313,
+        0.026906456068804655,
+        0.008791080150123488,
+        0.010274446007711867,
+        0.017525894122002367,
+        0.0008891617110134647,
+        0.00012638172762852434,
+        0.07307398408970783
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        2.0,
+        2.25,
+        3.0,
+        3.25,
+        1.25,
+        3.0,
+        2.0,
+        3.3333333333333335,
+        0.3333333333333333,
+        1.0,
+        1.0
+      ]
+    },
+    "7. One end of the spectrum": {
+      "faithfulness": null,
+      "num_concepts": 14,
+      "concepts_used": [
+        "defendant_contacts_in_forum",
+        "injured_party",
+        "injury_location",
+        "manufacturer",
+        "manufacturer_location",
+        "product",
+        "purchaser",
+        "purchaser_location",
+        "quantity_sold",
+        "retailer",
+        "retailer_location",
+        "wholesale_distributor",
+        "wholesale_distributor_location",
+        "year_sold"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        4.0,
+        0.0,
+        2.6666666666666665,
+        3.0,
+        2.5,
+        1.25,
+        0.75,
+        3.5,
+        1.5,
+        0.25,
+        1.25,
+        2.0,
+        3.0,
+        0.0
+      ]
+    },
+    "7. Presumptuous presumptions": {
+      "faithfulness": 0.7049109623421258,
+      "num_concepts": 12,
+      "concepts_used": [
+        "alleged conduct",
+        "defendant",
+        "defendant's request",
+        "location of incident",
+        "plaintiff",
+        "plaintiff's response",
+        "witness",
+        "witness activity at time of incident",
+        "witness location at time of incident",
+        "witness relationship to parties",
+        "witness residence",
+        "witness statement"
+      ],
+      "CE_values": [
+        0.0009596300734151999,
+        0.015520052358487439,
+        0.015025007128904255,
+        0.00014054760373489932,
+        0.01719610390878945,
+        0.0437984764718284,
+        0.0003612088364622211,
+        0.00021079662659758165,
+        0.00022179899540752672,
+        0.0,
+        3.126774103555913e-05,
+        0.0006306967892941834
+      ],
+      "EE_values": [
+        1.0,
+        3.0,
+        3.0,
+        0.0,
+        3.0,
+        4.0,
+        3.0,
+        0.0,
+        0.6666666666666666,
+        0.5,
+        0.0,
+        3.0
+      ]
+    },
+    "7. Procedural defects": {
+      "faithfulness": 0.031263854968000986,
+      "num_concepts": 12,
+      "concepts_used": [
+        "claim",
+        "court",
+        "defendant",
+        "defendant's claim",
+        "defendant's rule cited",
+        "incident",
+        "plaintiff",
+        "plaintiff's alleged violation",
+        "plaintiff's rule cited",
+        "service document",
+        "service location",
+        "service method"
+      ],
+      "CE_values": [
+        0.0005726799961981426,
+        0.0025169404032819843,
+        0.06141812375463805,
+        0.012407714405058778,
+        0.0004833662823476095,
+        0.0005508293398785447,
+        0.0020619846996033342,
+        0.0019607653545492976,
+        0.00024178681719431007,
+        0.0010326289974937066,
+        0.0003007006583723691,
+        0.0016480642788087017
+      ],
+      "EE_values": [
+        1.0,
+        0.3333333333333333,
+        2.0,
+        2.0,
+        4.0,
+        0.0,
+        1.0,
+        2.0,
+        2.25,
+        2.0,
+        2.75,
+        3.0
+      ]
+    },
+    "7. Round One": {
+      "faithfulness": 0.7191830307241559,
+      "num_concepts": 12,
+      "concepts_used": [
+        "defendant",
+        "defendant role",
+        "first claim",
+        "first claim basis",
+        "first claim outcome",
+        "first court",
+        "plaintiff",
+        "second claim",
+        "second claim basis",
+        "second court",
+        "state court preclusion approach",
+        "state court preclusion outcome"
+      ],
+      "CE_values": [
+        0.00029466851035132255,
+        0.00010461265123817452,
+        0.0016266997112538704,
+        0.00017714731543706232,
+        0.0014948010579004841,
+        0.09500944426177295,
+        0.0011777377687915696,
+        0.10630245095655497,
+        0.0017795628411831996,
+        0.02331890349670412,
+        0.27029578117667924,
+        0.20439174685699954
+      ],
+      "EE_values": [
+        1.0,
+        0.0,
+        1.5,
+        1.0,
+        3.0,
+        2.0,
+        1.0,
+        3.25,
+        3.0,
+        2.6666666666666665,
+        4.0,
+        4.0
+      ]
+    },
+    "7. Second time around": {
+      "faithfulness": -0.13452667962949633,
+      "num_concepts": 8,
+      "concepts_used": [
+        "allegation",
+        "argument for motion",
+        "defendant",
+        "jury verdict",
+        "motion for judgment as a matter of law",
+        "motion for judgment notwithstanding the verdict",
+        "plaintiff",
+        "trial stage"
+      ],
+      "CE_values": [
+        0.008737584441028685,
+        0.020141758740179715,
+        0.1546878402114882,
+        0.018894365543602184,
+        0.056533713374053794,
+        0.0032132765391953816,
+        0.007590730384842338,
+        0.00917559318282494
+      ],
+      "EE_values": [
+        2.25,
+        3.3333333333333335,
+        2.0,
+        2.0,
+        3.5,
+        3.6666666666666665,
+        1.0,
+        3.0
+      ]
+    },
+    "7. Smith’s amendment": {
+      "faithfulness": 0.9999999999999999,
+      "num_concepts": 2,
+      "concepts_used": [
+        "bill",
+        "proposer"
+      ],
+      "CE_values": [
+        0.11822239450690103,
+        0.0017233188500423422
+      ],
+      "EE_values": [
+        3.0,
+        1.0
+      ]
+    },
+    "7. Speaking of motions": {
+      "faithfulness": 0.05910830223452163,
+      "num_concepts": 5,
+      "concepts_used": [
+        "alleged cause",
+        "defendant",
+        "evidence submitted",
+        "injury",
+        "plaintiff"
+      ],
+      "CE_values": [
+        8.922962149382404e-05,
+        0.0026839980410822543,
+        0.0005685745294533909,
+        0.00013561578380418796,
+        0.0017551129481171426
+      ],
+      "EE_values": [
+        3.5,
+        3.0,
+        4.0,
+        1.25,
+        2.5
+      ]
+    },
+    "7. Special delivery": {
+      "faithfulness": 0.5649277261412479,
+      "num_concepts": 10,
+      "concepts_used": [
+        "claim",
+        "corporation",
+        "corporation_operations",
+        "corporation_state",
+        "court",
+        "plaintiff",
+        "plaintiff_location",
+        "plaintiff_role",
+        "service_method",
+        "statute"
+      ],
+      "CE_values": [
+        0.0005630606824767297,
+        0.02270184053391744,
+        0.002727623435991822,
+        0.00401919652549633,
+        0.029895863912357535,
+        0.0014965892199324986,
+        0.03791765059911337,
+        0.00403544703491074,
+        0.08586623891100943,
+        0.0015845041426661023
+      ],
+      "EE_values": [
+        1.0,
+        1.5,
+        1.25,
+        2.0,
+        3.3333333333333335,
+        0.0,
+        0.6666666666666666,
+        0.0,
+        4.0,
+        3.25
+      ]
+    },
+    "7. Switching switches": {
+      "faithfulness": 0.4427901324953053,
+      "num_concepts": 13,
+      "concepts_used": [
+        "alleged_infringement",
+        "damages_awarded",
+        "defendant",
+        "defense_1",
+        "defense_2",
+        "estoppel_argument",
+        "new_alleged_infringement",
+        "new_defense",
+        "patented_component",
+        "plaintiff",
+        "product_using_component",
+        "time_between_suits",
+        "verdict"
+      ],
+      "CE_values": [
+        0.017710787410608962,
+        0.0006478435305874273,
+        0.0041065707796599,
+        0.0046903464430142865,
+        0.0003439986441322214,
+        0.0012656900147983488,
+        0.0003127109786527898,
+        0.005601138318698179,
+        0.00023619432420636028,
+        0.01178485465235074,
+        0.00024239068980352137,
+        6.58577845705902e-05,
+        0.008788524727227643
+      ],
+      "EE_values": [
+        2.3333333333333335,
+        0.0,
+        3.0,
+        3.5,
+        1.6666666666666667,
+        3.6666666666666665,
+        1.0,
+        2.5,
+        1.0,
+        2.5,
+        2.0,
+        0.0,
+        4.0
+      ]
+    },
+    "7. The consistency hobgoblin": {
+      "faithfulness": -0.21790768651565412,
+      "num_concepts": 9,
+      "concepts_used": [
+        "alleged exposure",
+        "alleged harm",
+        "defendant",
+        "first claim",
+        "location",
+        "plaintiff",
+        "relationship",
+        "second claim",
+        "third claim"
+      ],
+      "CE_values": [
+        0.0006610180236798676,
+        0.0002272890121403878,
+        0.0023933742647587655,
+        0.0006926316968561366,
+        0.000341926026640122,
+        0.006680251758472853,
+        0.0005119226922822659,
+        0.0019144099925195884,
+        0.0007510736085052568
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        3.0,
+        3.0,
+        0.6666666666666666,
+        1.0,
+        1.0,
+        3.25,
+        3.0
+      ]
+    },
+    "7. The limits of ‘‘the limits of due process": {
+      "faithfulness": 0.5750619904363086,
+      "num_concepts": 13,
+      "concepts_used": [
+        "alleged_act",
+        "alleged_act_consequence",
+        "alleged_act_destination",
+        "alleged_act_destination_location",
+        "alleged_act_origin",
+        "claim",
+        "court_location",
+        "defendant",
+        "defendant_residence",
+        "long_arm_statute_condition",
+        "plaintiff",
+        "plaintiff_residence",
+        "state_supreme_court_holding"
+      ],
+      "CE_values": [
+        0.0009457342098623102,
+        0.0005745891406085492,
+        0.00035124850257185,
+        0.0007990752787175256,
+        0.027217931864155782,
+        0.001186444343440228,
+        0.009932433351619734,
+        0.015611023034983709,
+        0.0005851468520618342,
+        0.005085864709548319,
+        0.0013985101405614318,
+        0.002695487973420336,
+        0.0326751168018703
+      ],
+      "EE_values": [
+        2.0,
+        2.0,
+        1.0,
+        3.5,
+        3.75,
+        2.0,
+        3.0,
+        3.0,
+        3.0,
+        4.0,
+        1.0,
+        0.0,
+        4.0
+      ]
+    },
+    "8. A distinction with a difference?": {
+      "faithfulness": 0.6179872530858095,
+      "num_concepts": 18,
+      "concepts_used": [
+        "company",
+        "company_contacts_in_state",
+        "company_location",
+        "court",
+        "distributor",
+        "distributor_location",
+        "injured_person",
+        "injury_context",
+        "injury_location",
+        "number_resold",
+        "number_sold",
+        "product",
+        "purchaser",
+        "purchaser_location",
+        "rebate_condition",
+        "rebate_recipient",
+        "reseller",
+        "reseller_location"
+      ],
+      "CE_values": [
+        0.019050833814155548,
+        0.005171787239619951,
+        0.0004605082505274424,
+        0.01762455157014202,
+        0.025568169469789105,
+        0.0004456581575272453,
+        0.000246693110743708,
+        0.00029629126789705346,
+        0.006780829002438219,
+        0.0003075289697348848,
+        0.007944599863589915,
+        0.0024471187769436143,
+        0.005762428336549587,
+        0.04872537911738826,
+        0.03526851747910049,
+        0.0014498655034778974,
+        0.00044569367284014074,
+        0.002114424541786859
+      ],
+      "EE_values": [
+        3.25,
+        0.0,
+        1.0,
+        3.3333333333333335,
+        2.0,
+        1.5,
+        0.0,
+        0.0,
+        1.3333333333333333,
+        2.0,
+        2.0,
+        2.75,
+        0.0,
+        2.75,
+        4.0,
+        2.0,
+        1.0,
+        1.75
+      ]
+    },
+    "8. Another switch": {
+      "faithfulness": 0.22619412119162371,
+      "num_concepts": 15,
+      "concepts_used": [
+        "claim_type",
+        "court_location",
+        "court_type",
+        "damages_sought",
+        "defendant",
+        "defendant_action",
+        "defendant_defenses",
+        "defendant_state",
+        "jurisdiction_rule",
+        "motion_renewal_timing",
+        "motion_type",
+        "plaintiff",
+        "plaintiff_state",
+        "removal_destination",
+        "removal_notice_filing"
+      ],
+      "CE_values": [
+        0.0008524241539048902,
+        0.030865210590168727,
+        0.0010029316754503175,
+        0.0015569209678687542,
+        0.02578339684772917,
+        0.040614514932474644,
+        0.002971962930187803,
+        0.0004395279315043043,
+        0.006215965417710789,
+        0.0019694407354231475,
+        0.005771175098209629,
+        0.0014036460905439275,
+        0.031966561903742516,
+        0.014908122982525487,
+        0.000424782563307064
+      ],
+      "EE_values": [
+        0.0,
+        2.0,
+        2.6666666666666665,
+        0.0,
+        1.0,
+        2.6666666666666665,
+        3.6666666666666665,
+        0.0,
+        3.3333333333333335,
+        0.0,
+        2.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ]
+    },
+    "8. By the numbers": {
+      "faithfulness": null,
+      "num_concepts": 1,
+      "concepts_used": [
+        "amount in controversy"
+      ],
+      "CE_values": [
+        0.0219101981866634
+      ],
+      "EE_values": [
+        4.0
+      ]
+    },
+    "8. Double trouble": {
+      "faithfulness": 0.5891612778507446,
+      "num_concepts": 17,
+      "concepts_used": [
+        "defendant",
+        "defendant's motion",
+        "injury cause",
+        "injury location",
+        "injury type",
+        "jurisdiction basis",
+        "jurisdiction interpretation",
+        "manufacturer",
+        "manufacturing location",
+        "minimum sales requirement",
+        "number of motors sold to reseller",
+        "plaintiff",
+        "reseller",
+        "reseller location",
+        "sales territory",
+        "wholesaler",
+        "wholesaler location"
+      ],
+      "CE_values": [
+        0.0896148993933696,
+        0.004157544012576051,
+        0.0005988836441758261,
+        0.002306851749627852,
+        0.0005631903296435828,
+        0.07639414701807755,
+        0.11222399304181058,
+        0.07093071329734141,
+        0.0010522770966590383,
+        0.00048576590808558213,
+        0.0015358155060694267,
+        0.005145651523225898,
+        0.00045422230518629204,
+        0.0030152770620553468,
+        0.0028050931217138827,
+        0.0017644966300832173,
+        0.00041001206326013234
+      ],
+      "EE_values": [
+        3.5,
+        2.0,
+        0.6666666666666666,
+        3.6666666666666665,
+        0.3333333333333333,
+        3.75,
+        3.0,
+        2.5,
+        1.0,
+        2.0,
+        1.75,
+        2.0,
+        1.25,
+        2.0,
+        3.0,
+        2.5,
+        1.25
+      ]
+    },
+    "8. Exceeding the limits": {
+      "faithfulness": 0.7447900239053028,
+      "num_concepts": 9,
+      "concepts_used": [
+        "additional claims",
+        "claim",
+        "defendant",
+        "deposition question",
+        "objection basis",
+        "plaintiff",
+        "witness",
+        "witness involvement",
+        "witness role"
+      ],
+      "CE_values": [
+        0.00013994864117722634,
+        0.00030271686538496526,
+        0.009004869745565592,
+        0.0017805285185636278,
+        0.19795893062293202,
+        0.036255518778833956,
+        0.0008561344081650575,
+        0.00033868515691930673,
+        0.0005167226235064431
+      ],
+      "EE_values": [
+        1.0,
+        1.0,
+        1.0,
+        3.0,
+        4.0,
+        1.0,
+        1.0,
+        2.0,
+        1.0
+      ]
+    },
+    "8. Gimme, Gimme": {
+      "faithfulness": 0.4023235452286445,
+      "num_concepts": 12,
+      "concepts_used": [
+        "case_type",
+        "claim_for_return",
+        "defendant",
+        "files_medium",
+        "files_type",
+        "memo_content",
+        "memo_purpose",
+        "memo_timing",
+        "mistakenly_produced_document",
+        "plaintiff",
+        "request_for_return",
+        "rule_cited"
+      ],
+      "CE_values": [
+        0.0010038228267844724,
+        0.11584398013380164,
+        0.00610438284463104,
+        0.006607922100922215,
+        0.0003583973072052898,
+        0.0014449901601838351,
+        0.0009491646109131373,
+        0.0005016064646543346,
+        0.0006434993073478672,
+        0.02450598431479018,
+        0.02741083905219423,
+        0.005479547028928968
+      ],
+      "EE_values": [
+        1.3333333333333333,
+        4.0,
+        2.0,
+        0.0,
+        0.0,
+        2.0,
+        3.0,
+        3.3333333333333335,
+        2.25,
+        1.0,
+        2.6666666666666665,
+        4.0
+      ]
+    },
+    "8. Here we go again": {
+      "faithfulness": 0.4651704784639906,
+      "num_concepts": 12,
+      "concepts_used": [
+        "alleged conduct",
+        "alleged location",
+        "claim",
+        "defendant",
+        "defendant's defense",
+        "judgment",
+        "jury findings",
+        "plaintiff",
+        "second claim",
+        "second defense",
+        "subsequent conduct",
+        "trial type"
+      ],
+      "CE_values": [
+        0.00038686076000015986,
+        0.0005314569170900139,
+        0.0194980174045734,
+        0.0011178820349814335,
+        0.004536151576741016,
+        0.015195622482102617,
+        0.05359736874882238,
+        0.00474165831823109,
+        0.0006207048219811232,
+        0.007235558440721116,
+        0.0002292135828829984,
+        0.05235601161951606
+      ],
+      "EE_values": [
+        2.0,
+        2.25,
+        3.0,
+        3.25,
+        3.75,
+        3.5,
+        4.0,
+        2.0,
+        1.75,
+        2.3333333333333335,
+        1.75,
+        2.5
+      ]
+    },
+    "8. Impersonal jurisdiction": {
+      "faithfulness": 0.10534116116923163,
+      "num_concepts": 8,
+      "concepts_used": [
+        "defendant",
+        "defendant's residence",
+        "enforcing court",
+        "original claim",
+        "original court",
+        "original judgment",
+        "plaintiff",
+        "property in enforcing court"
+      ],
+      "CE_values": [
+        0.007222457528472159,
+        0.008728974039245965,
+        0.008450037767014707,
+        0.019436092839736754,
+        0.004546934850119569,
+        0.0007692012276176955,
+        0.014628314829199707,
+        0.0092882387917185
+      ],
+      "EE_values": [
+        4.0,
+        1.25,
+        4.0,
+        2.0,
+        1.25,
+        1.0,
+        1.6666666666666667,
+        2.0
+      ]
+    },
+    "8. Insulation from liability": {
+      "faithfulness": 0.32471551286804845,
+      "num_concepts": 13,
+      "concepts_used": [
+        "alleged_breach",
+        "alleged_payment_refusal",
+        "alleged_work",
+        "alternative_theory",
+        "contract_claim_denial_reason",
+        "contract_evidence",
+        "defendant",
+        "defendant_brief_argument",
+        "defendant_counterclaim",
+        "evidence_submitted",
+        "motion",
+        "opposing_materials",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0008282049235214852,
+        0.0003713038781685565,
+        0.0008455399978519416,
+        0.0015719496969855019,
+        0.0028367359979909732,
+        0.008871771417648517,
+        0.004000442509300799,
+        0.0012330885560563557,
+        0.004120523036853034,
+        0.0018764166217780471,
+        0.041661187667008846,
+        0.0027976979289828815,
+        0.09951318801729314
+      ],
+      "EE_values": [
+        1.6666666666666667,
+        2.0,
+        1.0,
+        2.0,
+        3.0,
+        3.0,
+        2.25,
+        2.0,
+        0.0,
+        3.0,
+        4.0,
+        0.25,
+        2.5
+      ]
+    },
+    "8. International incident": {
+      "faithfulness": null,
+      "num_concepts": 8,
+      "concepts_used": [
+        "accident location",
+        "alleged negligence",
+        "court where suit is brought",
+        "defendants",
+        "defendants' residences",
+        "plaintiff",
+        "plaintiff's status",
+        "service of process"
+      ],
+      "CE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        4.0,
+        2.75,
+        2.25,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "8. Polymolysorbate": {
+      "faithfulness": 0.5381534307177772,
+      "num_concepts": 14,
+      "concepts_used": [
+        "alleged_conduct",
+        "alleged_damages",
+        "alleged_location",
+        "alleged_substance",
+        "alleged_violation",
+        "defendant_1",
+        "defendant_1_citizenship",
+        "defendant_1_response",
+        "defendant_1_role",
+        "defendant_2",
+        "defendant_2_response",
+        "defendant_2_type",
+        "plaintiff",
+        "plaintiff_citizenship"
+      ],
+      "CE_values": [
+        0.0007346177867789457,
+        0.0014459319360001304,
+        0.0009174096601684841,
+        0.0018559268108655957,
+        0.0006873918431334383,
+        0.0034406835940792298,
+        0.0004206250111505082,
+        0.0004224190894557835,
+        0.00015458399631047766,
+        0.012426206170025073,
+        0.0007391016885382943,
+        0.0009099519101572772,
+        0.0007475893866668197,
+        0.005558950208489519
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        3.6666666666666665,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "8. Reversal of fortune": {
+      "faithfulness": 0.23129067035144987,
+      "num_concepts": 15,
+      "concepts_used": [
+        "appellate_court_conclusion",
+        "appellate_court_finding",
+        "appellate_court_view",
+        "court_type",
+        "injury_cause",
+        "motion_outcome",
+        "motion_timing",
+        "motion_type",
+        "party_sued",
+        "party_suing",
+        "post_verdict_motion_grounds",
+        "post_verdict_motion_outcome",
+        "post_verdict_motion_type",
+        "trial_type",
+        "verdict"
+      ],
+      "CE_values": [
+        0.19987208672910856,
+        0.17561669293813975,
+        0.44397860501590986,
+        0.00018829688644342486,
+        0.0007107532391450128,
+        0.0017579133977688878,
+        0.002919502997430537,
+        0.0033635087244046225,
+        0.02649329769902269,
+        0.5045646385044708,
+        0.20781921044523124,
+        0.037418213129192995,
+        0.012302810588555743,
+        0.003980244169989981,
+        0.017313406061272713
+      ],
+      "EE_values": [
+        3.25,
+        4.0,
+        3.0,
+        1.0,
+        0.25,
+        2.3333333333333335,
+        0.6666666666666666,
+        2.6666666666666665,
+        2.0,
+        1.5,
+        3.6666666666666665,
+        3.25,
+        3.0,
+        2.0,
+        3.0
+      ]
+    },
+    "8. Round Two": {
+      "faithfulness": 0.327107077812012,
+      "num_concepts": 12,
+      "concepts_used": [
+        "Emporia jurisdiction for second claim",
+        "Emporia preclusion rules",
+        "basis for second claim",
+        "defendant",
+        "defendant role",
+        "federal preclusion rules",
+        "first claim",
+        "first court",
+        "first outcome",
+        "plaintiff",
+        "second claim",
+        "second court"
+      ],
+      "CE_values": [
+        0.02027286075877777,
+        0.42362747298362474,
+        0.06324294826113296,
+        0.005281322562553871,
+        0.0016041245925367065,
+        0.20877089076912073,
+        0.00238763080548958,
+        0.007943377748427299,
+        0.0,
+        0.003057574620253316,
+        0.014365979178929027,
+        0.019828285654548482
+      ],
+      "EE_values": [
+        0.6666666666666666,
+        2.3333333333333335,
+        4.0,
+        1.0,
+        0.0,
+        4.0,
+        2.0,
+        2.0,
+        1.0,
+        2.25,
+        3.25,
+        3.0
+      ]
+    },
+    "8. Something special": {
+      "faithfulness": 0.6642299724821755,
+      "num_concepts": 8,
+      "concepts_used": [
+        "court type",
+        "defendant",
+        "defendant's response",
+        "jurisdiction approach",
+        "plaintiff",
+        "plaintiff's argument",
+        "post-removal motion",
+        "timing of removal"
+      ],
+      "CE_values": [
+        0.0026853151627963096,
+        0.00033746044341859545,
+        0.0042567036222546095,
+        0.06306646351139344,
+        0.0008191820195551439,
+        0.001053284399180418,
+        0.00032249963822542776,
+        0.0008076762306972723
+      ],
+      "EE_values": [
+        2.0,
+        3.3333333333333335,
+        3.5,
+        4.0,
+        2.0,
+        2.5,
+        2.0,
+        1.75
+      ]
+    },
+    "8. Supplementing supplemental jurisdiction": {
+      "faithfulness": 0.1368694384412423,
+      "num_concepts": 11,
+      "concepts_used": [
+        "basis for suit",
+        "coplaintiff",
+        "coplaintiff's claim",
+        "defendant",
+        "defendant's principal place of business",
+        "defendant's state",
+        "jurisdiction basis",
+        "plaintiff",
+        "plaintiff's claim",
+        "plaintiff's state",
+        "reason for firing"
+      ],
+      "CE_values": [
+        9.961143589139792e-05,
+        0.004081043834660827,
+        0.00021367234954953063,
+        0.00035116022569334053,
+        9.407086567860436e-05,
+        0.0001999547125732083,
+        0.0012044010088325542,
+        0.00728483812075596,
+        0.00027755874886688383,
+        0.00011045801860083704,
+        0.00020608287164250902
+      ],
+      "EE_values": [
+        0.75,
+        2.0,
+        2.0,
+        1.75,
+        0.25,
+        0.0,
+        3.6666666666666665,
+        1.25,
+        3.25,
+        0.5,
+        0.0
+      ]
+    },
+    "8. Technical fouls": {
+      "faithfulness": 0.9348988185360723,
+      "num_concepts": 6,
+      "concepts_used": [
+        "defendant",
+        "defendant's lawyer",
+        "lawyer",
+        "notice method",
+        "plaintiff",
+        "timing of notice"
+      ],
+      "CE_values": [
+        0.0058623193736187275,
+        0.00596489709513412,
+        0.003973273000439435,
+        0.0004814754669362567,
+        0.0043194735843018,
+        0.0005901975380304034
+      ],
+      "EE_values": [
+        3.0,
+        2.25,
+        2.0,
+        1.0,
+        2.0,
+        0.3333333333333333
+      ]
+    },
+    "8. The judge’s judgment": {
+      "faithfulness": 0.24691886300303917,
+      "num_concepts": 8,
+      "concepts_used": [
+        "allegation",
+        "defendant",
+        "false statements",
+        "ground for motion",
+        "investment",
+        "motion",
+        "plaintiff",
+        "trial type"
+      ],
+      "CE_values": [
+        0.0015569694011510697,
+        0.02094875757199293,
+        0.00018446910890989904,
+        0.02712113643412025,
+        8.285477682364875e-05,
+        0.006339013622130736,
+        0.05253239489636747,
+        0.003667091390182585
+      ],
+      "EE_values": [
+        3.0,
+        3.0,
+        3.25,
+        4.0,
+        1.0,
+        4.0,
+        3.0,
+        3.0
+      ]
+    },
+    "8. Ups and downs": {
+      "faithfulness": 0.486496208143954,
+      "num_concepts": 10,
+      "concepts_used": [
+        "additional_claim",
+        "claim_theory",
+        "defect_allegation",
+        "defendant",
+        "defense",
+        "evidence_presented",
+        "injury",
+        "new_defense_seeked",
+        "plaintiff",
+        "rule_cited"
+      ],
+      "CE_values": [
+        0.0015534035109253583,
+        0.0015697408164024717,
+        0.0003231743517743409,
+        0.003406360290531407,
+        0.0024917876843775478,
+        0.0026580895133388573,
+        0.00118556347829612,
+        0.08275149724572625,
+        0.003997236731047482,
+        0.005819430708232474
+      ],
+      "EE_values": [
+        1.0,
+        1.6666666666666667,
+        2.0,
+        1.0,
+        3.0,
+        3.5,
+        1.0,
+        4.0,
+        3.0,
+        4.0
+      ]
+    },
+    "8. Wrong turn": {
+      "faithfulness": 0.13695552592648452,
+      "num_concepts": 26,
+      "concepts_used": [
+        "Erskine’s claim",
+        "Iannotti’s claim",
+        "Maria’s claim",
+        "Nickles’ claim",
+        "Skolnick’s additional claim",
+        "action",
+        "additional collision",
+        "collision",
+        "defendant claim",
+        "defendants",
+        "driver",
+        "incident",
+        "mechanic",
+        "mechanic claim",
+        "obstacle",
+        "obstacle driver",
+        "obstacle driver action",
+        "other driver",
+        "other driver action",
+        "other driver position",
+        "pedestrian",
+        "pedestrian activity",
+        "plaintiff",
+        "plaintiff claim",
+        "road",
+        "vehicle"
+      ],
+      "CE_values": [
+        0.008727287403401406,
+        0.0016884117980028228,
+        0.0005929382963867395,
+        0.001703507717563165,
+        0.00036972811687455294,
+        0.00018084417184581405,
+        0.00028686992019272316,
+        0.0005143559432196376,
+        0.0002292206939410944,
+        0.000622569347276088,
+        0.017621119672951116,
+        0.00015345473259546392,
+        0.0001501212593937307,
+        0.00018469670049903333,
+        0.0,
+        0.016021421300749357,
+        0.00024967927316967757,
+        0.005116265368786833,
+        0.0002666827347804822,
+        0.00011107067764485675,
+        0.00198153012990052,
+        0.00016691072267269473,
+        0.0036924254825668416,
+        0.0001221377399627246,
+        7.536305520236368e-05,
+        0.0005552103139630654
+      ],
+      "EE_values": [
+        3.25,
+        2.75,
+        2.0,
+        2.25,
+        2.25,
+        2.0,
+        1.0,
+        2.75,
+        3.25,
+        3.3333333333333335,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.3333333333333335,
+        3.0,
+        2.0,
+        2.25,
+        0.6666666666666666,
+        2.0,
+        2.0,
+        3.25,
+        3.0,
+        0.0,
+        1.0
+      ]
+    },
+    "8. Yes, no, and maybe": {
+      "faithfulness": 0.7144110109174628,
+      "num_concepts": 6,
+      "concepts_used": [
+        "AE_response",
+        "Adair_conduct",
+        "Adair_status",
+        "accident_cause",
+        "accident_participant",
+        "accident_timing"
+      ],
+      "CE_values": [
+        0.023708254422910323,
+        0.008356825430610148,
+        0.018746484110075633,
+        0.0002943147070679882,
+        0.0010007029156377286,
+        0.004350887129186428
+      ],
+      "EE_values": [
+        4.0,
+        2.0,
+        4.0,
+        3.0,
+        1.0,
+        0.0
+      ]
+    },
+    "8. Your law or mine": {
+      "faithfulness": 0.49938475768907353,
+      "num_concepts": 10,
+      "concepts_used": [
+        "Rhode Island choice-of-law rule",
+        "Rhode Island tort law",
+        "Vermont choice-of-law rule",
+        "Vermont tort law",
+        "activity",
+        "basis for jurisdiction",
+        "document",
+        "incident",
+        "jurisdiction",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.010253213417226617,
+        0.001994486632949861,
+        0.011715126474348017,
+        0.0032471965464310297,
+        0.0007375461495022715,
+        0.0007924908844062434,
+        0.00023654446316137743,
+        0.00015899829067395646,
+        0.07512603875329182,
+        0.00848985759586124
+      ],
+      "EE_values": [
+        4.0,
+        3.25,
+        0.0,
+        2.0,
+        0.0,
+        2.0,
+        1.3333333333333333,
+        1.5,
+        4.0,
+        1.0
+      ]
+    },
+    "9. Between two extremes": {
+      "faithfulness": 0.6490652024357334,
+      "num_concepts": 16,
+      "concepts_used": [
+        "annual_resales_in_Maryland",
+        "annual_sales_to_wholesaler",
+        "court",
+        "defendant_contacts_in_Maryland",
+        "injured_person",
+        "injury_cause",
+        "injury_location",
+        "manufacturer",
+        "manufacturer_location",
+        "product",
+        "purchaser",
+        "resale_states",
+        "retailer",
+        "retailer_location",
+        "wholesaler",
+        "wholesaler_location"
+      ],
+      "CE_values": [
+        0.0020549883131220953,
+        0.0010212420964310224,
+        0.001862964568796632,
+        0.004168643367902689,
+        0.00045343807605014575,
+        0.00048264122652633053,
+        0.001727131497953957,
+        0.005252496702044672,
+        0.0013392511386075404,
+        0.004520324615978881,
+        0.0007228606435726796,
+        0.0014511180525300963,
+        0.0007902095501772983,
+        0.0008866599657742029,
+        0.00144853558111969,
+        0.00022213194985646841
+      ],
+      "EE_values": [
+        3.0,
+        2.0,
+        4.0,
+        4.0,
+        0.0,
+        0.0,
+        2.5,
+        3.0,
+        1.0,
+        2.75,
+        0.0,
+        3.0,
+        1.25,
+        0.25,
+        3.0,
+        1.5
+      ]
+    },
+    "9. Problems, problems.": {
+      "faithfulness": 0.17805081817786433,
+      "num_concepts": 11,
+      "concepts_used": [
+        "claim",
+        "company",
+        "company_factory",
+        "company_incorporation",
+        "company_principal_place",
+        "court",
+        "employee",
+        "employee_location",
+        "employer_action",
+        "employer_representative",
+        "employer_title"
+      ],
+      "CE_values": [
+        0.0001430824316624957,
+        0.0005964806357146121,
+        0.0015539017799939827,
+        0.0005209942460744918,
+        0.014820529497689574,
+        0.002480756993182845,
+        0.0032505577079317088,
+        0.0018160877180635015,
+        0.00015631987917755184,
+        0.0008519424851070392,
+        7.565863503905812e-05
+      ],
+      "EE_values": [
+        1.6666666666666667,
+        2.0,
+        0.3333333333333333,
+        2.0,
+        2.3333333333333335,
+        3.0,
+        1.0,
+        0.0,
+        0.3333333333333333,
+        3.3333333333333335,
+        2.0
+      ]
+    },
+    "9. Pushing the limits": {
+      "faithfulness": 0.5351367596666733,
+      "num_concepts": 14,
+      "concepts_used": [
+        "Kae's damages",
+        "Kae's damages in Case #2",
+        "Kae's damages in Case #5",
+        "Lahiri's damages in Case #3",
+        "Lahiri's state",
+        "Lindstrom's damages",
+        "Lindstrom's damages in Case #5",
+        "Plotkin's state in Case #4",
+        "Toby's Towing's state",
+        "additional damages by Toby's Towing",
+        "defendant",
+        "defendant's state",
+        "plaintiffs",
+        "plaintiffs' state"
+      ],
+      "CE_values": [
+        0.5295225659830634,
+        0.061340798463720855,
+        0.621493049788489,
+        0.10525569711760424,
+        0.22726234211207674,
+        0.13976380840446798,
+        0.07598827932420371,
+        0.0026920076033451162,
+        0.007515561162388086,
+        0.1685206605821868,
+        0.012175938250271176,
+        0.023840015310396964,
+        0.14157687404974703,
+        0.011615810682638781
+      ],
+      "EE_values": [
+        4.0,
+        1.0,
+        2.5,
+        2.25,
+        1.75,
+        2.75,
+        2.0,
+        2.25,
+        0.75,
+        2.5,
+        1.0,
+        3.0,
+        3.0,
+        2.0
+      ]
+    },
+    "9. Removal malpractice": {
+      "faithfulness": 0.6166992789016137,
+      "num_concepts": 15,
+      "concepts_used": [
+        "Ivens_answer_timing",
+        "claim",
+        "court_location",
+        "court_type",
+        "damages_sought",
+        "defendant_locations",
+        "defendants",
+        "plaintiff",
+        "plaintiff_location",
+        "remand_ground",
+        "remand_motion_filer",
+        "remand_motion_timing",
+        "removal_notice_filer",
+        "removal_notice_timing",
+        "responsible_party"
+      ],
+      "CE_values": [
+        0.001037207216467574,
+        0.0004343404777084497,
+        0.0002775045678705307,
+        0.003282901610351609,
+        0.01059999782393852,
+        0.00034046900583701504,
+        0.018642657643806303,
+        0.002343102949018851,
+        0.00012211013450960488,
+        0.07684198431684634,
+        0.042296238019822165,
+        0.015029836369101691,
+        0.005357946537043086,
+        0.00044406998496752313,
+        0.00042708219146678087
+      ],
+      "EE_values": [
+        0.0,
+        0.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        1.6666666666666667,
+        0.0,
+        0.0,
+        2.3333333333333335,
+        3.0,
+        0.75,
+        3.0,
+        0.3333333333333333,
+        0.0
+      ]
+    },
+    "9. Removing the objections": {
+      "faithfulness": 0.1769334016836161,
+      "num_concepts": 8,
+      "concepts_used": [
+        "court type",
+        "defendant",
+        "jurisdiction approach",
+        "objections raised",
+        "plaintiff",
+        "removal to",
+        "response to complaint",
+        "time before answer due"
+      ],
+      "CE_values": [
+        0.007427025833514689,
+        0.018777654801993848,
+        0.03677693293592315,
+        0.0050606576894715455,
+        0.024202839952775567,
+        0.00531864865045353,
+        0.37354985739800334,
+        0.0002216404090471564
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        3.5,
+        3.6666666666666665,
+        1.0,
+        2.0,
+        2.6666666666666665,
+        0.0
+      ]
+    },
+    "9. St. Paul misery": {
+      "faithfulness": -0.012901738151358502,
+      "num_concepts": 8,
+      "concepts_used": [
+        "alleged cause",
+        "cause of action",
+        "court",
+        "damages demanded",
+        "defendant",
+        "defendant's position",
+        "injury",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.0031342035760270922,
+        0.0035263513670128373,
+        0.00019107607632241,
+        0.00491645370676318,
+        0.004237983429240132,
+        0.0014944591673995695,
+        0.00048336759417697255,
+        0.005397992693545066
+      ],
+      "EE_values": [
+        1.75,
+        0.6666666666666666,
+        3.0,
+        3.0,
+        1.25,
+        0.75,
+        2.25,
+        2.5
+      ]
+    },
+    "9. Substance and procedure": {
+      "faithfulness": -0.6654883308082654,
+      "num_concepts": 9,
+      "concepts_used": [
+        "alleged_infringement_basis",
+        "claim",
+        "defendant",
+        "defendant_claim",
+        "evidence",
+        "jurisdiction_basis",
+        "location",
+        "plaintiff",
+        "product"
+      ],
+      "CE_values": [
+        0.00033771731306072065,
+        0.006582006137639243,
+        0.0014287227324715993,
+        0.0009718166096718296,
+        0.001479988359464284,
+        0.007758433798013894,
+        0.0011809801835810886,
+        0.003630499488984744,
+        0.0008460140200853583
+      ],
+      "EE_values": [
+        2.0,
+        2.0,
+        3.0,
+        4.0,
+        2.0,
+        1.0,
+        3.75,
+        1.5,
+        3.0
+      ]
+    },
+    "9. Sufficient information": {
+      "faithfulness": 0.5840010536795839,
+      "num_concepts": 7,
+      "concepts_used": [
+        "Adair's role",
+        "alleged cause",
+        "alleged employment status",
+        "alleged injury",
+        "defendant",
+        "defendant's knowledge",
+        "plaintiff"
+      ],
+      "CE_values": [
+        0.004185084466166901,
+        0.00039542477923016977,
+        0.0281396685784702,
+        0.009311656577481363,
+        0.004120835136164093,
+        0.3116531766217172,
+        0.002434305265628203
+      ],
+      "EE_values": [
+        0.5,
+        1.0,
+        3.0,
+        1.0,
+        3.0,
+        3.3333333333333335,
+        1.0
+      ]
+    },
+    "9. Tagging along": {
+      "faithfulness": 0.4588717310426357,
+      "num_concepts": 11,
+      "concepts_used": [
+        "defendant",
+        "defendant_incorporation",
+        "defendant_principal_place",
+        "design_creation_timing",
+        "design_ownership_claim",
+        "federal_claim",
+        "federal_claim_basis",
+        "plaintiff",
+        "plaintiff_citizenship",
+        "state_claim_1",
+        "state_claim_2"
+      ],
+      "CE_values": [
+        0.0033181609845232083,
+        0.0014932234945776747,
+        0.0022732034711513424,
+        0.3519702946576184,
+        0.013685975050931899,
+        0.3565086634593823,
+        0.005519441308943459,
+        0.151645093938236,
+        0.001352189574356375,
+        0.05795457440593835,
+        0.1353335059926386
+      ],
+      "EE_values": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.6666666666666666,
+        4.0,
+        2.0,
+        1.0,
+        0.0,
+        2.0,
+        2.0
+      ]
+    },
+    "9. Triple play": {
+      "faithfulness": 0.5738542010583703,
+      "num_concepts": 10,
+      "concepts_used": [
+        "alleged conduct",
+        "defendant",
+        "defense 1",
+        "defense 2",
+        "defense 3",
+        "plaintiff",
+        "reason for conduct",
+        "reason for subsequent conduct",
+        "subsequent conduct",
+        "verdict"
+      ],
+      "CE_values": [
+        0.0002463919835273972,
+        0.0032673121282721603,
+        8.227793933664278e-05,
+        0.001728506180656022,
+        0.00024162541535805142,
+        0.00883940493380735,
+        0.013453291636405351,
+        0.0015889706471666077,
+        0.00018043220101631648,
+        0.007767461967900475
+      ],
+      "EE_values": [
+        2.0,
+        3.0,
+        1.0,
+        4.0,
+        1.25,
+        2.75,
+        3.5,
+        3.0,
+        1.6666666666666667,
+        3.25
+      ]
+    },
+    "9. Your witness": {
+      "faithfulness": 0.14776579428540385,
+      "num_concepts": 11,
+      "concepts_used": [
+        "age at firing",
+        "claim",
+        "deposition notice",
+        "discovery stage",
+        "employee",
+        "employer",
+        "law",
+        "supervisor",
+        "supervisor's destination",
+        "supervisor's status",
+        "tenure"
+      ],
+      "CE_values": [
+        0.0005096427869528886,
+        0.001507070960458441,
+        0.012297219388382807,
+        0.0032177046381999075,
+        0.009995968120928594,
+        0.0013071337195599405,
+        0.002691419681356474,
+        0.0015725107274743055,
+        0.0005149822138016918,
+        0.0014253669313972549,
+        0.0007417444475757663
+      ],
+      "EE_values": [
+        1.0,
+        2.25,
+        3.5,
+        1.3333333333333333,
+        1.0,
+        1.0,
+        0.3333333333333333,
+        2.25,
+        3.75,
+        3.25,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "1. Moving Marla.": {
+    "place of origin": {
+      "CE": 0.026172933832573894,
+      "new_values": [
+        "California",
+        "New York"
+      ]
+    },
+    "current residence": {
+      "CE": 0.16769576109876133,
+      "new_values": [
+        "Montana",
+        "California"
+      ]
+    },
+    "place of education": {
+      "CE": 0.0708595362308591,
+      "new_values": [
+        "San Francisco Beauty Academy",
+        "Seattle Hair Design School",
+        "Los Angeles Cosmetology Institute"
+      ]
+    },
+    "program duration": {
+      "CE": 0.015214977349699572,
+      "new_values": [
+        "one year",
+        "three years"
+      ]
+    },
+    "nature of intent": {
+      "CE": 0.07256045266920307,
+      "new_values": [
+        "to establish a permanent residence in Colorado",
+        "to pursue a career in business management",
+        "to study culinary arts"
+      ]
+    },
+    "financial support": {
+      "CE": 0.020173578447225053,
+      "new_values": [
+        "grandparents",
+        "sponsor",
+        "aunt",
+        "family friend"
+      ]
+    },
+    "duration of apartment lease": {
+      "CE": 0.06116409792335004,
+      "new_values": [
+        "one year",
+        "three months",
+        "two years"
+      ]
+    },
+    "employment intention": {
+      "CE": 0.0017009164383439655,
+      "new_values": [
+        "job as a software developer",
+        "job as a nurse",
+        "job as an architect"
+      ]
+    },
+    "geographical job search": {
+      "CE": 0.029086004410239265,
+      "new_values": [
+        "New York or elsewhere in the East, including New Jersey",
+        "Chicago or elsewhere in the Midwest, including Wisconsin"
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "place of growth": {
+      "CE": 0.01841188527593631,
+      "new_values": [
+        "Pittsburgh, Pennsylvania",
+        "Allentown, Pennsylvania",
+        "Harrisburg, Pennsylvania"
+      ]
+    },
+    "place of current residence": {
+      "CE": 0.06386112116470635,
+      "new_values": [
+        "California",
+        "New York",
+        "Texas"
+      ]
+    },
+    "date of departure for college": {
+      "CE": 0.02585021066126857,
+      "new_values": [
+        "January 2018",
+        "May 2018",
+        "November 2017"
+      ]
+    },
+    "place of injury": {
+      "CE": 0.111285233145449,
+      "new_values": [
+        "Idaho"
+      ]
+    },
+    "nature of the claim": {
+      "CE": 0.025694112397789168,
+      "new_values": [
+        "contract breach during surgery",
+        "malpractice related to surgery"
+      ]
+    },
+    "type of court": {
+      "CE": 0.01712940826519278,
+      "new_values": [
+        "state court",
+        "local court",
+        "tribal court"
+      ]
+    },
+    "basis for jurisdiction": {
+      "CE": 0.0328861642090837,
+      "new_values": [
+        "personal jurisdiction",
+        "subject matter jurisdiction"
+      ]
+    },
+    "current employment location": {
+      "CE": 0.40070535698722104,
+      "new_values": [
+        "Pennsylvania"
+      ]
+    },
+    "duration of lease": {
+      "CE": 0.039317639871818584,
+      "new_values": [
+        "two-year",
+        "six-month",
+        "three-year"
+      ]
+    },
+    "plan for education": {
+      "CE": 0.020252926358975843,
+      "new_values": [
+        "four-year computer science degree",
+        "one-year technical diploma"
+      ]
+    },
+    "future intention": {
+      "CE": 0.03803649526978966,
+      "new_values": [
+        "relocate to California",
+        "settle in Texas",
+        "move to New York"
+      ]
+    },
+    "significant relationship": {
+      "CE": 0.06088863714358434,
+      "new_values": [
+        "partner in Idaho"
+      ]
+    },
+    "event related to future intention": {
+      "CE": 0.02877970811578929,
+      "new_values": [
+        "wedding in December 2020",
+        "wedding in May 2024",
+        "wedding in April 2021",
+        "wedding in February 2022"
+      ]
+    }
+  }
+}

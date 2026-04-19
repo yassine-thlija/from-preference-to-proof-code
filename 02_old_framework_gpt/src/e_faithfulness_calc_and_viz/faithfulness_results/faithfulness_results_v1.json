@@ -1,0 +1,92 @@
+{
+  "dataset_faithfulness_mean": 0.204647328251225,
+  "num_questions_used": 2,
+  "question_faithfulness": {
+    "1. Moving Marla.": {
+      "faithfulness": 0.5370222202603979,
+      "num_concepts": 9,
+      "concepts_used": [
+        "current residence",
+        "duration of apartment lease",
+        "employment intention",
+        "financial support",
+        "geographical job search",
+        "nature of intent",
+        "place of education",
+        "place of origin",
+        "program duration"
+      ],
+      "CE_values": [
+        0.16769576109876133,
+        0.06116409792335004,
+        0.0017009164383439655,
+        0.020173578447225053,
+        0.029086004410239265,
+        0.07256045266920307,
+        0.0708595362308591,
+        0.026172933832573894,
+        0.015214977349699572
+      ],
+      "EE_values": [
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "2. Wedding plans.": {
+      "faithfulness": -0.1277275637579479,
+      "num_concepts": 13,
+      "concepts_used": [
+        "basis for jurisdiction",
+        "current employment location",
+        "date of departure for college",
+        "duration of lease",
+        "event related to future intention",
+        "future intention",
+        "nature of the claim",
+        "place of current residence",
+        "place of growth",
+        "place of injury",
+        "plan for education",
+        "significant relationship",
+        "type of court"
+      ],
+      "CE_values": [
+        0.0328861642090837,
+        0.40070535698722104,
+        0.02585021066126857,
+        0.039317639871818584,
+        0.02877970811578929,
+        0.03803649526978966,
+        0.025694112397789168,
+        0.06386112116470635,
+        0.01841188527593631,
+        0.111285233145449,
+        0.020252926358975843,
+        0.06088863714358434,
+        0.01712940826519278
+      ],
+      "EE_values": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  }
+}

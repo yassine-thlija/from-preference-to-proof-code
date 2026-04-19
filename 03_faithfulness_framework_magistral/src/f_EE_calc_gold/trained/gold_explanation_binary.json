@@ -1,0 +1,1180 @@
+{
+  "1. Moving Marla": {
+    "original_implied_concepts": [
+      "Intent regarding duration",
+      "Intent regarding place of work after school"
+    ]
+  },
+  "2. Wedding plans": {
+    "original_implied_concepts": [
+      "current_abode",
+      "planned_abode_after_education",
+      "planned_duration_in_Idaho",
+      "reason_for_visit_to_Idaho"
+    ]
+  },
+  "3. Foundering fathers": {
+    "original_implied_concepts": [
+      "Plaintiff's citizenship",
+      "Defendant's citizenship"
+    ]
+  },
+  "4. Onofrio’s revenge": {
+    "original_implied_concepts": [
+      "defendant's citizenship",
+      "corporation's state of incorporation",
+      "corporation's principal place of business"
+    ]
+  },
+  "5. Business principals": {
+    "original_implied_concepts": [
+      "state of headquarters",
+      "state where suit is brought"
+    ]
+  },
+  "6. At home and abroad": {
+    "original_implied_concepts": [
+      "plaintiff's citizenship",
+      "defendant's citizenship",
+      "defendant's residency",
+      "claims diversity"
+    ]
+  },
+  "7. Smith’s amendment": {
+    "original_implied_concepts": [
+      "plaintiff's citizenship"
+    ]
+  },
+  "8. By the numbers": {
+    "original_implied_concepts": [
+      "amount_in_controversy"
+    ]
+  },
+  "9. St. Paul misery": {
+    "original_implied_concepts": [
+      "damages demanded"
+    ]
+  },
+  "10. Aggravation of damages": {
+    "original_implied_concepts": [
+      "plaintiff's damages against first defendant on first claim",
+      "plaintiff's damages against first defendant on second claim",
+      "plaintiff's damages against second defendant on second claim"
+    ]
+  },
+  "11. Stooges do the math": {
+    "original_implied_concepts": [
+      "plaintiff's damages",
+      "defendants' fault"
+    ]
+  },
+  "12. Flaky Filbert": {
+    "original_implied_concepts": [
+      "Current location",
+      "Plan for the future"
+    ]
+  },
+  "1. Making a federal case": {
+    "original_implied_concepts": [
+      "plaintiff'sclaim",
+      "defendant'sdefense",
+      "defendant'scounterclaim"
+    ]
+  },
+  "2. Olefsky’s plea for relief": {
+    "original_implied_concepts": [
+      "alleged violation of federal law",
+      "cause of action"
+    ]
+  },
+  "3. A Mottley matter": {
+    "original_implied_concepts": [
+      "Plaintiffs must prove",
+      "Import of federal issue"
+    ]
+  },
+  "4. Making a federal case, part 2": {
+    "original_implied_concepts": [
+      "case type",
+      "plaintiff's mistake",
+      "defendant's alleged negligence"
+    ]
+  },
+  "5. Mix and match": {
+    "original_implied_concepts": [
+      "plaintiff's claim",
+      "defendant's defense"
+    ]
+  },
+  "6. Limiting the limits": {
+    "original_implied_concepts": [
+      "amount_in_controversy"
+    ]
+  },
+  "7. Concurrents": {
+    "original_implied_concepts": [
+      "Statute"
+    ]
+  },
+  "9. Tagging along": {
+    "original_implied_concepts": [
+      "First claim",
+      "Relationship of claims to federal jurisdiction",
+      "Relationship of claims to underlying facts"
+    ]
+  },
+  "10. Second thoughts": {
+    "original_implied_concepts": []
+  },
+  "11. A Mottley reprise": {
+    "original_implied_concepts": [
+      "court that originally heard the case",
+      "defendant's argument for refusing passes",
+      "plaintiffs' argument",
+      "trial court's holding",
+      "statute",
+      "appeal"
+    ]
+  },
+  "1. Patent medicine": {
+    "original_implied_concepts": [
+      "plaintiff's claim",
+      "defense"
+    ]
+  },
+  "2. My state, or yours": {
+    "original_implied_concepts": [
+      "defendant's residence",
+      "suit filed",
+      "damages"
+    ]
+  },
+  "3. Professor’s delight": {
+    "original_implied_concepts": [
+      "defendant's citizenship",
+      "time of removal",
+      "type of case"
+    ]
+  },
+  "4. Return to sender": {
+    "original_implied_concepts": [
+      "removal"
+    ]
+  },
+  "5. Jurisdictional asymmetry": {
+    "original_implied_concepts": [
+      "plaintiff's court choice",
+      "defendant's court preference",
+      "defendant's removal method"
+    ]
+  },
+  "6. Your court or mine": {
+    "original_implied_concepts": [
+      "where filed"
+    ]
+  },
+  "7. A switch in time": {
+    "original_implied_concepts": [
+      "defendant's objection",
+      "timing of removal",
+      "defendant's objection method"
+    ]
+  },
+  "8. Another switch": {
+    "original_implied_concepts": [
+      "defendant's response to complaint"
+    ]
+  },
+  "9. Removal malpractice": {
+    "original_implied_concepts": [
+      "defendant's identity",
+      "plaintiff's demand",
+      "removing defendant's identity",
+      "defendant's conduct",
+      "timing of removal",
+      "timing of motion to remand"
+    ]
+  },
+  "10. Removing all doubt": {
+    "original_implied_concepts": [
+      "defendant's state citizenship",
+      "plaintiff's amended claim",
+      "defendant's principal place of business"
+    ]
+  },
+  "1. Gone, but not forgotten": {
+    "original_implied_concepts": [
+      "defendant's contact",
+      "plaintiff's claim"
+    ]
+  },
+  "2. Contact sports": {
+    "original_implied_concepts": [
+      "defendant's contacts in the forum",
+      "plaintiff's claim arises from"
+    ]
+  },
+  "3. Minimum, or miscellaneous": {
+    "original_implied_concepts": [
+      "plaintiff's claim",
+      "place of accident"
+    ]
+  },
+  "4. Rolling risks": {
+    "original_implied_concepts": [
+      "defendant's knowledge"
+    ]
+  },
+  "5. Contracts and contacts": {
+    "original_implied_concepts": [
+      "plaintiff's role",
+      "plaintiff",
+      "plaintiff's state",
+      "defendant's act"
+    ]
+  },
+  "7. One end of the spectrum": {
+    "original_implied_concepts": [
+      "defendant's knowledge that its product would be resold in the forum state",
+      "defendant's efforts to promote sales in the forum state",
+      "defendant's volume of sales in the forum state",
+      "plaintiff's injury",
+      "plaintiff's injury from"
+    ]
+  },
+  "8. A distinction with a difference?": {
+    "original_implied_concepts": [
+      "defendant's_knowledge"
+    ]
+  },
+  "10. Cold, cruel world": {
+    "original_implied_concepts": [
+      "defendant's role",
+      "defendant's state",
+      "plaintiff's state",
+      "plaintiff's size",
+      "defendant's reason for being in plaintiff's state"
+    ]
+  },
+  "11. Close to the line": {
+    "original_implied_concepts": [
+      "defendant",
+      "accusation",
+      "plaintiff's state",
+      "defendant's conduct",
+      "pollution source",
+      "pollution destination"
+    ]
+  },
+  "1. Line-up": {
+    "original_implied_concepts": [
+      "defendant",
+      "Acme's contacts",
+      "plaintiff's claim"
+    ]
+  },
+  "3. The quality of contacts": {
+    "original_implied_concepts": [
+      "defendant's citizenship",
+      "quality's principal place of business",
+      "quality's largest market",
+      "quality's manufacturing location"
+    ]
+  },
+  "4. Hostage-taking": {
+    "original_implied_concepts": [
+      "defendant's_absent_asset",
+      "defendant's_absent_asset_value",
+      "defendant's_claim",
+      "plaintiff's_claim",
+      "plaintiff's_position"
+    ]
+  },
+  "5. Quasi-distinctions": {
+    "original_implied_concepts": [
+      "action's purpose",
+      "property's relation to claim"
+    ]
+  },
+  "6. Shaffer survivors": {
+    "original_implied_concepts": [
+      "Defendant's asset",
+      "Plaintiff's interest in the asset"
+    ]
+  },
+  "7. Barely reasonable": {
+    "original_implied_concepts": [
+      "minimum contacts",
+      "in rem jurisdiction asserted"
+    ]
+  },
+  "1. Bad words": {
+    "original_implied_concepts": [
+      "defendant's location when he committed the tortious act"
+    ]
+  },
+  "3. Not gone, and not forgotten": {
+    "original_implied_concepts": [
+      "insurance company's activity in the forum",
+      "beneficiary's residence"
+    ]
+  },
+  "4. Here and there": {
+    "original_implied_concepts": [
+      "plaintiff's claim arises from"
+    ]
+  },
+  "5. Shades of Gray": {
+    "original_implied_concepts": [
+      "defendant's act",
+      "defendant's location when he acted",
+      "plaintiff's injury"
+    ]
+  },
+  "6. Dueling amendments": {
+    "original_implied_concepts": [
+      "defendant's motion",
+      "plaintiff's court"
+    ]
+  },
+  "7. The limits of ‘‘the limits of due process": {
+    "original_implied_concepts": [
+      "defendant's location when he committed the act",
+      "long-arm statute provision invoked"
+    ]
+  },
+  "8. Double trouble": {
+    "original_implied_concepts": [
+      "relation-between-defendant-conduct-and-plaintiff"
+    ]
+  },
+  "1. Something special": {
+    "original_implied_concepts": [
+      "defendant's procedure for objecting to jurisdiction"
+    ]
+  },
+  "2. Appealing options": {
+    "original_implied_concepts": [
+      "defendant's position",
+      "court's ruling on jurisdiction",
+      "appeal of jurisdictional ruling",
+      "outcome on the merits"
+    ]
+  },
+  "3. Default positions": {
+    "original_implied_concepts": [
+      "defendant's enforcement conduct",
+      "defendant's argument"
+    ]
+  },
+  "4. Late, or never": {
+    "original_implied_concepts": [
+      "objection added later",
+      "objection omitted"
+    ]
+  },
+  "5. Variation": {
+    "original_implied_concepts": [
+      "defendant's conduct in the enforcing action",
+      "defendant's method of resisting enforcement"
+    ]
+  },
+  "6. Procedural blasphemy": {
+    "original_implied_concepts": [
+      "defendant",
+      "Ito's argument"
+    ]
+  },
+  "7. If at first you don’t succeed": {
+    "original_implied_concepts": [
+      "defendant's position on jurisdiction"
+    ]
+  },
+  "8. Impersonal jurisdiction": {
+    "original_implied_concepts": [
+      "defendant's assets"
+    ]
+  },
+  "2. Mailing it in": {
+    "original_implied_concepts": [
+      "method_of_service"
+    ]
+  },
+  "3. Service, but not notice": {
+    "original_implied_concepts": [
+      "mailing",
+      "recipient",
+      "conduct"
+    ]
+  },
+  "4. Served, but not satisfied": {
+    "original_implied_concepts": [
+      "defendant's state of residence",
+      "defendant's minimum contacts"
+    ]
+  },
+  "5. Dim prospects for partnership": {
+    "original_implied_concepts": [
+      "defendant",
+      "documents",
+      "deliverer"
+    ]
+  },
+  "6. Details, details": {
+    "original_implied_concepts": [
+      "defendant's status",
+      "who served",
+      "method of service",
+      "Fields's relationship to defendant",
+      "defendant's home state"
+    ]
+  },
+  "7. Special delivery": {
+    "original_implied_concepts": [
+      "where",
+      "method",
+      "officer"
+    ]
+  },
+  "8. Technical fouls": {
+    "original_implied_concepts": [
+      "defendant's lawyer"
+    ]
+  },
+  "9. Problems, problems.": {
+    "original_implied_concepts": [
+      "Claim arises from"
+    ]
+  },
+  "1. Redistricting": {
+    "original_implied_concepts": [
+      "Plaintiff's residence",
+      "Defendant 1's residence",
+      "Defendant 2's residence",
+      "Claim arising from events",
+      "Claim arising from property"
+    ]
+  },
+  "2. Venue exercises": {
+    "original_implied_concepts": [
+      "plaintiff's injury",
+      "defendant's contacts in the forum",
+      "where defendant sold the product"
+    ]
+  },
+  "3. Manufacturing venue": {
+    "original_implied_concepts": [
+      "defendant's contacts in the state"
+    ]
+  },
+  "5. The federal shuffle": {
+    "original_implied_concepts": [
+      "defendant's principal place of business",
+      "defendant's other office",
+      "work performed",
+      "work to be used"
+    ]
+  },
+  "6. Any port in a storm": {
+    "original_implied_concepts": [
+      "where served with process"
+    ]
+  },
+  "7. A venue medley": {
+    "original_implied_concepts": [
+      "defendant's residence",
+      "accident location",
+      "defendant's place of business"
+    ]
+  },
+  "8. International incident": {
+    "original_implied_concepts": [
+      "defendants' residences",
+      "alleged negligence"
+    ]
+  },
+  "1. Life before Erie": {
+    "original_implied_concepts": [
+      "State law",
+      "Jurisdiction",
+      "Basis of jurisdiction",
+      "Relevant federal statute",
+      "Relevant constitutional provision"
+    ]
+  },
+  "2. The out-of-state advantage": {
+    "original_implied_concepts": [
+      "plaintiff's strategy",
+      "defendant's removal option",
+      "state contract enforcement rule",
+      "federal contract enforcement rule"
+    ]
+  },
+  "3. The state of the law": {
+    "original_implied_concepts": [
+      "removal"
+    ]
+  },
+  "4. Supplementing the Erie doctrine": {
+    "original_implied_concepts": []
+  },
+  "5. Predicting the present": {
+    "original_implied_concepts": [
+      "state law"
+    ]
+  },
+  "6. Deference due": {
+    "original_implied_concepts": [
+      "Federal court's view of Tennessee law"
+    ]
+  },
+  "8. Your law or mine": {
+    "original_implied_concepts": [
+      "Plaintiff's state choice-of-law rule",
+      "Waiver enforceability under injury location law"
+    ]
+  },
+  "1. Service without a smile": {
+    "original_implied_concepts": [
+      "state service rule",
+      "federal service rule"
+    ]
+  },
+  "2. Pocketbook policies": {
+    "original_implied_concepts": [
+      "plaintiff's claim",
+      "state law",
+      "federal law",
+      "purpose of state fees provision",
+      "type of issue"
+    ]
+  },
+  "3. Branches of the decision tree": {
+    "original_implied_concepts": [
+      "relevance of seatbelt usage",
+      "state law on evidence of seatbelt usage",
+      "federal approach to evidence of seatbelt usage"
+    ]
+  },
+  "6. Limits on limitations": {
+    "original_implied_concepts": [
+      "plaintiff's role",
+      "defendant's role",
+      "claim",
+      "underlying transaction",
+      "limitation period under federal act",
+      "limitation period under state law",
+      "time elapsed before filing"
+    ]
+  },
+  "7. A matter of procedure": {
+    "original_implied_concepts": [
+      "state_law_trial_procedure",
+      "federal_law_trial_procedure"
+    ]
+  },
+  "1. Potpourri": {
+    "original_implied_concepts": [
+      "other claims against defendant"
+    ]
+  },
+  "2. Separation anxiety": {
+    "original_implied_concepts": [
+      "plaintiffs",
+      "defendant",
+      "basis",
+      "procedure"
+    ]
+  },
+  "3. Gone, but not forgotten": {
+    "original_implied_concepts": [
+      "Plaintiff in first suit's injuries",
+      "Defendant in second suit's injuries"
+    ]
+  },
+  "4. Marital discord": {
+    "original_implied_concepts": [
+      "defendants",
+      "crossclaimant",
+      "crossclaim defendants",
+      "basis of crossclaim",
+      "third party plaintiff",
+      "third party defendant",
+      "imputed liability",
+      "basis for indemnification claim"
+    ]
+  },
+  "5. A case for dissection": {
+    "original_implied_concepts": [
+      "defendant's claim against co-defendant",
+      "co-defendant's claim against defendant"
+    ]
+  },
+  "6. Feeling the heat": {
+    "original_implied_concepts": []
+  },
+  "7. More slings and arrows": {
+    "original_implied_concepts": [
+      "defendant's claim against third-party defendant",
+      "defendant's claim against plaintiff",
+      "defendant's claim for unpaid fees"
+    ]
+  },
+  "8. Wrong turn": {
+    "original_implied_concepts": [
+      "Erskine's claim against Iannotti",
+      "Iannotti's claim against Erskine",
+      "Nickles's claim against Skolnick",
+      "Skolnick's claim against Nickles"
+    ]
+  },
+  "1. This and that": {
+    "original_implied_concepts": [
+      "relation of claims to same underlying dispute"
+    ]
+  },
+  "3. This, that, and another other": {
+    "original_implied_concepts": []
+  },
+  "4. Exceptions, exceptions": {
+    "original_implied_concepts": [
+      "claimant's role"
+    ]
+  },
+  "5. The exception that proves the rule": {
+    "original_implied_concepts": []
+  },
+  "6. Wish I had a nickel": {
+    "original_implied_concepts": [
+      "Newcomb's citizenship",
+      "Cavers's citizenship",
+      "Pariah's state of incorporation",
+      "Pariah's principal place of business"
+    ]
+  },
+  "7. Added, but not authorized": {
+    "original_implied_concepts": [
+      "Ortega's counterclaim",
+      "Richards's added claim",
+      "plaintiff's claim against Sheindienst"
+    ]
+  },
+  "8. Supplementing supplemental jurisdiction": {
+    "original_implied_concepts": [
+      "Westford's damages"
+    ]
+  },
+  "1. Too short and too plain": {
+    "original_implied_concepts": [
+      "plaintiff's_injury"
+    ]
+  },
+  "2. A sense of outrage": {
+    "original_implied_concepts": [
+      "plaintiff's role",
+      "defendant's role",
+      "plaintiff's conduct",
+      "defendant's conduct",
+      "timing"
+    ]
+  },
+  "4. Plausibility problems": {
+    "original_implied_concepts": []
+  },
+  "5. Fine distinctions": {
+    "original_implied_concepts": [
+      "allegations"
+    ]
+  },
+  "6. Pleading for relief": {
+    "original_implied_concepts": [
+      "alleged harm",
+      "type of relief sought"
+    ]
+  },
+  "7. The consistency hobgoblin": {
+    "original_implied_concepts": [
+      "allegation 1",
+      "allegation 2",
+      "allegation 3"
+    ]
+  },
+  "8. Yes, no, and maybe": {
+    "original_implied_concepts": [
+      "allegation",
+      "response"
+    ]
+  },
+  "9. Sufficient information": {
+    "original_implied_concepts": [
+      "Patterson's allegation"
+    ]
+  },
+  "11. Closer and closer": {
+    "original_implied_concepts": [
+      "defendant's conduct",
+      "defendant's argument about plaintiff's conduct",
+      "imputed negligence theory",
+      "jurisdiction",
+      "plaintiff's status",
+      "defendant's objection to the court's jurisdiction",
+      "defendant's argument about plaintiff's rights",
+      "other driver's conduct"
+    ]
+  },
+  "1. Late, or too late": {
+    "original_implied_concepts": [
+      "plaintiff's amended claim",
+      "defendant's response",
+      "timing of amendment"
+    ]
+  },
+  "2. Later, or too late": {
+    "original_implied_concepts": [
+      "claim"
+    ]
+  },
+  "3. The latest news": {
+    "original_implied_concepts": [
+      "initial disclosure",
+      "supplemental disclosure made",
+      "reason for failure to disclose",
+      "time when disclosure was offered",
+      "time when disclosure should have been made"
+    ]
+  },
+  "4. Hedging bets": {
+    "original_implied_concepts": [
+      "time_to_amendment",
+      "type_of_change"
+    ]
+  },
+  "5. Better late than never": {
+    "original_implied_concepts": [
+      "basis for amended claim",
+      "basis for original claim",
+      "amended claim",
+      "original claim"
+    ]
+  },
+  "6. Amendment rights": {
+    "original_implied_concepts": [
+      "limitation period for amended claim",
+      "timing of amendment motion"
+    ]
+  },
+  "7. Black and White": {
+    "original_implied_concepts": [
+      "Plaintiff's mistake",
+      "Defendant's actual notice",
+      "Timing of notice",
+      "Relation back requirement met"
+    ]
+  },
+  "1. Triggering Rule 11": {
+    "original_implied_concepts": [
+      "act"
+    ]
+  },
+  "2. Try, try again": {
+    "original_implied_concepts": [
+      "Precedent from state supreme court",
+      "Rulings from other states",
+      "Hu's prior case",
+      "Ruling in prior case"
+    ]
+  },
+  "3. Fighting an uphill battle": {
+    "original_implied_concepts": [
+      "state"
+    ]
+  },
+  "4. Blind faith": {
+    "original_implied_concepts": []
+  },
+  "5. Alleged allegations": {
+    "original_implied_concepts": [
+      "evidence found"
+    ]
+  },
+  "6. The unsafe harbor": {
+    "original_implied_concepts": []
+  },
+  "7. Fudd-ging Rule 11": {
+    "original_implied_concepts": [
+      "party sanctioned",
+      "grounds for sanction",
+      "sanction imposed"
+    ]
+  },
+  "1. Answers and objections": {
+    "original_implied_concepts": [
+      "defendant's response",
+      "defendant's objection"
+    ]
+  },
+  "2. Dispelling the fog": {
+    "original_implied_concepts": [
+      "defendant's conduct",
+      "defendant's motion"
+    ]
+  },
+  "3. Repeat performance": {
+    "original_implied_concepts": []
+  },
+  "5. Among the missing": {
+    "original_implied_concepts": [
+      "defendant's realization of improper venue"
+    ]
+  },
+  "6. Now, or never": {
+    "original_implied_concepts": [
+      "defendant's delay in raising the Rule 12(b)(6) objection"
+    ]
+  },
+  "7. Procedural defects": {
+    "original_implied_concepts": [
+      "service method",
+      "document delivered"
+    ]
+  },
+  "8. Something special": {
+    "original_implied_concepts": [
+      "defendant's conduct"
+    ]
+  },
+  "9. Removing the objections": {
+    "original_implied_concepts": [
+      "objection"
+    ]
+  },
+  "1. Time past and time future": {
+    "original_implied_concepts": [
+      "timing"
+    ]
+  },
+  "2. Issues and answers": {
+    "original_implied_concepts": [
+      "Sanchetti’s income"
+    ]
+  },
+  "3. Relevance and discretion": {
+    "original_implied_concepts": []
+  },
+  "4. Confidential chat": {
+    "original_implied_concepts": [
+      "advice",
+      "conduct"
+    ]
+  },
+  "6. Eager anticipation": {
+    "original_implied_concepts": [
+      "role",
+      "investigation trigger",
+      "investigator",
+      "investigation purpose",
+      "materials produced"
+    ]
+  },
+  "8. Exceeding the limits": {
+    "original_implied_concepts": [
+      "role",
+      "conduct"
+    ]
+  },
+  "1. Missing in action": {
+    "original_implied_concepts": [
+      "defendant's defense"
+    ]
+  },
+  "2. Disclosure and protection": {
+    "original_implied_concepts": [
+      "purpose"
+    ]
+  },
+  "4. Just deserts": {
+    "original_implied_concepts": [
+      "interrogatory",
+      "answer"
+    ]
+  },
+  "6. A matter of opinion": {
+    "original_implied_concepts": [
+      "document type"
+    ]
+  },
+  "7. Full disclosure": {
+    "original_implied_concepts": [
+      "object",
+      "possession"
+    ]
+  },
+  "9. Your witness": {
+    "original_implied_concepts": [
+      "witness's availability",
+      "witness's relation to plaintiff",
+      "witness's relation to defendant",
+      "plaintiff's anticipated role at trial"
+    ]
+  },
+  "10. Gag order": {
+    "original_implied_concepts": [
+      "objection"
+    ]
+  },
+  "1. Law and facts": {
+    "original_implied_concepts": [
+      "defendant's position on impact"
+    ]
+  },
+  "2. Authority on point": {
+    "original_implied_concepts": [
+      "basis of liability theory",
+      "defendant",
+      "surgeon's status"
+    ]
+  },
+  "3. Evidence of allegations": {
+    "original_implied_concepts": [
+      "Fuentes's evidence of accidental death"
+    ]
+  },
+  "4. A matter of life and death": {
+    "original_implied_concepts": [
+      "Reliable's evidence",
+      "Fuentes's evidence"
+    ]
+  },
+  "5. Immaterial materials": {
+    "original_implied_concepts": [
+      "Tang's evidence of scope of employment",
+      "Tang's evidence of negligence",
+      "Tang's evidence of injury"
+    ]
+  },
+  "6. Inherent contradiction": {
+    "original_implied_concepts": [
+      "Evidence submitted by opposing party"
+    ]
+  },
+  "7. Speaking of motions": {
+    "original_implied_concepts": []
+  },
+  "8. Insulation from liability": {
+    "original_implied_concepts": [
+      "Contract document",
+      "Maxwell's position",
+      "Chao's position"
+    ]
+  },
+  "9. Substance and procedure": {
+    "original_implied_concepts": [
+      "Conway's claim"
+    ]
+  },
+  "1. Elementary principles": {
+    "original_implied_concepts": [
+      "plaintiff's evidence"
+    ]
+  },
+  "2. Double trouble": {
+    "original_implied_concepts": [
+      "plaintiff's case"
+    ]
+  },
+  "3. Found facts": {
+    "original_implied_concepts": [
+      "Sills's matching characteristics",
+      "Sills's alibi"
+    ]
+  },
+  "4. Singing the blues": {
+    "original_implied_concepts": [
+      "witness",
+      "evidence",
+      "accident location",
+      "defendant’s alibi"
+    ]
+  },
+  "5. Encore, encore": {
+    "original_implied_concepts": [
+      "driver_identity_evidence"
+    ]
+  },
+  "6. Your verdict or mine": {
+    "original_implied_concepts": []
+  },
+  "7. Second time around": {
+    "original_implied_concepts": [
+      "defendant's ground for Rule 50(b) motion"
+    ]
+  },
+  "8. The judge’s judgment": {
+    "original_implied_concepts": [
+      "Uberoth's proof of Colon's knowledge"
+    ]
+  },
+  "1. Objection, objection": {
+    "original_implied_concepts": [
+      "objection"
+    ]
+  },
+  "3. The ungrateful guest": {
+    "original_implied_concepts": [
+      "witnesses",
+      "evidence"
+    ]
+  },
+  "4. A jury of your miserly peers": {
+    "original_implied_concepts": [
+      "Damages awarded"
+    ]
+  },
+  "5. The voice of experience": {
+    "original_implied_concepts": [
+      "juror's personal experience"
+    ]
+  },
+  "6. Justice delayed": {
+    "original_implied_concepts": [
+      "ruling on new trial motion",
+      "ground for new trial",
+      "verdict at first trial",
+      "verdict at second trial"
+    ]
+  },
+  "7. Interim finality": {
+    "original_implied_concepts": [
+      "judge's ruling on Rule 50(b) motion",
+      "judge's ruling on Rule 50(c) motion"
+    ]
+  },
+  "8. Reversal of fortune": {
+    "original_implied_concepts": [
+      "Appellate court's view of the need for judgment N.O.V.",
+      "Appellate court's view of the need for new trial based on the weight of the evidence",
+      "Appellate court's view of the proper causation instruction"
+    ]
+  },
+  "1. Ruin and res judicata": {
+    "original_implied_concepts": [
+      "first action finality",
+      "joinder rule"
+    ]
+  },
+  "2. Reconstruction": {
+    "original_implied_concepts": [
+      "transaction"
+    ]
+  },
+  "3. Roadblock": {
+    "original_implied_concepts": [
+      "project",
+      "new action basis",
+      "other new action basis"
+    ]
+  },
+  "4. Pipe dreams": {
+    "original_implied_concepts": [
+      "federal claim joined",
+      "state consumer protection claim joined",
+      "state joinder rules"
+    ]
+  },
+  "5. Procedure and substance": {
+    "original_implied_concepts": [
+      "First claim",
+      "Second claim",
+      "First tort claim",
+      "Second tort claim",
+      "Disposition of first tort claim"
+    ]
+  },
+  "6. Through the roof": {
+    "original_implied_concepts": [
+      "plaintiff in second action",
+      "defendant in second action",
+      "inquiry",
+      "nature of loss in first action",
+      "nature of loss in second action"
+    ]
+  },
+  "7. Round One": {
+    "original_implied_concepts": [
+      "Plaintiff's basis for both actions",
+      "Plaintiff's federal claim",
+      "Plaintiff's state claims",
+      "State approach to res judicata"
+    ]
+  },
+  "8. Round Two": {
+    "original_implied_concepts": [
+      "First claim",
+      "First court",
+      "Second claim",
+      "Second court"
+    ]
+  },
+  "2. Food for thought": {
+    "original_implied_concepts": [
+      "defendant's defense",
+      "plaintiff's argument"
+    ]
+  },
+  "3. Issues and arguments": {
+    "original_implied_concepts": [
+      "Renfrow's rationale for relitigating negligence"
+    ]
+  },
+  "4. Verdicts and decisions": {
+    "original_implied_concepts": [
+      "plaintiff's negligence",
+      "defendant's negligence"
+    ]
+  },
+  "5. Reprise": {
+    "original_implied_concepts": [
+      "defendant's negligence",
+      "plaintiff's negligence"
+    ]
+  },
+  "6. Patent medicine": {
+    "original_implied_concepts": [
+      "First action defendant's defenses",
+      "Ruling on patent invalidity motion",
+      "Verict in first action"
+    ]
+  },
+  "7. Switching switches": {
+    "original_implied_concepts": [
+      "first suit verdict",
+      "first suit defendant's defenses"
+    ]
+  },
+  "8. Here we go again": {
+    "original_implied_concepts": [
+      "Sentry's sale in Arrowmark's market area"
+    ]
+  },
+  "9. Triple play": {
+    "original_implied_concepts": [
+      "defendant",
+      "plaintiff",
+      "alleged-violation",
+      "defense-1",
+      "defense-2",
+      "defense-3"
+    ]
+  },
+  "10. First Principles": {
+    "original_implied_concepts": [
+      "Who litigated the return issue in Gotschall’s suit"
+    ]
+  },
+  "11. Investment in litigation": {
+    "original_implied_concepts": [
+      "Court's finding",
+      "Court's judgment"
+    ]
+  }
+}

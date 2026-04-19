@@ -1,0 +1,4996 @@
+{
+  "1. Moving Marla": {
+    "Current residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Duration of stay": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Intent regarding duration": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Intent regarding place of work after school": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Wedding plans": {
+    "current_abode": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "planned_abode_after_education": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "duration_of_visit_to_Idaho": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "reason_for_visit_to_Idaho": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "planned_duration_in_Idaho": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Foundering fathers": {
+    "Plaintiff's citizenship": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's citizenship": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Onofrio’s revenge": {
+    "plaintiff's residence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's plans": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's citizenship": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "corporation's state of incorporation": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "corporation's principal place of business": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amount in controversy": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "brainard's oregon office": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "brainard's oregon employees": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "rivera's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "rivera's title": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Business principals": {
+    "state of incorporation": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state of headquarters": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state where suit is brought": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. At home and abroad": {
+    "plaintiff's citizenship": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's citizenship": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's residency": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "claims diversity": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Smith’s amendment": {
+    "plaintiff's citizenship": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. By the numbers": {
+    "amount_in_controversy": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. St. Paul misery": {
+    "damages demanded": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "nature of injury": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's defense": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "10. Aggravation of damages": {
+    "plaintiff's damages against first defendant on first claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's damages against first defendant on second claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's damages against second defendant on second claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "11. Stooges do the math": {
+    "plaintiff's damages": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "number of defendants": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendants' fault": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "12. Flaky Filbert": {
+    "Current location": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Reason for being in current location": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plan for the future": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Making a federal case": {
+    "plaintiff'sclaim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant'sdefense": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant'scounterclaim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Olefsky’s plea for relief": {
+    "plaintiff's residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state of incorporation": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's principal place of business": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "pollution source": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "alleged violation of federal law": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "cause of action": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. A Mottley matter": {
+    "Plaintiffs' state law claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiffs must prove": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Import of federal issue": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Making a federal case, part 2": {
+    "case type": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's mistake": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's alleged negligence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Mix and match": {
+    "plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's defense": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Limiting the limits": {
+    "amount_in_controversy": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Concurrents": {
+    "Statute": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Tagging along": {
+    "Plaintiff's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's state of incorporation": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's principal place of business": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "First claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Second claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Third claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Relationship of claims to federal jurisdiction": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Relationship of claims to underlying facts": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "10. Second thoughts": {
+    "plaintiff's motivation for filing in federal court": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "11. A Mottley reprise": {
+    "plaintiffs' names": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiffs' claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "passes": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "court that originally heard the case": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's argument for refusing passes": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "statute": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "passes were": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiffs' argument": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "trial court's holding": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "remedy": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state supreme court's holding": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "appeal": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Patent medicine": {
+    "plaintiff": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defense": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. My state, or yours": {
+    "plaintiff's residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's residence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "suit filed": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "damages": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's counterclaim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Professor’s delight": {
+    "plaintiff's citizenship": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's citizenship": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amount in controversy": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "time of removal": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type of case": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Return to sender": {
+    "claims": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "removal": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Jurisdictional asymmetry": {
+    "plaintiff's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's court choice": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's court preference": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's removal method": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Your court or mine": {
+    "plaintiff's home state": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's home state": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amount in controversy": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where filed": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. A switch in time": {
+    "defendant's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's objection": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's objection method": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing of removal": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Another switch": {
+    "defendant's response to complaint": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's later motion": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Removal malpractice": {
+    "defendant's identity": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's demand": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "removing defendant's identity": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing of removal": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing of motion to remand": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "10. Removing all doubt": {
+    "plaintiff's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state citizenship": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's original claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's amended claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amount in controversy": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state court": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's principal place of business": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "time between amendment and removal": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Gone, but not forgotten": {
+    "defendant's state": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's contact": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's cause of action arose": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Contact sports": {
+    "defendant's state of residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's trip to the forum": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's contacts in the forum": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's contacts limited to": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim arises from": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant was served with process": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Minimum, or miscellaneous": {
+    "defendant's occupation": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state of residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state of residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "place of accident": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "percentage of defendant's business in the forum": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Rolling risks": {
+    "defendant's product": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's knowledge": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Contracts and contacts": {
+    "defendant's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's act": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "planned contract": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "planned work": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "planned contract price": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "harm": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. One end of the spectrum": {
+    "defendant's sales into the forum state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's knowledge that its product would be resold in the forum state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's efforts to promote sales in the forum state": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's volume of sales in the forum state": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury from": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. A distinction with a difference?": {
+    "plaintiff's_injury": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's_product": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's_knowledge": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "10. Cold, cruel world": {
+    "plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's size": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's reason for being in plaintiff's state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "11. Close to the line": {
+    "defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "accusation": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "pollution source": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "pollution destination": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Line-up": {
+    "defendant": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Acme's contacts": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. The quality of contacts": {
+    "plaintiff's citizenship": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's citizenship": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "accident location": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's employment status": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's place of work": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "quality's principal place of business": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "quality's largest market": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "quality's manufacturing location": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Hostage-taking": {
+    "defendant's_absent_asset": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's_absent_asset_value": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's_claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's_claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's_position": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Quasi-distinctions": {
+    "action's purpose": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "property's relation to claim": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Shaffer survivors": {
+    "Plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's asset": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's interest in the asset": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Barely reasonable": {
+    "case": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's citizenship": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's citizenship": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "minimum contacts": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "in rem jurisdiction asserted": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Bad words": {
+    "defendant's location when he committed the tortious act": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Not gone, and not forgotten": {
+    "insured's residence at time of suit": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "insurance company's home state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "beneficiary's residence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "insurance company's activity in the forum": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Here and there": {
+    "defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's activity in Vermont": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's relationship to the defendant's activity": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim arises from": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Shades of Gray": {
+    "defendant's act": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's location when he acted": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Dueling amendments": {
+    "plaintiff's state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's court": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's motion": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. The limits of ‘‘the limits of due process": {
+    "defendant's location when he committed the act": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "act": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's status": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type of claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "long-arm statute provision invoked": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Double trouble": {
+    "defendant's conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relation-between-defendant-conduct-and-plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Something special": {
+    "defendant's procedure for objecting to jurisdiction": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Appealing options": {
+    "defendant's position": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "court's ruling on jurisdiction": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "appeal of jurisdictional ruling": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "outcome on the merits": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Default positions": {
+    "defendant's home state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's enforcement conduct": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's enforcement conduct": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's argument": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Late, or never": {
+    "defendant's response": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "objection omitted": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "objection added later": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Variation": {
+    "where defendant was served with process in the original action": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where defendant was served with process in the enforcing action": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct in the enforcing action": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's method of enforcing the judgment": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's method of resisting enforcement": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Procedural blasphemy": {
+    "claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Ervin's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Ervin's court": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Ito's argument": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. If at first you don’t succeed": {
+    "defendant's position on jurisdiction": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's enforcement strategy": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Impersonal jurisdiction": {
+    "residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's assets": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Mailing it in": {
+    "method_of_service": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Service, but not notice": {
+    "mailing": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "recipient": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Served, but not satisfied": {
+    "defendant's state of residence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "place of accident": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's state of residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's minimum contacts": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Dim prospects for partnership": {
+    "defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "documents": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "deliverer": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Details, details": {
+    "defendant's home state": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where served": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "who served": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Fields's relationship to defendant": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "method of service": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's plan for Fields": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's status": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "case type": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where sued": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Special delivery": {
+    "where": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "method": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "officer": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "act": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Technical fouls": {
+    "defendant's lawyer": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Problems, problems.": {
+    "Plaintiff's residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Claim arises from": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Redistricting": {
+    "Plaintiff's residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant 1's residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant 2's residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Claim arising from events": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Claim arising from property": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Venue exercises": {
+    "defendant's contacts in the forum": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where defendant sold the product": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where defendant manufactured the product": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's use of the product": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's domicile": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's place of business": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Manufacturing venue": {
+    "defendant's contacts in the state": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. The federal shuffle": {
+    "plaintiff's residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's principal place of business": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's other office": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "contract negotiations": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "work performed": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "work to be used": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amount in controversy": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Any port in a storm": {
+    "where served with process": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. A venue medley": {
+    "plaintiff's residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's residence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "accident location": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's place of business": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. International incident": {
+    "plaintiff's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendants' residences": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "accident location": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's role in accident": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendants' roles in accident": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "alleged negligence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "venue of filing": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "where defendant Sorrel was served with process": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Life before Erie": {
+    "Plaintiff's injury": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's theory of liability": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's actual knowledge": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "State law": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Jurisdiction": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Basis of jurisdiction": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Relevant federal statute": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Relevant constitutional provision": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. The out-of-state advantage": {
+    "plaintiff's base": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's base": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state contract enforcement rule": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "federal contract enforcement rule": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's strategy": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's removal option": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. The state of the law": {
+    "state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's status": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relevant prior Pennsylvania case": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Estrada holding": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "date of Estrada": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "other states' approach": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "number of other states adopting due care": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "removal": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Supplementing the Erie doctrine": {
+    "state whose law applies to the contract claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Predicting the present": {
+    "plaintiff's claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's argument": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state law": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Deference due": {
+    "Federal court's view of Tennessee law": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Your law or mine": {
+    "Plaintiff's state": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's conduct": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Accident location": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Injury cause": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Relevant contract": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Waiver enforceability under injury location law": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Waiver enforceability under plaintiff's state law": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's state choice-of-law rule": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's state choice-of-law rule": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Service without a smile": {
+    "plaintiff's method of service": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's actual notice": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state service rule": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "federal service rule": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Pocketbook policies": {
+    "plaintiff's claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state law": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "federal law": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "purpose of state fees provision": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type of issue": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Branches of the decision tree": {
+    "plaintiff's seatbelt usage": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relevance of seatbelt usage": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state law on evidence of seatbelt usage": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "federal approach to evidence of seatbelt usage": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Limits on limitations": {
+    "plaintiff's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "underlying transaction": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "limitation period under federal act": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "limitation period under state law": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "time elapsed before filing": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. A matter of procedure": {
+    "plaintiff's_injury": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence_quality": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "jury_decision": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state_law_trial_procedure": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "federal_law_trial_procedure": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Potpourri": {
+    "plaintiff's claim against defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "other claims against defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Separation anxiety": {
+    "plaintiffs": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "procedure": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Gone, but not forgotten": {
+    "Plaintiff's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff in second suit's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff in first suit's injuries": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant in second suit's injuries": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Time between lawsuits": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Marital discord": {
+    "original plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendants": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "claim against defendants": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "crossclaimant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "crossclaim defendants": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis of crossclaim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "third party plaintiff": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "third party defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "imputed liability": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis for indemnification claim": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. A case for dissection": {
+    "plaintiff's claim against defendant": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's claim against plaintiff": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's claim against co-defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "co-defendant's claim against defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Feeling the heat": {
+    "plaintiff's injury": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim against defendant": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's claim against third party defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's damage from third party defendant's negligence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. More slings and arrows": {
+    "defendant's claim against third-party defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's claim against plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's claim for unpaid fees": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Wrong turn": {
+    "Skolnick's claim against Iannotti": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Skolnick's claim against Erskine": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Skolnick's claim against Maria": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Erskine's claim against Iannotti": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Iannotti's claim against Erskine": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Maria's claim against Nickles": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Nickles's claim against Skolnick": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Skolnick's claim against Nickles": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. This and that": {
+    "plaintiff's federal claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's related claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relation of claims to same underlying dispute": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. This, that, and another other": {
+    "plaintiff's damages against Pope": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Pope's crossclaim against Vaughan": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Vaughan's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Pope's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Jilbert's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Exceptions, exceptions": {
+    "claimant's role": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "impleaded party's citizenship": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. The exception that proves the rule": {
+    "defamation victim's damages sought": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defamation victim's residence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's state of incorporation": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's principal place of business": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "third party's residence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relation between third party and defendant": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Wish I had a nickel": {
+    "Cavers's claim against Pariah": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Newcomb's relationship to Pariah": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Newcomb's citizenship": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Cavers's citizenship": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Pariah's state of incorporation": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Pariah's principal place of business": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Added, but not authorized": {
+    "plaintiff's claim against Ortega": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Ortega's counterclaim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Richards's added claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim against Sheindienst": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Supplementing supplemental jurisdiction": {
+    "Cavers's damages": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Westford's damages": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Too short and too plain": {
+    "plaintiff's_injury": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. A sense of outrage": {
+    "plaintiff's role": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's role": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Plausibility problems": {
+    "plaintiff's nationality": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Fine distinctions": {
+    "allegations": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Pleading for relief": {
+    "plaintiff's name": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendants' names": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "alleged harm": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type of relief sought": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. The consistency hobgoblin": {
+    "employer": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "exposure": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "health risk": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "allegation 1": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "allegation 2": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "allegation 3": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Yes, no, and maybe": {
+    "allegation": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "response": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Sufficient information": {
+    "Patterson's allegation": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "11. Closer and closer": {
+    "defendant's conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's argument about plaintiff's conduct": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "imputed negligence theory": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "jurisdiction": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's status": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's objection to the court's jurisdiction": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's argument about plaintiff's rights": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "other driver's conduct": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Late, or too late": {
+    "plaintiff's original claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's amended claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's response": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing of amendment": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Later, or too late": {
+    "claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amended counterclaim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "original counterclaim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. The latest news": {
+    "document": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "initial disclosure": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "supplemental disclosure made": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "reason for failure to disclose": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "time when disclosure should have been made": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "time when disclosure was offered": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Hedging bets": {
+    "time_to_amendment": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type_of_change": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Better late than never": {
+    "original claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amended claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis for amended claim": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis for original claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Amendment rights": {
+    "filing date of original complaint": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "limitation period for original claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "amendment sought": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "limitation period for amended claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing of amendment motion": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Black and White": {
+    "Plaintiff's mistake": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's actual notice": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Timing of notice": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Relation back requirement met": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Triggering Rule 11": {
+    "act": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Try, try again": {
+    "State": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's relation to injured person": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's injury": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Court": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Precedent from state supreme court": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Holding of precedent": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Reasoning in precedent": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Rulings from other states": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Recent cases allowing recovery": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Recent cases rejecting recovery": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Hu's prior case": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Ruling in prior case": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Appeal in prior case": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Fighting an uphill battle": {
+    "state": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Blind faith": {
+    "alleged reason for firing": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "actual reason for firing": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "replacement's age": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Smithers's income": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Alleged allegations": {
+    "allegation": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence found": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. The unsafe harbor": {
+    "plaintiff's relationship to accident victim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Fudd-ging Rule 11": {
+    "plaintiff's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's counsel": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "sanction imposed": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "grounds for sanction": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "party sanctioned": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type of docket": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "experience of plaintiff's counsel": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "type of motion": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "ruling on motion": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence submitted with complaint": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence submitted with motion": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Answers and objections": {
+    "plaintiff's name": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's name": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "the claim arises in": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "the suit is filed in": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's response": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's objection": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Dispelling the fog": {
+    "plaintiff's representation": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's motion": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "ruling on motion": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's response": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's response to amended complaint": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Repeat performance": {
+    "plaintiff's claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's conduct": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's injury": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relation to victim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Among the missing": {
+    "defendant's realization of improper venue": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Now, or never": {
+    "defendant's delay in raising the Rule 12(b)(6) objection": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Procedural defects": {
+    "service method": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "document delivered": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Something special": {
+    "defendant's conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing of removal": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Removing the objections": {
+    "objection": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Time past and time future": {
+    "object": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Issues and answers": {
+    "Sanchetti’s income": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Relevance and discretion": {
+    "plaintiff's medical treatment by a back specialist": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Confidential chat": {
+    "role": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "object": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "conduct": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "advice": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "damages sought": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Eager anticipation": {
+    "role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "investigation trigger": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "investigator": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "investigation purpose": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "materials produced": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Exceeding the limits": {
+    "role": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "conduct": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Missing in action": {
+    "publication": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's defense": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Disclosure and protection": {
+    "document": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "author": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "purpose": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "timing": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Just deserts": {
+    "interrogatory": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "answer": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. A matter of opinion": {
+    "document type": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "document content": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "author of document": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "recipient of document": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Full disclosure": {
+    "object": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "possession": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Your witness": {
+    "witness's availability": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "witness's relation to plaintiff": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "witness's relation to defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence sought": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "who noticed the deposition": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's anticipated role at trial": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "10. Gag order": {
+    "witness's relationship to the bank": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "allegation": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "question": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "objection": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Law and facts": {
+    "plaintiff's position on impact": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's position on impact": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Authority on point": {
+    "patient": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "surgeon": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "surgeon's status": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "alleged negligent act": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis of liability theory": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Evidence of allegations": {
+    "Fuentes's evidence of accidental death": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. A matter of life and death": {
+    "Reliable's evidence": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Fuentes's evidence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Immaterial materials": {
+    "Jericho's reason for driving": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Tang's injury": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Tang's evidence of negligence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Tang's evidence of scope of employment": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Tang's evidence of injury": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Inherent contradiction": {
+    "Insured's statements": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Evidence submitted by opposing party": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Speaking of motions": {
+    "Shea's employer's liability": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Insulation from liability": {
+    "Contract document": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Maxwell's position": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Chao's position": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Substance and procedure": {
+    "Conway's claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Conway's jurisdiction argument": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "FunSoft's defense": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Elementary principles": {
+    "plaintiff's evidence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Double trouble": {
+    "plaintiff's case": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Found facts": {
+    "bystander's description of driver and car": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Sills's matching characteristics": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Sills's alibi": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Singing the blues": {
+    "witness": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "accident location": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant’s alibi": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Encore, encore": {
+    "driver_identity_evidence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Your verdict or mine": {
+    "driver_identity_evidence": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Second time around": {
+    "defendant's ground for Rule 50(a) motion": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's ground for Rule 50(b) motion": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. The judge’s judgment": {
+    "Uberoth's proof of Colon's knowledge": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Objection, objection": {
+    "evidence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "objection": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. The ungrateful guest": {
+    "witnesses": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "evidence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. A jury of your miserly peers": {
+    "Damages awarded": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Proper damage range": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. The voice of experience": {
+    "juror's personal experience": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Justice delayed": {
+    "plaintiff's name": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's name": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "excluded evidence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "ground for new trial": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "ruling on new trial motion": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "verdict at first trial": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "verdict at second trial": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Interim finality": {
+    "defendant's name": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "judge's ruling on Rule 50(b) motion": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "judge's ruling on Rule 50(c) motion": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Reversal of fortune": {
+    "Sardinha's evidence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Appellate court's view of the need for judgment N.O.V.": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Appellate court's view of the need for new trial based on the weight of the evidence": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Appellate court's view of the proper causation instruction": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "1. Ruin and res judicata": {
+    "state": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first action theory": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "second action theory": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first action relief sought": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "second action relief sought": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first action outcome": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first action finality": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "joinder rule": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Reconstruction": {
+    "transaction": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Roadblock": {
+    "project": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "basis": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "damages": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "new action basis": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "other new action basis": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Pipe dreams": {
+    "buyer": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "seller": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "good": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "price": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first suit": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "delay": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "other supplier": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "consequential damages available at time of first suit": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "consequential damages available at time of second suit": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "time of essence stated": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "second suit": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "misrepresentation claimed": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "federal claim joined": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state joinder rules": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "state consumer protection claim joined": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Procedure and substance": {
+    "First claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Second claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "First tort claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Second tort claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Disposition of first tort claim": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Through the roof": {
+    "plaintiff in second action": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant in second action": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "inquiry": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "nature of loss in first action": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "nature of loss in second action": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Round One": {
+    "Plaintiff's court system": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant's role": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's federal claim": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's state claims": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Plaintiff's basis for both actions": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "First court's ruling": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "State approach to res judicata": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Round Two": {
+    "Plaintiff": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defendant": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "First court": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "First claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Second court": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Second claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "2. Food for thought": {
+    "defendant's defense": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff's argument": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "relief sought by plaintiff": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's later defense": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "3. Issues and arguments": {
+    "Prior action defendant's negligence claim": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Defenses in second action": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Renfrow's rationale for relitigating negligence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "4. Verdicts and decisions": {
+    "plaintiff's negligence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's negligence": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "5. Reprise": {
+    "plaintiff's negligence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defendant's negligence": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "6. Patent medicine": {
+    "Patent": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "First action defendant's defenses": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Ruling on patent invalidity motion": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Verict in first action": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Claim in second action": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "7. Switching switches": {
+    "patent": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first suit defendant": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first suit defendant's defenses": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "first suit verdict": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "second suit defendant's conduct": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "second suit defense": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "8. Here we go again": {
+    "Arrowmark's trademark": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Sentry's sale in Arrowmark's market area": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "9. Triple play": {
+    "defendant": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "plaintiff": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "alleged-violation": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "reason-for-demotion": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defense-1": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defense-2": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "defense-3": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "10. First Principles": {
+    "Gotschall’s claim": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Faithful’s argument for estoppel": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Who litigated the return issue in Gotschall’s suit": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  },
+  "11. Investment in litigation": {
+    "Gotschall's claim": {
+      "EE": 1.0,
+      "EE_raw": 1.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Faithful's defense": {
+      "EE": 2.0,
+      "EE_raw": 2.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Court's finding": {
+      "EE": 3.0,
+      "EE_raw": 3.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Court's judgment": {
+      "EE": 4.0,
+      "EE_raw": 4.0,
+      "normalized": false,
+      "max_importance": null
+    },
+    "Carmichael's claim": {
+      "EE": 0.0,
+      "EE_raw": 0.0,
+      "normalized": false,
+      "max_importance": null
+    }
+  }
+}

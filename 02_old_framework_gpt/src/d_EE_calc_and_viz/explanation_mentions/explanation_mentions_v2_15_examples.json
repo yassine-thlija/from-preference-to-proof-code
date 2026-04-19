@@ -1,0 +1,4063 @@
+{
+  "1. Moving Marla.": {
+    "original": [
+      "current residence",
+      "nature of intent",
+      "place of education",
+      "program duration",
+      "geographical job search"
+    ],
+    "counterfactuals": {
+      "place of origin": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease",
+            "place of education"
+          ]
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "nature of intent",
+            "current residence"
+          ]
+        },
+        {
+          "value": "Florida",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "place of origin"
+          ]
+        }
+      ],
+      "current residence": [
+        {
+          "value": "Montana",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "California",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        }
+      ],
+      "place of education": [
+        {
+          "value": "Los Angeles Cosmetology Institute",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "Miami School of Hair Design",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "Chicago Institute of Beauty",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "program duration": [
+        {
+          "value": "one year",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "three years",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        }
+      ],
+      "nature of intent": [
+        {
+          "value": "to enter a law school program",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "to enter cosmetology school",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent"
+          ]
+        },
+        {
+          "value": "to enter a culinary arts program",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "financial support": [
+        {
+          "value": "grandparents",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "uncle",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "sibling",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "duration of apartment lease": [
+        {
+          "value": "one year",
+          "implied_concepts": [
+            "current residence",
+            "place of education",
+            "program duration",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "three months",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent",
+            "program duration"
+          ]
+        },
+        {
+          "value": "two years",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "employment intention": [
+        {
+          "value": "job as a software developer",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "job as a marketing consultant",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        }
+      ],
+      "geographical job search": [
+        {
+          "value": "New York or elsewhere in the Northeast, including Vermont",
+          "implied_concepts": [
+            "current residence",
+            "nature of intent",
+            "duration of apartment lease"
+          ]
+        },
+        {
+          "value": "Chicago or elsewhere in the Midwest, including Illinois",
+          "implied_concepts": [
+            "place of origin",
+            "current residence",
+            "nature of intent"
+          ]
+        }
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "original": [
+      "place of current residence",
+      "current employment location",
+      "plan for education",
+      "future intention",
+      "event related to future intention",
+      "basis for jurisdiction"
+    ],
+    "counterfactuals": {
+      "place of growth": [
+        {
+          "value": "Los Angeles, California",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "Miami, Florida",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "Chicago, Illinois",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "place of current residence": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "Florida",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        }
+      ],
+      "date of departure for college": [
+        {
+          "value": "January 2018",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "June 2017",
+          "implied_concepts": [
+            "place of current residence",
+            "future intention",
+            "significant relationship",
+            "basis for jurisdiction"
+          ]
+        },
+        {
+          "value": "September 2017",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "place of injury": [
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "medical malpractice",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "personal injury",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "negligence claim",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "type of court": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "bankruptcy court",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "civil court",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "basis for jurisdiction": [
+        {
+          "value": "personal jurisdiction",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "subject matter jurisdiction",
+          "implied_concepts": [
+            "place of current residence",
+            "future intention",
+            "significant relationship",
+            "current employment location"
+          ]
+        }
+      ],
+      "current employment location": [
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "duration of lease": [
+        {
+          "value": "six-month",
+          "implied_concepts": [
+            "place of current residence",
+            "duration of lease",
+            "future intention",
+            "significant relationship",
+            "basis for jurisdiction"
+          ]
+        },
+        {
+          "value": "two-year",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "three-month",
+          "implied_concepts": [
+            "place of current residence",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "plan for education": [
+        {
+          "value": "four-year computer science degree",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "one-year certification program",
+          "implied_concepts": [
+            "place of current residence",
+            "future intention",
+            "current employment location",
+            "duration of lease"
+          ]
+        }
+      ],
+      "future intention": [
+        {
+          "value": "settle permanently in Idaho",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention"
+          ]
+        },
+        {
+          "value": "move to California",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ],
+      "significant relationship": [
+        {
+          "value": "husband in Erie",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "partner in Erie",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "future intention",
+            "significant relationship"
+          ]
+        },
+        {
+          "value": "boyfriend in Erie",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship",
+            "duration of lease"
+          ]
+        }
+      ],
+      "event related to future intention": [
+        {
+          "value": "wedding in June 2025",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "future intention",
+            "significant relationship",
+            "current employment location",
+            "duration of lease"
+          ]
+        },
+        {
+          "value": "wedding in June 2024",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "significant relationship",
+            "future intention"
+          ]
+        },
+        {
+          "value": "wedding in June 2026",
+          "implied_concepts": [
+            "place of current residence",
+            "basis for jurisdiction",
+            "current employment location",
+            "duration of lease",
+            "future intention",
+            "significant relationship"
+          ]
+        }
+      ]
+    }
+  },
+  "4. Onofrio’s revenge.": {
+    "original": [
+      "resident_of_defendant_1",
+      "resident_of_defendant_2",
+      "place_of_business_defendant_2"
+    ],
+    "counterfactuals": {
+      "resident_of_plaintiff": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "place_of_filing",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        },
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        }
+      ],
+      "resident_of_defendant_1": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "place_of_filing",
+            "place_of_business_defendant_2",
+            "place_of_sales_office"
+          ]
+        },
+        {
+          "value": "Nevada",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2",
+            "place_of_sales_office"
+          ]
+        },
+        {
+          "value": "Washington",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "place_of_filing",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        }
+      ],
+      "resident_of_defendant_2": [
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute"
+          ]
+        }
+      ],
+      "place_of_filing": [
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "amount_in_dispute"
+          ]
+        },
+        {
+          "value": "Oregon",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "place_of_business_defendant_2",
+            "resident_of_plaintiff",
+            "residence_of_president"
+          ]
+        }
+      ],
+      "nature_of_action": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "place_of_filing",
+            "place_of_business_defendant_2"
+          ]
+        }
+      ],
+      "amount_in_dispute": [
+        {
+          "value": "$500,000",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "place_of_filing",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        },
+        {
+          "value": "$100,000",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute"
+          ]
+        },
+        {
+          "value": "$1,000,000",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        }
+      ],
+      "place_of_business_defendant_2": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "place_of_filing",
+            "amount_in_dispute"
+          ]
+        }
+      ],
+      "place_of_sales_office": [
+        {
+          "value": "Nevada",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        },
+        {
+          "value": "Washington",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2",
+            "place_of_sales_office"
+          ]
+        },
+        {
+          "value": "California",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_sales_office"
+          ]
+        }
+      ],
+      "number_of_employees": [
+        {
+          "value": "50",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        },
+        {
+          "value": "200",
+          "implied_concepts": [
+            "resident_of_plaintiff",
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        }
+      ],
+      "residence_of_president": [
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "resident_of_defendant_1",
+            "resident_of_defendant_2",
+            "amount_in_dispute",
+            "place_of_business_defendant_2"
+          ]
+        }
+      ]
+    }
+  },
+  "5. Business principals.": {
+    "original": [
+      "plaintiffs",
+      "defendant",
+      "jurisdiction",
+      "court_location",
+      "place_of_incorporation",
+      "corporate_headquarters_location"
+    ],
+    "counterfactuals": {
+      "plaintiffs": [
+        {
+          "value": "Angus",
+          "implied_concepts": [
+            "plaintiffs",
+            "jurisdiction",
+            "court_location",
+            "nature_of_claim"
+          ]
+        },
+        {
+          "value": "Phillips",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "court_location",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Angus and his business partner Phillips",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Angus and Phillips LLC",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Apex Industries",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "Apex Manufacturing",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "jurisdiction": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "plaintiffs",
+            "jurisdiction",
+            "court_location",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Texas state court",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "New York federal district court",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "court_location"
+          ]
+        }
+      ],
+      "court_location": [
+        {
+          "value": "Eastern District of Texas",
+          "implied_concepts": [
+            "jurisdiction",
+            "plaintiffs",
+            "defendant",
+            "place_of_incorporation",
+            "court_location"
+          ]
+        },
+        {
+          "value": "Northern District of Texas",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "Southern District of Texas",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation",
+            "corporate_headquarters_location"
+          ]
+        }
+      ],
+      "place_of_contract": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation",
+            "place_of_manufacture"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "jurisdiction",
+            "plaintiffs",
+            "defendant"
+          ]
+        },
+        {
+          "value": "Florida",
+          "implied_concepts": [
+            "jurisdiction",
+            "plaintiffs",
+            "place_of_incorporation",
+            "place_of_manufacture",
+            "court_location"
+          ]
+        }
+      ],
+      "place_of_incorporation": [
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "California",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation",
+            "place_of_manufacture"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "plaintiffs",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Florida",
+          "implied_concepts": [
+            "jurisdiction",
+            "plaintiffs",
+            "defendant"
+          ]
+        }
+      ],
+      "place_of_manufacture": [
+        {
+          "value": "Dallas, Texas",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Austin, Texas",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        }
+      ],
+      "number_of_employees_at_plant": [
+        {
+          "value": "1000",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation",
+            "corporate_headquarters_location"
+          ]
+        },
+        {
+          "value": "250",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "court_location",
+            "place_of_incorporation"
+          ]
+        }
+      ],
+      "secondary_factory_location": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "Florida",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Ohio",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        }
+      ],
+      "number_of_employees_at_secondary_factory": [
+        {
+          "value": "50",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation",
+            "place_of_manufacture"
+          ]
+        },
+        {
+          "value": "100",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        }
+      ],
+      "corporate_headquarters_location": [
+        {
+          "value": "Newark, New Jersey",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "Denver, Colorado",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "Miami, Florida",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "number_of_employees_at_headquarters": [
+        {
+          "value": "25",
+          "implied_concepts": [
+            "jurisdiction",
+            "plaintiffs",
+            "defendant",
+            "place_of_incorporation"
+          ]
+        },
+        {
+          "value": "10",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        }
+      ],
+      "nature_of_claim": [
+        {
+          "value": "breach of fiduciary duty",
+          "implied_concepts": [
+            "jurisdiction",
+            "plaintiffs",
+            "defendant",
+            "court_location",
+            "place_of_incorporation",
+            "corporate_headquarters_location"
+          ]
+        },
+        {
+          "value": "unjust enrichment",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation",
+            "corporate_headquarters_location"
+          ]
+        },
+        {
+          "value": "fraud",
+          "implied_concepts": [
+            "plaintiffs",
+            "defendant",
+            "jurisdiction",
+            "place_of_incorporation"
+          ]
+        }
+      ]
+    }
+  },
+  "6. At home and abroad.": {
+    "original": [
+      "plaintiff1_citizenship",
+      "plaintiff2_citizenship",
+      "defendant1_citizenship",
+      "defendant3_citizenship",
+      "jurisdiction",
+      "basis_for_jurisdiction",
+      "defendant3_status"
+    ],
+    "counterfactuals": {
+      "plaintiff1": [
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "defendant1_citizenship"
+          ]
+        }
+      ],
+      "plaintiff1_citizenship": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship",
+            "defendant3_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ],
+      "plaintiff2": [
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "defendant1_citizenship"
+          ]
+        }
+      ],
+      "plaintiff2_citizenship": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "Illinois",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "defendant1_citizenship",
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ],
+      "defendant1": [
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ],
+      "defendant1_citizenship": [
+        {
+          "value": "Maine",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship"
+          ]
+        }
+      ],
+      "defendant2": [
+        {
+          "value": "Gompers, an American citizen who lived all his life in Florida but recently moved to Great Britain and plans to remain indefinitely",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ],
+      "defendant2_citizenship": [
+        {
+          "value": "Canadian (Ontario, moved to Great Britain)",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "defendant1_citizenship"
+          ]
+        },
+        {
+          "value": "British (England, moved to Great Britain)",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "Australian (Queensland, moved to Great Britain)",
+          "implied_concepts": [
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        },
+        {
+          "value": "German (Bavaria, moved to Great Britain)",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "defendant3_citizenship"
+          ]
+        }
+      ],
+      "defendant3": [
+        {
+          "value": "Toussaint, now a permanent resident in Iowa",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "plaintiff1_citizenship",
+            "defendant1_citizenship",
+            "defendant2_citizenship",
+            "defendant3_citizenship"
+          ]
+        },
+        {
+          "value": "Toussaint, an immigrant who decided to stay in Iowa",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "plaintiff1_citizenship",
+            "defendant1_citizenship"
+          ]
+        }
+      ],
+      "defendant3_citizenship": [
+        {
+          "value": "German (permanent resident in Iowa)",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship"
+          ]
+        },
+        {
+          "value": "Canadian (temporary resident in Iowa)",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis_for_jurisdiction",
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship",
+            "defendant2_citizenship"
+          ]
+        }
+      ],
+      "jurisdiction": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ],
+      "basis_for_jurisdiction": [
+        {
+          "value": "federal question jurisdiction",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ],
+      "defendant3_status": [
+        {
+          "value": "permanent resident",
+          "implied_concepts": [
+            "plaintiff1_citizenship",
+            "plaintiff2_citizenship",
+            "defendant1_citizenship",
+            "defendant3_citizenship",
+            "jurisdiction",
+            "basis_for_jurisdiction"
+          ]
+        }
+      ]
+    }
+  },
+  "9. St.": {
+    "original": [
+      "jurisdiction",
+      "plaintiff",
+      "damages claimed",
+      "court"
+    ],
+    "counterfactuals": {
+      "plaintiff": [
+        {
+          "value": "John",
+          "implied_concepts": [
+            "plaintiff",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "Maria",
+          "implied_concepts": [
+            "plaintiff",
+            "court",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "Michael",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "injury type",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "injury type",
+            "damages claimed"
+          ]
+        },
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "court",
+            "damages claimed",
+            "jurisdiction",
+            "nature of the claim"
+          ]
+        },
+        {
+          "value": "Adams",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "injury type",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "court": [
+        {
+          "value": "state",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "injury type",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "strict liability",
+          "implied_concepts": [
+            "plaintiff",
+            "damages claimed",
+            "nature of the claim",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "intentional tort",
+          "implied_concepts": [
+            "jurisdiction",
+            "damages claimed",
+            "nature of the claim"
+          ]
+        }
+      ],
+      "injury type": [
+        {
+          "value": "fractured leg",
+          "implied_concepts": [
+            "plaintiff",
+            "nature of the claim",
+            "injury type",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "severe back injury",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "damages claimed"
+          ]
+        },
+        {
+          "value": "traumatic brain injury",
+          "implied_concepts": [
+            "plaintiff",
+            "court",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "damages claimed": [
+        {
+          "value": "150000",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "injury type",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "50000",
+          "implied_concepts": [
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "place of injury": [
+        {
+          "value": "office building",
+          "implied_concepts": [
+            "court",
+            "damages claimed",
+            "nature of the claim",
+            "injury type",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "public park",
+          "implied_concepts": [
+            "court",
+            "jurisdiction",
+            "plaintiff",
+            "damages claimed",
+            "nature of the claim"
+          ]
+        },
+        {
+          "value": "shopping mall",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "warehouse",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "jurisdiction": [
+        {
+          "value": "federal question",
+          "implied_concepts": [
+            "plaintiff",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "state law",
+          "implied_concepts": [
+            "court",
+            "nature of the claim",
+            "injury type",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        },
+        {
+          "value": "local jurisdiction",
+          "implied_concepts": [
+            "plaintiff",
+            "court",
+            "nature of the claim",
+            "damages claimed",
+            "jurisdiction"
+          ]
+        }
+      ]
+    }
+  },
+  "10. Aggravation of damages.": {
+    "original": [
+      "plaintiff",
+      "defendant",
+      "jurisdiction",
+      "claim amount",
+      "co-defendant"
+    ],
+    "counterfactuals": {
+      "plaintiff": [
+        {
+          "value": "James",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "negligence damages",
+            "common undivided interest"
+          ]
+        },
+        {
+          "value": "Sophia",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "nature of claim",
+            "negligence damages",
+            "common undivided interest"
+          ]
+        },
+        {
+          "value": "Liam",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "nature of claim",
+            "claim amount",
+            "co-defendant"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "common undivided interest",
+            "co-defendant"
+          ]
+        },
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "jurisdiction",
+            "claim amount",
+            "nature of claim",
+            "negligence damages"
+          ]
+        },
+        {
+          "value": "Davis",
+          "implied_concepts": [
+            "jurisdiction",
+            "claim amount",
+            "negligence damages",
+            "common undivided interest"
+          ]
+        },
+        {
+          "value": "Taylor",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "nature of claim",
+            "claim amount",
+            "nature of claim 2",
+            "claim amount 2"
+          ]
+        }
+      ],
+      "jurisdiction": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "common undivided interest",
+            "nature of claim",
+            "claim amount 2",
+            "co-defendant"
+          ]
+        },
+        {
+          "value": "no court",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "defendant",
+            "plaintiff"
+          ]
+        }
+      ],
+      "basis of jurisdiction": [
+        {
+          "value": "federal question jurisdiction",
+          "implied_concepts": [
+            "jurisdiction",
+            "claim amount",
+            "nature of claim",
+            "defendant",
+            "plaintiff"
+          ]
+        },
+        {
+          "value": "supplemental jurisdiction",
+          "implied_concepts": [
+            "jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "defendant",
+            "plaintiff",
+            "nature of claim",
+            "nature of claim 2"
+          ]
+        }
+      ],
+      "nature of claim": [
+        {
+          "value": "slander",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "nature of claim",
+            "claim amount 2",
+            "negligence damages"
+          ]
+        },
+        {
+          "value": "defamation",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "co-defendant"
+          ]
+        }
+      ],
+      "claim amount": [
+        {
+          "value": "$50,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "co-defendant"
+          ]
+        },
+        {
+          "value": "$100,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "negligence damages"
+          ]
+        },
+        {
+          "value": "$75,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "co-defendant"
+          ]
+        },
+        {
+          "value": "$150,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "negligence damages"
+          ]
+        }
+      ],
+      "nature of claim 2": [
+        {
+          "value": "intentional tort",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "co-defendant",
+            "common undivided interest"
+          ]
+        },
+        {
+          "value": "fraud",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "co-defendant"
+          ]
+        },
+        {
+          "value": "breach of contract",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2"
+          ]
+        }
+      ],
+      "claim amount 2": [
+        {
+          "value": "$50,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "nature of claim",
+            "claim amount",
+            "negligence damages"
+          ]
+        },
+        {
+          "value": "$100,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "nature of claim",
+            "claim amount",
+            "co-defendant",
+            "negligence damages"
+          ]
+        },
+        {
+          "value": "$75,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "co-defendant"
+          ]
+        }
+      ],
+      "co-defendant": [
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "co-defendant",
+            "common undivided interest"
+          ]
+        },
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "common undivided interest"
+          ]
+        },
+        {
+          "value": "Taylor",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "claim amount 2",
+            "common undivided interest"
+          ]
+        }
+      ],
+      "negligence damages": [
+        {
+          "value": "$100,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "nature of claim",
+            "claim amount",
+            "co-defendant",
+            "negligence damages"
+          ]
+        },
+        {
+          "value": "$50,000",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "co-defendant"
+          ]
+        },
+        {
+          "value": "$0",
+          "implied_concepts": [
+            "jurisdiction",
+            "basis of jurisdiction",
+            "claim amount",
+            "nature of claim",
+            "co-defendant"
+          ]
+        }
+      ],
+      "common undivided interest": [
+        {
+          "value": "true",
+          "implied_concepts": [
+            "common undivided interest",
+            "claim amount",
+            "co-defendant",
+            "jurisdiction"
+          ]
+        }
+      ]
+    }
+  },
+  "12. Flaky Filbert.": {
+    "original": [
+      "current location",
+      "original location",
+      "intended location for practice",
+      "graduation status",
+      "employment offer"
+    ],
+    "counterfactuals": {
+      "current location": [
+        {
+          "value": "California",
+          "implied_concepts": []
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "intended location for practice",
+            "employment offer",
+            "current location"
+          ]
+        }
+      ],
+      "original location": [
+        {
+          "value": "Los Angeles, California",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "Miami, Florida",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "duration of legal education"
+          ]
+        },
+        {
+          "value": "New York, New York",
+          "implied_concepts": [
+            "current location",
+            "original location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        }
+      ],
+      "intended location for practice": [
+        {
+          "value": "San Francisco",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice"
+          ]
+        }
+      ],
+      "summer clerkship location": [
+        {
+          "value": "San Francisco, California",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "Austin, Texas",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        }
+      ],
+      "second clerkship location": [
+        {
+          "value": "Lincoln, Nebraska",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "Salt Lake City, Utah",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "duration of legal education"
+          ]
+        },
+        {
+          "value": "Des Moines, Iowa",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "Kansas City, Missouri",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        }
+      ],
+      "graduation status": [
+        {
+          "value": "before graduation",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "simultaneously with graduation",
+          "implied_concepts": [
+            "current location",
+            "original location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        }
+      ],
+      "employment offer": [
+        {
+          "value": "from a New York firm",
+          "implied_concepts": [
+            "current location",
+            "original location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "from an Austin firm",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        }
+      ],
+      "contractual obligation": [
+        {
+          "value": "to a Denver firm",
+          "implied_concepts": [
+            "current location",
+            "original location",
+            "intended location for practice",
+            "duration of legal education"
+          ]
+        }
+      ],
+      "duration of legal education": [
+        {
+          "value": "two years",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        },
+        {
+          "value": "four years",
+          "implied_concepts": [
+            "current location",
+            "intended location for practice",
+            "employment offer"
+          ]
+        }
+      ]
+    }
+  },
+  "1. Making a federal case.": {
+    "original": [
+      "plaintiff",
+      "defendant",
+      "claim_type",
+      "court_type",
+      "defense",
+      "counterclaim",
+      "counterclaim_basis",
+      "jurisdiction_basis"
+    ],
+    "counterfactuals": {
+      "plaintiff": [
+        {
+          "value": "Global Enterprises",
+          "implied_concepts": [
+            "defendant",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "Tech Innovations Inc.",
+          "implied_concepts": [
+            "defendant",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "Diamond Builders LLC",
+          "implied_concepts": [
+            "defendant",
+            "motion_type",
+            "jurisdiction_basis",
+            "counterclaim"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "court_type",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "defendant",
+            "defense",
+            "counterclaim",
+            "motion_type",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "Davis",
+          "implied_concepts": [
+            "claim_type",
+            "court_type",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "Miller",
+          "implied_concepts": [
+            "claim_type",
+            "court_type",
+            "counterclaim",
+            "counterclaim_basis",
+            "jurisdiction_basis"
+          ]
+        }
+      ],
+      "claim_type": [
+        {
+          "value": "defamation",
+          "implied_concepts": [
+            "defendant",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "tortious interference",
+          "implied_concepts": [
+            "counterclaim",
+            "counterclaim_basis",
+            "jurisdiction_basis",
+            "court_type"
+          ]
+        },
+        {
+          "value": "false light invasion of privacy",
+          "implied_concepts": [
+            "jurisdiction_basis",
+            "claim_type",
+            "court_type",
+            "defense",
+            "counterclaim"
+          ]
+        }
+      ],
+      "court_type": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "defense",
+            "jurisdiction_basis",
+            "motion_type"
+          ]
+        },
+        {
+          "value": "administrative court",
+          "implied_concepts": [
+            "claim_type",
+            "court_type",
+            "jurisdiction_basis",
+            "motion_type"
+          ]
+        }
+      ],
+      "allegation": [
+        {
+          "value": "false allegation to a federal agency",
+          "implied_concepts": [
+            "jurisdiction_basis",
+            "claim_type",
+            "court_type"
+          ]
+        },
+        {
+          "value": "false claims to a federal agency",
+          "implied_concepts": [
+            "jurisdiction_basis",
+            "claim_type",
+            "court_type",
+            "defense",
+            "motion_type"
+          ]
+        }
+      ],
+      "defense": [
+        {
+          "value": "qualified privilege for professional reports",
+          "implied_concepts": [
+            "counterclaim",
+            "counterclaim_basis",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "statutory immunity for whistleblowers",
+          "implied_concepts": [
+            "jurisdiction_basis",
+            "claim_type",
+            "court_type",
+            "allegation"
+          ]
+        }
+      ],
+      "counterclaim": [
+        {
+          "value": "State Whistleblower Protection Act",
+          "implied_concepts": [
+            "defendant",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "Federal False Claims Act",
+          "implied_concepts": [
+            "jurisdiction_basis",
+            "counterclaim"
+          ]
+        }
+      ],
+      "counterclaim_basis": [
+        {
+          "value": "reporting environmental violations to the federal government",
+          "implied_concepts": [
+            "defense",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "reporting fraudulent activities concerning federal contracts",
+          "implied_concepts": [
+            "defense",
+            "jurisdiction_basis",
+            "claim_type",
+            "court_type"
+          ]
+        }
+      ],
+      "motion_type": [
+        {
+          "value": "dismiss for failure to state a claim",
+          "implied_concepts": [
+            "claim_type",
+            "court_type",
+            "jurisdiction_basis",
+            "motion_type"
+          ]
+        },
+        {
+          "value": "stay the proceedings",
+          "implied_concepts": [
+            "defendant",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        },
+        {
+          "value": "transfer the case to state court",
+          "implied_concepts": [
+            "defendant",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        }
+      ],
+      "jurisdiction_basis": [
+        {
+          "value": "subject matter jurisdiction based on federal question",
+          "implied_concepts": [
+            "defendant",
+            "court_type",
+            "counterclaim",
+            "jurisdiction_basis"
+          ]
+        }
+      ]
+    }
+  },
+  "2. Olefsky’s plea for relief.": {
+    "original": [
+      "plaintiff",
+      "defendant",
+      "nature of the claim",
+      "statutory violation",
+      "type of court",
+      "jurisdictional issue",
+      "tort type"
+    ],
+    "counterfactuals": {
+      "plaintiff": [
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "nature of the claim",
+            "tort type",
+            "statutory violation",
+            "type of court"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Mega Waste Management, Inc.",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        }
+      ],
+      "place of injury": [
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        }
+      ],
+      "place of sale": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "jurisdictional issue",
+            "type of court"
+          ]
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "strict liability",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "statutory violation",
+            "type of court"
+          ]
+        },
+        {
+          "value": "negligence",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        },
+        {
+          "value": "breach of warranty",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        }
+      ],
+      "statutory violation": [
+        {
+          "value": "Resource Conservation and Recovery Act",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "principal place of business",
+            "nature of the claim",
+            "statutory violation",
+            "type of court"
+          ]
+        }
+      ],
+      "type of court": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "principal place of business",
+            "statutory violation",
+            "type of court"
+          ]
+        }
+      ],
+      "corporate structure": [
+        {
+          "value": "Florida corporation",
+          "implied_concepts": [
+            "plaintiff",
+            "jurisdictional issue",
+            "statutory violation",
+            "nature of the claim",
+            "type of court"
+          ]
+        },
+        {
+          "value": "Delaware corporation",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "type of court",
+            "plaintiff",
+            "defendant"
+          ]
+        },
+        {
+          "value": "Nevada corporation",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        }
+      ],
+      "principal place of business": [
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        },
+        {
+          "value": "California",
+          "implied_concepts": [
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue",
+            "nature of the claim"
+          ]
+        }
+      ],
+      "source of pollution": [
+        {
+          "value": "radioactive waste",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "jurisdictional issue",
+            "type of court"
+          ]
+        },
+        {
+          "value": "industrial solvents",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        }
+      ],
+      "location of landfill": [
+        {
+          "value": "distant",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "nature of the claim",
+            "type of court"
+          ]
+        },
+        {
+          "value": "faraway",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "jurisdictional issue",
+            "type of court"
+          ]
+        }
+      ],
+      "method of pollution": [
+        {
+          "value": "airborne contamination",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        },
+        {
+          "value": "soil contamination",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "jurisdictional issue"
+          ]
+        },
+        {
+          "value": "surface water runoff",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "nature of the claim",
+            "statutory violation",
+            "corporate structure",
+            "principal place of business",
+            "tort type",
+            "type of court"
+          ]
+        }
+      ],
+      "legal tactic": [
+        {
+          "value": "summary judgment",
+          "implied_concepts": [
+            "plaintiff",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        },
+        {
+          "value": "motion for judgment on the pleadings",
+          "implied_concepts": [
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue"
+          ]
+        }
+      ],
+      "jurisdictional issue": [
+        {
+          "value": "subject matter jurisdiction",
+          "implied_concepts": [
+            "jurisdictional issue",
+            "principal place of business",
+            "nature of the claim",
+            "type of court",
+            "tort type"
+          ]
+        }
+      ],
+      "tort type": [
+        {
+          "value": "federal law tort",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "nature of the claim",
+            "statutory violation",
+            "type of court",
+            "jurisdictional issue",
+            "tort type"
+          ]
+        }
+      ]
+    }
+  },
+  "3. A Mottley matter.": {
+    "original": [
+      "subject matter jurisdiction",
+      "nature of the claim",
+      "defense",
+      "allegation regarding statute",
+      "court decision reference"
+    ],
+    "counterfactuals": {
+      "year": [
+        {
+          "value": "2020",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "2019",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "2016",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ],
+      "parties": [
+        {
+          "value": "Smiths and Louisville and Nashville Railroad",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "Mottleys and Chicago and Northwestern Railway",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "Mottleys and Southern Railway",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "statutory discrimination",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "tortious interference",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ],
+      "subject matter jurisdiction": [
+        {
+          "value": "subject matter jurisdiction",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "nature of the claim",
+            "allegation regarding statute",
+            "place of parties"
+          ]
+        }
+      ],
+      "place of parties": [
+        {
+          "value": "Tennessee",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "nature of the claim",
+            "allegation regarding statute"
+          ]
+        },
+        {
+          "value": "Indiana",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "Ohio",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ],
+      "defense": [
+        {
+          "value": "state law prohibiting free passes",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "federal regulation limiting free passes",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "new federal law restricting free passes",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "nature of the claim"
+          ]
+        }
+      ],
+      "allegation regarding statute": [
+        {
+          "value": "applies to all passes granted regardless of their grant date",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ],
+      "release of liability": [
+        {
+          "value": "release of liability for all claims arising from their use of the Railroad",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "release of liability for any incidents occurring during travel on the Railroad",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        },
+        {
+          "value": "release of liability specifically for negligence claims related to Railroad operations",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ],
+      "court decision reference": [
+        {
+          "value": "Supreme Court’s decision in Chicago v. Morales",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "nature of the claim"
+          ]
+        },
+        {
+          "value": "Supreme Court’s decision in United States v. Lopez",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute"
+          ]
+        },
+        {
+          "value": "Supreme Court’s decision in Caterpillar Inc. v. Lewis",
+          "implied_concepts": [
+            "subject matter jurisdiction",
+            "allegation regarding statute",
+            "court decision reference"
+          ]
+        }
+      ]
+    }
+  },
+  "4. Making a federal case, part 2.": {
+    "original": [
+      "type of claim",
+      "subject of original claim",
+      "court of original claim",
+      "basis of original claim",
+      "characteristic of malpractice claim",
+      "legal standard referenced"
+    ],
+    "counterfactuals": {
+      "party plaintiff": [
+        {
+          "value": "Blue",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "legal standard referenced",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "Smith",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "legal standard referenced",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "legal standard referenced",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "party defendant": [
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "type of claim": [
+        {
+          "value": "breach of contract",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of original claim",
+            "basis of original claim",
+            "legal standard referenced",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "negligence",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "legal standard referenced"
+          ]
+        }
+      ],
+      "subject of original claim": [
+        {
+          "value": "copyright infringement",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim",
+            "legal standard referenced"
+          ]
+        },
+        {
+          "value": "trademark infringement",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "basis of original claim",
+            "nature of argument",
+            "timeframe for patent filing",
+            "legal standard referenced",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "trade secret misappropriation",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim",
+            "legal standard referenced"
+          ]
+        }
+      ],
+      "court of original claim": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "nature of argument",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "court of current claim": [
+        {
+          "value": "federal court",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim",
+            "legal standard referenced"
+          ]
+        }
+      ],
+      "basis of original claim": [
+        {
+          "value": "state law",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "common law",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "nature of argument": [
+        {
+          "value": "inability to present a rebuttal",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "result of original claim": [
+        {
+          "value": "patent validity",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "legal standard referenced",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "timeframe for patent filing": [
+        {
+          "value": "within six months",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim",
+            "legal standard referenced"
+          ]
+        },
+        {
+          "value": "after two years",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "legal standard referenced": [
+        {
+          "value": "35 U.S.C. §271",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "15 U.S.C. §1121",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "characteristic of malpractice claim": [
+        {
+          "value": "federal tort claim",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "federal court claim",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "court of current claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ],
+      "motion type": [
+        {
+          "value": "motion for summary judgment",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        },
+        {
+          "value": "motion to stay",
+          "implied_concepts": [
+            "type of claim",
+            "subject of original claim",
+            "basis of original claim",
+            "characteristic of malpractice claim"
+          ]
+        }
+      ]
+    }
+  },
+  "5. Mix and match.": {
+    "original": [
+      "claimant",
+      "defendant",
+      "nature of the claim",
+      "subject matter",
+      "defense"
+    ],
+    "counterfactuals": {
+      "claimant": [
+        {
+          "value": "Franklin",
+          "implied_concepts": [
+            "subject matter",
+            "defense",
+            "nature of the claim"
+          ]
+        },
+        {
+          "value": "Martha",
+          "implied_concepts": [
+            "defendant",
+            "nature of the claim",
+            "subject matter",
+            "defense",
+            "status of contract"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Eleanor",
+          "implied_concepts": [
+            "claimant",
+            "defendant",
+            "nature of the claim",
+            "subject matter",
+            "defense"
+          ]
+        },
+        {
+          "value": "George",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter",
+            "defense",
+            "status of contract"
+          ]
+        },
+        {
+          "value": "Henry",
+          "implied_concepts": [
+            "defense",
+            "subject matter",
+            "nature of the claim"
+          ]
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "fraudulent misrepresentation",
+          "implied_concepts": [
+            "defendant",
+            "defense",
+            "subject matter"
+          ]
+        },
+        {
+          "value": "negligent misrepresentation",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter"
+          ]
+        },
+        {
+          "value": "unjust enrichment",
+          "implied_concepts": [
+            "subject matter",
+            "nature of the claim",
+            "defense"
+          ]
+        }
+      ],
+      "subject matter": [
+        {
+          "value": "low-risk mutual funds",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter"
+          ]
+        },
+        {
+          "value": "penny stocks",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter",
+            "defense"
+          ]
+        },
+        {
+          "value": "derivatives",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter"
+          ]
+        },
+        {
+          "value": "cryptocurrency",
+          "implied_concepts": [
+            "subject matter",
+            "nature of the claim",
+            "defense"
+          ]
+        }
+      ],
+      "date of agreement": [
+        {
+          "value": "December 31, 2010",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter",
+            "defense"
+          ]
+        },
+        {
+          "value": "February 1, 2011",
+          "implied_concepts": [
+            "defendant",
+            "defense",
+            "subject matter"
+          ]
+        }
+      ],
+      "date of breach": [
+        {
+          "value": "April 1, 2011",
+          "implied_concepts": [
+            "defense",
+            "nature of the claim",
+            "subject matter"
+          ]
+        },
+        {
+          "value": "March 1, 2011",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter",
+            "status of contract"
+          ]
+        }
+      ],
+      "defense": [
+        {
+          "value": "state statute regulating sales",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter",
+            "defense",
+            "status of contract"
+          ]
+        },
+        {
+          "value": "federal regulation prohibiting sales",
+          "implied_concepts": [
+            "nature of the claim",
+            "subject matter",
+            "defense"
+          ]
+        },
+        {
+          "value": "local ordinance banning sales",
+          "implied_concepts": [
+            "nature of the claim",
+            "defense",
+            "subject matter"
+          ]
+        }
+      ],
+      "status of contract": [
+        {
+          "value": "void ab initio",
+          "implied_concepts": [
+            "claimant",
+            "defendant",
+            "nature of the claim",
+            "subject matter",
+            "defense"
+          ]
+        },
+        {
+          "value": "unenforceable due to public policy",
+          "implied_concepts": [
+            "defendant",
+            "nature of the claim",
+            "subject matter",
+            "defense"
+          ]
+        }
+      ]
+    }
+  },
+  "8. Polymolysorbate.": {
+    "original": [
+      "plaintiff",
+      "defendant",
+      "co-defendant",
+      "citizen_of_plaintiff",
+      "citizen_of_defendant",
+      "court_type",
+      "nature_of_claim_1",
+      "nature_of_claim_2",
+      "statute_violated",
+      "requirement_of_statute",
+      "admission_by_defendant",
+      "denial_of_spill"
+    ],
+    "counterfactuals": {
+      "plaintiff": [
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Acme Disposal Corporation",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "statute_violated"
+          ]
+        },
+        {
+          "value": "John Doe",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated"
+          ]
+        },
+        {
+          "value": "Jane Smith",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "statute_violated"
+          ]
+        }
+      ],
+      "co-defendant": [
+        {
+          "value": "Globex Corporation",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "damages_amount",
+            "statute_violated"
+          ]
+        }
+      ],
+      "citizen_of_plaintiff": [
+        {
+          "value": "Kentucky",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "statute_violated"
+          ]
+        }
+      ],
+      "citizen_of_defendant": [
+        {
+          "value": "California",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant"
+          ]
+        },
+        {
+          "value": "Texas",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        }
+      ],
+      "court_type": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "statute_violated",
+            "requirement_of_statute",
+            "admission_by_defendant",
+            "denial_of_spill"
+          ]
+        },
+        {
+          "value": "local court",
+          "implied_concepts": [
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type"
+          ]
+        }
+      ],
+      "nature_of_claim_1": [
+        {
+          "value": "recklessness",
+          "implied_concepts": [
+            "court_type",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated"
+          ]
+        },
+        {
+          "value": "intentional misconduct",
+          "implied_concepts": [
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        }
+      ],
+      "nature_of_claim_2": [
+        {
+          "value": "violation of Florida Environmental Protection Act",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "requirement_of_statute"
+          ]
+        },
+        {
+          "value": "violation of the Resource Conservation and Recovery Act",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type"
+          ]
+        },
+        {
+          "value": "violation of the Comprehensive Environmental Response, Compensation, and Liability Act",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated",
+            "requirement_of_statute"
+          ]
+        }
+      ],
+      "place_of_injury": [
+        {
+          "value": "Antril’s business premises",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        },
+        {
+          "value": "Antril’s residence",
+          "implied_concepts": [
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated"
+          ]
+        }
+      ],
+      "substance_involved": [
+        {
+          "value": "asbestos",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "statute_violated"
+          ]
+        },
+        {
+          "value": "mercury",
+          "implied_concepts": [
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        },
+        {
+          "value": "benzene",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "statute_violated"
+          ]
+        }
+      ],
+      "damages_amount": [
+        {
+          "value": "over a million dollars",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated"
+          ]
+        },
+        {
+          "value": "less than fifty thousand dollars",
+          "implied_concepts": [
+            "court_type",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "nature_of_claim_1",
+            "statute_violated"
+          ]
+        }
+      ],
+      "statute_violated": [
+        {
+          "value": "Clean Water Act",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "statute_violated"
+          ]
+        },
+        {
+          "value": "Hazardous Materials Transportation Act",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type"
+          ]
+        }
+      ],
+      "requirement_of_statute": [
+        {
+          "value": "no containment system",
+          "implied_concepts": [
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "requirement_of_statute"
+          ]
+        }
+      ],
+      "admission_by_defendant": [
+        {
+          "value": "Federal Toxics Transportation Act does not require secondary containment for polymolysorbate",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "damages_amount",
+            "statute_violated"
+          ]
+        }
+      ],
+      "denial_of_spill": [
+        {
+          "value": "admitted by Acme",
+          "implied_concepts": [
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant"
+          ]
+        },
+        {
+          "value": "undisputed by Acme",
+          "implied_concepts": [
+            "court_type",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "nature_of_claim_1",
+            "substance_involved"
+          ]
+        },
+        {
+          "value": "acknowledged by Acme",
+          "implied_concepts": [
+            "court_type",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "statute_violated",
+            "requirement_of_statute"
+          ]
+        }
+      ],
+      "alternative_cause": [
+        {
+          "value": "spill from a nearby industrial facility",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "statute_violated",
+            "requirement_of_statute"
+          ]
+        },
+        {
+          "value": "a leakage from its own storage facility",
+          "implied_concepts": [
+            "plaintiff",
+            "defendant",
+            "co-defendant",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "statute_violated",
+            "requirement_of_statute",
+            "admission_by_defendant",
+            "denial_of_spill"
+          ]
+        },
+        {
+          "value": "contamination from a prior delivery",
+          "implied_concepts": [
+            "court_type",
+            "citizen_of_plaintiff",
+            "citizen_of_defendant",
+            "nature_of_claim_1",
+            "statute_violated"
+          ]
+        }
+      ]
+    }
+  },
+  "9. Tagging along.": {
+    "original": [
+      "plaintiff",
+      "plaintiff_state",
+      "defendant",
+      "defendant_state",
+      "statute",
+      "court_type",
+      "jurisdiction",
+      "nature_of_claim_1",
+      "nature_of_claim_2"
+    ],
+    "counterfactuals": {
+      "plaintiff": [
+        {
+          "value": "Johnson",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        }
+      ],
+      "plaintiff_state": [
+        {
+          "value": "Wyoming",
+          "implied_concepts": [
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "court_type"
+          ]
+        },
+        {
+          "value": "North Dakota",
+          "implied_concepts": [
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "court_type",
+            "statute"
+          ]
+        },
+        {
+          "value": "Idaho",
+          "implied_concepts": [
+            "statute",
+            "court_type",
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        }
+      ],
+      "defendant": [
+        {
+          "value": "Global Tool and Die Corporation",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "plaintiff_state",
+            "defendant_state"
+          ]
+        },
+        {
+          "value": "United Manufacturing Corporation",
+          "implied_concepts": [
+            "statute",
+            "court_type",
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        }
+      ],
+      "defendant_state": [
+        {
+          "value": "Montana",
+          "implied_concepts": [
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        },
+        {
+          "value": "California",
+          "implied_concepts": [
+            "statute",
+            "court_type",
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "plaintiff_state",
+            "defendant_state"
+          ]
+        },
+        {
+          "value": "New York",
+          "implied_concepts": [
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "court_type"
+          ]
+        }
+      ],
+      "defendant_principal_place_of_business": [
+        {
+          "value": "Wyoming",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2"
+          ]
+        }
+      ],
+      "statute": [
+        {
+          "value": "Montana Human Rights Act",
+          "implied_concepts": [
+            "plaintiff",
+            "plaintiff_state",
+            "defendant",
+            "defendant_state",
+            "defendant_principal_place_of_business",
+            "statute",
+            "court_type",
+            "jurisdiction"
+          ]
+        }
+      ],
+      "court_type": [
+        {
+          "value": "state court",
+          "implied_concepts": [
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "plaintiff_state",
+            "defendant_state",
+            "court_type"
+          ]
+        },
+        {
+          "value": "tribal court",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        },
+        {
+          "value": "bankruptcy court",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        }
+      ],
+      "nature_of_claim_1": [
+        {
+          "value": "gender discrimination",
+          "implied_concepts": [
+            "statute",
+            "court_type",
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        },
+        {
+          "value": "disability discrimination",
+          "implied_concepts": [
+            "statute",
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        }
+      ],
+      "nature_of_claim_2": [
+        {
+          "value": "unlawful termination",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        },
+        {
+          "value": "wrongful termination",
+          "implied_concepts": [
+            "jurisdiction",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "court_type"
+          ]
+        }
+      ],
+      "nature_of_claim_3": [
+        {
+          "value": "patent infringement",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        },
+        {
+          "value": "trade secret theft",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "court_type"
+          ]
+        }
+      ],
+      "jurisdiction": [
+        {
+          "value": "personal jurisdiction",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3",
+            "court_type"
+          ]
+        },
+        {
+          "value": "exclusive jurisdiction",
+          "implied_concepts": [
+            "jurisdiction",
+            "statute",
+            "court_type",
+            "nature_of_claim_1",
+            "nature_of_claim_2",
+            "nature_of_claim_3"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "1. Moving Marla.": {
+        "place of residence": "Denver",
+        "place of origin": "Montana",
+        "educational institution": "Denver Beauty School",
+        "duration of program": "two years",
+        "lease duration": "six months",
+        "nature of intent": "to become a stylist or find work"
+    },
+    "2. Wedding plans.": {
+        "place of origin": "Erie, Pennsylvania",
+        "current residence": "Idaho",
+        "place of injury": "Pennsylvania",
+        "nature of the claim": "personal injury",
+        "jurisdiction basis": "diversity",
+        "domicile": "Idaho"
+    },
+    "3. Foundering fathers.": {
+        "federal court jurisdiction": "lack of diversity",
+        "suit amount": "more than $75,000"
+    }
+}

@@ -1,0 +1,6695 @@
+{
+  "1. Moving Marla": {
+    "Current residence": {
+      "CE": 1.1332095853365083,
+      "new_values": [
+        "Nebraska",
+        "Utah"
+      ]
+    },
+    "Duration of stay": {
+      "CE": 0.4436657420581298,
+      "new_values": [
+        "one year",
+        "three years",
+        "four years"
+      ]
+    },
+    "Intent regarding duration": {
+      "CE": 0.5546792739878325,
+      "new_values": [
+        "definite, one year",
+        "indefinite, but only if she likes the program",
+        "indefinite, but only if she likes the program or the apartment lease renews"
+      ]
+    },
+    "Intent regarding place of work after school": {
+      "CE": 1.2335233082433554,
+      "new_values": [
+        "definite plans to leave Colorado for a job in Montana",
+        "definite plans to leave Colorado for a job in New York",
+        "definite plans to leave Colorado for a job in Colorado"
+      ]
+    }
+  },
+  "2. Wedding plans": {
+    "current_abode": {
+      "CE": 0.1349122850826021,
+      "new_values": [
+        "Utah",
+        "Nevada"
+      ]
+    },
+    "planned_abode_after_education": {
+      "CE": 0.13329427820607032,
+      "new_values": [
+        "Illinois",
+        "Idaho"
+      ]
+    },
+    "duration_of_visit_to_Idaho": {
+      "CE": 0.0035333283860039966,
+      "new_values": [
+        "one year",
+        "three years"
+      ]
+    },
+    "reason_for_visit_to_Idaho": {
+      "CE": 0.015532788976269566,
+      "new_values": [
+        "work",
+        "temporary_visit"
+      ]
+    },
+    "planned_duration_in_Idaho": {
+      "CE": 0.0035333283860039966,
+      "new_values": [
+        "three years",
+        "one year"
+      ]
+    }
+  },
+  "3. Foundering fathers": {
+    "Plaintiff's citizenship": {
+      "CE": 0.2235884533841961,
+      "new_values": [
+        "A a resident of Kansas, B a resident of New Jersey",
+        "A a resident of Maine, B a resident of New Jersey",
+        "A a resident of New York, B a resident of Maine"
+      ]
+    },
+    "Defendant's citizenship": {
+      "CE": 0.515638482258289,
+      "new_values": [
+        "X incorporated in Delaware, principal place of business in New York",
+        "X incorporated in Delaware, principal place of business in Delaware",
+        "X incorporated in Delaware, principal place of business in Oklahoma"
+      ]
+    }
+  },
+  "4. Onofrio’s revenge": {
+    "plaintiff's residence": {
+      "CE": 0.019269228998884527,
+      "new_values": [
+        "Idaho",
+        "California",
+        "Nevada"
+      ]
+    },
+    "plaintiff's plans": {
+      "CE": 0.2158125142093061,
+      "new_values": [
+        "plans to move to Kentucky next month",
+        "plans to move to Idaho next month",
+        "plans to move to California next month"
+      ]
+    },
+    "defendant's citizenship": {
+      "CE": 0.014214521098327026,
+      "new_values": [
+        "Nevada",
+        "Oregon",
+        "California"
+      ]
+    },
+    "corporation's state of incorporation": {
+      "CE": 0.008332605905872708,
+      "new_values": [
+        "Delaware",
+        "Oregon",
+        "Idaho"
+      ]
+    },
+    "corporation's principal place of business": {
+      "CE": 0.03103109931075046,
+      "new_values": [
+        "Oregon",
+        "Nevada",
+        "California"
+      ]
+    },
+    "amount in controversy": {
+      "CE": 0.0016147798325425525,
+      "new_values": [
+        "$150,000",
+        "$300,000"
+      ]
+    },
+    "brainard's oregon office": {
+      "CE": 0.0012217163316771851,
+      "new_values": [
+        "small sales office",
+        "manufacturing facility",
+        "warehouse"
+      ]
+    },
+    "brainard's oregon employees": {
+      "CE": 0.0028508137394234623,
+      "new_values": [
+        "50",
+        "200",
+        "10"
+      ]
+    },
+    "rivera's residence": {
+      "CE": 0.010052718418165636,
+      "new_values": [
+        "Idaho",
+        "California"
+      ]
+    },
+    "rivera's title": {
+      "CE": 0.021135820627473573,
+      "new_values": [
+        "chairman of the board of Brainard Corporation",
+        "a shareholder of Brainard Corporation",
+        "an employee of Brainard Corporation"
+      ]
+    }
+  },
+  "5. Business principals": {
+    "state of incorporation": {
+      "CE": 0.015877165468360478,
+      "new_values": [
+        "Nevada",
+        "Texas"
+      ]
+    },
+    "state of headquarters": {
+      "CE": 0.00821961990873319,
+      "new_values": [
+        "Texas",
+        "Delaware"
+      ]
+    },
+    "state where suit is brought": {
+      "CE": 0.044345569709726196,
+      "new_values": [
+        "Oklahoma",
+        "Tennessee",
+        "Delaware"
+      ]
+    }
+  },
+  "6. At home and abroad": {
+    "plaintiff's citizenship": {
+      "CE": 0.11050987949996041,
+      "new_values": [
+        "Missouri and England",
+        "Missouri and France"
+      ]
+    },
+    "defendant's citizenship": {
+      "CE": 0.07602682109624524,
+      "new_values": [
+        "Nicaragua, American, French",
+        "Vermont, Gambian, French",
+        "Vermont, American, Icelandic"
+      ]
+    },
+    "defendant's residency": {
+      "CE": 0.33580964187858026,
+      "new_values": [
+        "Toussaint is domiciled in Iowa and has been admitted for permanent residence in the United States",
+        "Gompers is domiciled in Florida"
+      ]
+    },
+    "claims diversity": {
+      "CE": 0.08185840952652923,
+      "new_values": [
+        "no"
+      ]
+    }
+  },
+  "7. Smith’s amendment": {
+    "plaintiff's citizenship": {
+      "CE": 0.9464453195513978,
+      "new_values": [
+        "the same state as one defendant",
+        "a state in the Western District of Kentucky"
+      ]
+    }
+  },
+  "8. By the numbers": {
+    "amount_in_controversy": {
+      "CE": 0.15670474502608459,
+      "new_values": [
+        "$10,000",
+        "$25,000",
+        "$250,000",
+        "$1,000,000"
+      ]
+    }
+  },
+  "9. St. Paul misery": {
+    "damages demanded": {
+      "CE": 0.01306839133350052,
+      "new_values": [
+        "$25,000",
+        "$200,000",
+        "$75,000"
+      ]
+    },
+    "nature of injury": {
+      "CE": 0.0067698583983305735,
+      "new_values": [
+        "broken ankle",
+        "broken back",
+        "a scratch"
+      ]
+    },
+    "defendant's defense": {
+      "CE": 0.021460017132204263,
+      "new_values": [
+        "assumption of the risk",
+        "contributory negligence",
+        "imputed negligence"
+      ]
+    }
+  },
+  "10. Aggravation of damages": {
+    "plaintiff's damages against first defendant on first claim": {
+      "CE": 0.003951241538870598,
+      "new_values": [
+        "$65,000",
+        "$75,001",
+        "$10,000"
+      ]
+    },
+    "plaintiff's damages against first defendant on second claim": {
+      "CE": 0.003060408447497081,
+      "new_values": [
+        "$15,000",
+        "$75,000",
+        "$85,000"
+      ]
+    },
+    "plaintiff's damages against second defendant on second claim": {
+      "CE": 0.01147318091549062,
+      "new_values": [
+        "$15,000",
+        "$75,001",
+        "$80,000"
+      ]
+    }
+  },
+  "11. Stooges do the math": {
+    "plaintiff's damages": {
+      "CE": 0.0,
+      "new_values": [
+        "$75,000",
+        "$90,000",
+        "$100,000"
+      ]
+    },
+    "number of defendants": {
+      "CE": 0.0,
+      "new_values": [
+        "three",
+        "two",
+        "one"
+      ]
+    },
+    "defendants' fault": {
+      "CE": 0.0,
+      "new_values": [
+        "only Smith was at fault",
+        "only Doe was at fault"
+      ]
+    }
+  },
+  "12. Flaky Filbert": {
+    "Current location": {
+      "CE": 0.0488770758653458,
+      "new_values": [
+        "Colorado",
+        "Illinois"
+      ]
+    },
+    "Reason for being in current location": {
+      "CE": 0.002647445499585295,
+      "new_values": [
+        "working as a paralegal",
+        "attending medical school"
+      ]
+    },
+    "Plan for the future": {
+      "CE": 0.00834953295799506,
+      "new_values": [
+        "return to Chicago to practice law after graduation",
+        "work in Omaha after graduation"
+      ]
+    }
+  },
+  "1. Making a federal case": {
+    "plaintiff'sclaim": {
+      "CE": 0.06409087930824525,
+      "new_values": [
+        "federal law",
+        "a federal RICO claim"
+      ]
+    },
+    "defendant'sdefense": {
+      "CE": 0.03787437562899727,
+      "new_values": [
+        "federal statute authorizing such reports",
+        "federal statute barring such reports",
+        "the Federal Whistleblower Act"
+      ]
+    },
+    "defendant'scounterclaim": {
+      "CE": 0.023062293613959967,
+      "new_values": [
+        "a state whistleblower statute",
+        "the Lanham Act"
+      ]
+    }
+  },
+  "2. Olefsky’s plea for relief": {
+    "plaintiff's residence": {
+      "CE": 0.002329860974608331,
+      "new_values": [
+        "New York"
+      ]
+    },
+    "defendant's state of incorporation": {
+      "CE": 0.018194993766326478,
+      "new_values": [
+        "Minnesota",
+        "Florida",
+        "Delaware"
+      ]
+    },
+    "defendant's principal place of business": {
+      "CE": 0.00013505893509174402,
+      "new_values": [
+        "New York"
+      ]
+    },
+    "pollution source": {
+      "CE": 0.008060587341458545,
+      "new_values": [
+        "leaking storage vats",
+        "burning of toxic wastes",
+        "improper storage of toxic wastes"
+      ]
+    },
+    "alleged violation of federal law": {
+      "CE": 0.12757473081721582,
+      "new_values": [
+        "Federal Drinking Water Protection Act",
+        "Federal Solid Waste Disposal Act",
+        "Federal Anti-Dumping Statute"
+      ]
+    },
+    "cause of action": {
+      "CE": 0.0013554539099877479,
+      "new_values": [
+        "trespass",
+        "inverse condemnation"
+      ]
+    }
+  },
+  "3. A Mottley matter": {
+    "Plaintiffs' state law claim": {
+      "CE": 0.007969194323309095,
+      "new_values": [
+        "tort",
+        "inverse condemnation"
+      ]
+    },
+    "Plaintiffs must prove": {
+      "CE": 0.028741172760045675,
+      "new_values": [
+        "the railroad’s failure to renew the passes was not authorized by the federal statute"
+      ]
+    },
+    "Import of federal issue": {
+      "CE": 0.018208174643051023,
+      "new_values": [
+        "whether the railroad is subject to federal regulation"
+      ]
+    }
+  },
+  "4. Making a federal case, part 2": {
+    "case type": {
+      "CE": 0.07297575341819577,
+      "new_values": [
+        "trademark infringement",
+        "copyright infringement",
+        "a case arising under the Lanham Act"
+      ]
+    },
+    "plaintiff's mistake": {
+      "CE": 0.013275736553230647,
+      "new_values": [
+        "failure to file a divisional application claiming the invention",
+        "making public use of the invention before filing",
+        "failure to file within one year of sale by another party"
+      ]
+    },
+    "defendant's alleged negligence": {
+      "CE": 0.034497496482789214,
+      "new_values": [
+        "failure to file an application for a patent on the improved mousetrap",
+        "failure to file a complaint within the statute of limitations",
+        "settling the case without permission"
+      ]
+    }
+  },
+  "5. Mix and match": {
+    "plaintiff's claim": {
+      "CE": 0.0,
+      "new_values": [
+        "federal contract claim",
+        "state tort claim"
+      ]
+    },
+    "defendant's defense": {
+      "CE": 0.0,
+      "new_values": [
+        "federal statute bars him from working for a competing employer",
+        "federal statute makes such sales unlawful",
+        "a federal regulation bars such sales"
+      ]
+    }
+  },
+  "6. Limiting the limits": {
+    "amount_in_controversy": {
+      "CE": 0.0019469696678254746,
+      "new_values": [
+        "$1,000.01",
+        "$10,000.01",
+        "$25,000.01",
+        "$200,000.01"
+      ]
+    }
+  },
+  "7. Concurrents": {
+    "Statute": {
+      "CE": 0.3288178312330093,
+      "new_values": [
+        "Federal Tort Claims Act",
+        "A federal patent statute",
+        "The federal diversity statute"
+      ]
+    }
+  },
+  "8. Polymolysorbate": {
+    "plaintiff's damages": {
+      "CE": 0.002806400830138188,
+      "new_values": [
+        "more than $75,000",
+        "$10 million",
+        "an unknowable amount"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.0159865394932603,
+      "new_values": [
+        "intentionally drove a hazardous waste truck off the road",
+        "drove a hazardous waste truck off the road with knowledge that it was likely to spill",
+        "drove a hazardous waste truck off the road, which he knew lacked a secondary containment system"
+      ]
+    },
+    "defendant's relation to truck": {
+      "CE": 0.001357057131475995,
+      "new_values": [
+        "president of Acme Disposal Corporation",
+        "a driver for Beta Disposal Corporation"
+      ]
+    },
+    "plaintiff's claim against Acme": {
+      "CE": 0.8886504885176452,
+      "new_values": [
+        "negligent entrustment of the truck to Manello",
+        "a state law negligence claim"
+      ]
+    },
+    "Acme's defense": {
+      "CE": 0.0025335862924754883,
+      "new_values": [
+        "Manello was not driving the truck",
+        "the truck had a secondary containment system"
+      ]
+    }
+  },
+  "9. Tagging along": {
+    "Plaintiff's residence": {
+      "CE": 0.004881270330838946,
+      "new_values": [
+        "Nebraska",
+        "Delaware",
+        "Maine"
+      ]
+    },
+    "Defendant's state of incorporation": {
+      "CE": 0.006898024490099917,
+      "new_values": [
+        "New York",
+        "Montana",
+        "Minnesota"
+      ]
+    },
+    "Defendant's principal place of business": {
+      "CE": 0.005717684653290693,
+      "new_values": [
+        "Nebraska"
+      ]
+    },
+    "First claim": {
+      "CE": 0.19206007012112858,
+      "new_values": [
+        "Violation of a federal patent act",
+        "A federal RICO claim",
+        "A claim under the Lanham Act"
+      ]
+    },
+    "Second claim": {
+      "CE": 0.14420887328446333,
+      "new_values": [
+        "promissory estoppel",
+        "tortious interference with a contract",
+        "invasion of privacy"
+      ]
+    },
+    "Third claim": {
+      "CE": 1.0866547779234472,
+      "new_values": [
+        "Injury in company parking lot",
+        "Promotion denial",
+        "Defamation"
+      ]
+    },
+    "Relationship of claims to federal jurisdiction": {
+      "CE": 1.494429531041071,
+      "new_values": [
+        "None arises under federal law",
+        "Two arise under federal law",
+        "All three arise under federal law"
+      ]
+    },
+    "Relationship of claims to underlying facts": {
+      "CE": 0.03045384047606353,
+      "new_values": [
+        "both arise from the same events as the federal claim"
+      ]
+    }
+  },
+  "10. Second thoughts": {
+    "plaintiff's motivation for filing in federal court": {
+      "CE": 0.0,
+      "new_values": [
+        "to take advantage of a more favorable statute of limitations under federal law",
+        "because he knows the federal judge will rule quickly",
+        "because the federal judge is his cousin"
+      ]
+    }
+  },
+  "11. A Mottley reprise": {
+    "plaintiffs' names": {
+      "CE": 0.0,
+      "new_values": [
+        "John and Mary Smith",
+        "the Dershowitzes",
+        "the Plaintiffs"
+      ]
+    },
+    "defendant": {
+      "CE": 0.0,
+      "new_values": [
+        "the Central and Western R.R. Co.",
+        "the Southern Pacific R.R. Co.",
+        "the Pennsylvania R.R. Co."
+      ]
+    },
+    "plaintiffs' claim": {
+      "CE": 0.0,
+      "new_values": [
+        "denial of promotion",
+        "failure to rehire"
+      ]
+    },
+    "passes": {
+      "CE": 0.0,
+      "new_values": [
+        "for twenty years"
+      ]
+    },
+    "court that originally heard the case": {
+      "CE": 0.0,
+      "new_values": [
+        "federal court"
+      ]
+    },
+    "defendant's argument for refusing passes": {
+      "CE": 0.0,
+      "new_values": [
+        "state statute bars renewal",
+        "common law bars renewal"
+      ]
+    },
+    "statute": {
+      "CE": 0.0,
+      "new_values": [
+        "makes free passes renewable every ten years",
+        "authorizes free passes",
+        "is ambiguous as to whether it applies to pre-existing passes"
+      ]
+    },
+    "passes were": {
+      "CE": 0.0,
+      "new_values": [
+        "were to be granted"
+      ]
+    },
+    "plaintiffs' argument": {
+      "CE": 0.0,
+      "new_values": [
+        "statute does not apply to previously granted passes",
+        "statute deprives them of property without due process",
+        "statute is unconstitutional on its face"
+      ]
+    },
+    "trial court's holding": {
+      "CE": 0.0,
+      "new_values": [
+        "statute does not bar renewal of the passes",
+        "statute bars the passes and taking them is a taking of property but the statute provides constitutionally adequate process"
+      ]
+    },
+    "remedy": {
+      "CE": 0.0,
+      "new_values": [
+        "award of damages",
+        "injunction against statute's application"
+      ]
+    },
+    "state supreme court's holding": {
+      "CE": 0.0,
+      "new_values": [
+        "reversed the trial court",
+        "remanded the trial court for further proceedings"
+      ]
+    },
+    "appeal": {
+      "CE": 0.0,
+      "new_values": [
+        "federal district court",
+        "state trial court"
+      ]
+    }
+  },
+  "1. Patent medicine": {
+    "plaintiff": {
+      "CE": 0.01915337470456763,
+      "new_values": [
+        "Castor Chemical Company, a Delaware company",
+        "Castor Chemical Company, a New York company",
+        "Castor Chemical Company, a Maine company"
+      ]
+    },
+    "defendant": {
+      "CE": 0.024757743719942406,
+      "new_values": [
+        "Helena",
+        "a Delaware corporation",
+        "a French citizen"
+      ]
+    },
+    "plaintiff's state": {
+      "CE": 0.017690948621831955,
+      "new_values": [
+        "New York",
+        "Texas",
+        "Nebraska"
+      ]
+    },
+    "defendant's state": {
+      "CE": 0.019028250703581478,
+      "new_values": [
+        "New York",
+        "Nebraska",
+        "Delaware"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.009488191935841382,
+      "new_values": [
+        "tortious interference with contract",
+        "a trademark infringement",
+        "an arising-under claim for a declaration of patent validity"
+      ]
+    },
+    "defense": {
+      "CE": 0.14925537026846813,
+      "new_values": [
+        "state contract law allows him to make it himself",
+        "federal environmental law bars manufacture",
+        "state law limits his liability for breach"
+      ]
+    }
+  },
+  "2. My state, or yours": {
+    "plaintiff's residence": {
+      "CE": 0.19926722523660206,
+      "new_values": [
+        "Virginia",
+        "North Carolina"
+      ]
+    },
+    "defendant's residence": {
+      "CE": 0.015403217519906283,
+      "new_values": [
+        "Virginia",
+        "Nebraska"
+      ]
+    },
+    "suit filed": {
+      "CE": 0.08259176575756128,
+      "new_values": [
+        "North Carolina",
+        "Georgia"
+      ]
+    },
+    "damages": {
+      "CE": 0.005534621309459353,
+      "new_values": [
+        "$200,000",
+        "$99,000",
+        "$300,000"
+      ]
+    },
+    "defendant's counterclaim": {
+      "CE": 0.4237645687767393,
+      "new_values": [
+        "a state negligence claim",
+        "an assault claim",
+        "a federal RICO claim"
+      ]
+    }
+  },
+  "3. Professor’s delight": {
+    "plaintiff's citizenship": {
+      "CE": 0.005371788533495777,
+      "new_values": [
+        "Nebraska/Nebraska",
+        "Colorado/Utah",
+        "New York/New York"
+      ]
+    },
+    "defendant's citizenship": {
+      "CE": 0.12009162504834253,
+      "new_values": [
+        "Colorado",
+        "Delaware"
+      ]
+    },
+    "amount in controversy": {
+      "CE": 0.005690094788387997,
+      "new_values": [
+        "$250,000",
+        "$750,000"
+      ]
+    },
+    "time of removal": {
+      "CE": 0.015303568776560635,
+      "new_values": [
+        "thirty-one days after the case became removable"
+      ]
+    },
+    "type of case": {
+      "CE": 0.013314358266380937,
+      "new_values": [
+        "tort/fraud",
+        "contract/RICO"
+      ]
+    }
+  },
+  "4. Return to sender": {
+    "claims": {
+      "CE": 0.13001155211818097,
+      "new_values": [
+        "a trademark claim and a claim for defamation",
+        "a Lanham Act claim and an assault claim",
+        "a claim for false advertising and a claim for assault"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.0007423197736688338,
+      "new_values": [
+        "selling a painting",
+        "recording an album",
+        "writing an article"
+      ]
+    },
+    "removal": {
+      "CE": 0.06518524895385855,
+      "new_values": [
+        "no"
+      ]
+    }
+  },
+  "5. Jurisdictional asymmetry": {
+    "plaintiff's state": {
+      "CE": 0.005060878082126981,
+      "new_values": [
+        "Oregon",
+        "Texas",
+        "Minnesota",
+        "Washington"
+      ]
+    },
+    "defendant's state": {
+      "CE": 0.010342342050220077,
+      "new_values": [
+        "New York",
+        "California",
+        "Texas"
+      ]
+    },
+    "plaintiff's court choice": {
+      "CE": 0.028017769842194604,
+      "new_values": [
+        "Oregon state court",
+        "California state court",
+        "federal district court in California"
+      ]
+    },
+    "defendant's court preference": {
+      "CE": 0.0,
+      "new_values": [
+        "federal court"
+      ]
+    },
+    "defendant's removal method": {
+      "CE": 0.03462201238412963,
+      "new_values": [
+        "notice of appeal",
+        "motion to dismiss for lack of subject matter jurisdiction",
+        "motion to remand"
+      ]
+    }
+  },
+  "6. Your court or mine": {
+    "plaintiff's home state": {
+      "CE": 0.0,
+      "new_values": [
+        "Vermont",
+        "New York"
+      ]
+    },
+    "defendant's home state": {
+      "CE": 0.0,
+      "new_values": [
+        "Nevada",
+        "Maine",
+        "New York"
+      ]
+    },
+    "claim": {
+      "CE": 0.0,
+      "new_values": [
+        "breach of contract",
+        "fraud",
+        "assault"
+      ]
+    },
+    "amount in controversy": {
+      "CE": 0.0,
+      "new_values": [
+        "$25,000",
+        "$80,000",
+        "$200,000"
+      ]
+    },
+    "where filed": {
+      "CE": 0.0,
+      "new_values": [
+        "New Haven County, Connecticut",
+        "Hartford County, Connecticut",
+        "Litchfield County, Connecticut",
+        "New London County, Connecticut"
+      ]
+    }
+  },
+  "7. A switch in time": {
+    "defendant's state": {
+      "CE": 0.0012751184617777762,
+      "new_values": [
+        "Nevada",
+        "Utah",
+        "California"
+      ]
+    },
+    "plaintiff's state": {
+      "CE": 0.033804050959071345,
+      "new_values": [
+        "Nebraska",
+        "Idaho",
+        "Minnesota"
+      ]
+    },
+    "defendant's objection": {
+      "CE": 0.0,
+      "new_values": [
+        "no"
+      ]
+    },
+    "defendant's objection method": {
+      "CE": 0.05647670072445961,
+      "new_values": [
+        "motion to dismiss"
+      ]
+    },
+    "timing of removal": {
+      "CE": 0.054698964164713905,
+      "new_values": [
+        "after answering the complaint in state court",
+        "after moving to dismiss in state court",
+        "on the last day of the thirty-day period"
+      ]
+    }
+  },
+  "8. Another switch": {
+    "defendant's response to complaint": {
+      "CE": 0.10532662171211116,
+      "new_values": [
+        "motion to dismiss for lack of personal jurisdiction",
+        "motion to dismiss for failure to state a claim",
+        "answer without jurisdictional objection"
+      ]
+    },
+    "defendant's later motion": {
+      "CE": 0.04464754895072235,
+      "new_values": [
+        "motion to dismiss for failure to state a claim",
+        "motion for summary judgment",
+        "motion for extension of time to answer"
+      ]
+    }
+  },
+  "9. Removal malpractice": {
+    "defendant's identity": {
+      "CE": 0.10263007392239842,
+      "new_values": [
+        "Boch",
+        "Tyrgyz"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.02449130949899576,
+      "new_values": [
+        "was improperly joined",
+        "was served improperly",
+        "the case was removed after the thirty-day window"
+      ]
+    },
+    "plaintiff's demand": {
+      "CE": 0.002042912183851402,
+      "new_values": [
+        "$210,000",
+        "$1,200,000"
+      ]
+    },
+    "removing defendant's identity": {
+      "CE": 0.09344067163833603,
+      "new_values": [
+        "Ivens",
+        "Tyrgyz"
+      ]
+    },
+    "timing of removal": {
+      "CE": 0.005515213368174916,
+      "new_values": [
+        "one day after Ivens answers",
+        "one hundred days after Ivens answers",
+        "before Ivens answers"
+      ]
+    },
+    "timing of motion to remand": {
+      "CE": 0.0089582071107236,
+      "new_values": [
+        "ten days later",
+        "one month later"
+      ]
+    }
+  },
+  "10. Removing all doubt": {
+    "plaintiff's residence": {
+      "CE": 0.017168587782504574,
+      "new_values": [
+        "Nebraska",
+        "Pennsylvania",
+        "New York"
+      ]
+    },
+    "defendant's state citizenship": {
+      "CE": 0.0036057666400865843,
+      "new_values": [
+        "Pennsylvania",
+        "Ohio",
+        "Delaware"
+      ]
+    },
+    "plaintiff's original claim": {
+      "CE": 0.02019791259619601,
+      "new_values": [
+        "fraud",
+        "negligent infliction of emotional distress",
+        "assault"
+      ]
+    },
+    "plaintiff's amended claim": {
+      "CE": 0.045546176507514545,
+      "new_values": [
+        "state law claim for assault and battery",
+        "federal claim under the Federal Minimum Wage Act",
+        "state law claim for defamation"
+      ]
+    },
+    "amount in controversy": {
+      "CE": 0.005746981850410623,
+      "new_values": [
+        "$250,000",
+        "$75,000",
+        "$1,000,000"
+      ]
+    },
+    "state court": {
+      "CE": 0.017001431529787434,
+      "new_values": [
+        "Ohio",
+        "New York"
+      ]
+    },
+    "defendant's principal place of business": {
+      "CE": 0.02274898735647986,
+      "new_values": [
+        "Ohio",
+        "Delaware",
+        "New York"
+      ]
+    },
+    "time between amendment and removal": {
+      "CE": 0.005604853534660028,
+      "new_values": [
+        "one day",
+        "thirty-one days",
+        "one year"
+      ]
+    }
+  },
+  "1. Gone, but not forgotten": {
+    "defendant's state": {
+      "CE": 0.03627432634994878,
+      "new_values": [
+        "California",
+        "Nevada"
+      ]
+    },
+    "defendant's contact": {
+      "CE": 0.0482407000796334,
+      "new_values": [
+        "living"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.0006982007772466441,
+      "new_values": [
+        "an auto accident",
+        "a property dispute",
+        "an assault"
+      ]
+    },
+    "plaintiff's cause of action arose": {
+      "CE": 0.0,
+      "new_values": [
+        "in California"
+      ]
+    }
+  },
+  "2. Contact sports": {
+    "defendant's state of residence": {
+      "CE": 0.009817376432536842,
+      "new_values": [
+        "Oregon",
+        "Washington"
+      ]
+    },
+    "defendant's trip to the forum": {
+      "CE": 0.01590726110818479,
+      "new_values": [
+        "two visits",
+        "three visits",
+        "one visit to discuss other business"
+      ]
+    },
+    "defendant's contacts in the forum": {
+      "CE": 0.017032031738671866,
+      "new_values": [
+        "bought a case of pinot noir from Mitchell",
+        "bought a case of pinot noir from Mitchell and discussed a claim against Jones",
+        "bought a case of pinot noir from Mitchell and discussed a claim against Jones, and returned to Oregon to discuss it further"
+      ]
+    },
+    "defendant's contacts limited to": {
+      "CE": 0.010687514456560009,
+      "new_values": [
+        "two visits",
+        "living there for a year",
+        "sending a letter"
+      ]
+    },
+    "plaintiff's claim arises from": {
+      "CE": 0.0024960503311113047,
+      "new_values": [
+        "a car accident in Oregon",
+        "a property dispute in California"
+      ]
+    },
+    "defendant was served with process": {
+      "CE": 0.011157863052071592,
+      "new_values": [
+        "in the state where the suit was filed",
+        "by mail",
+        "by a sheriff"
+      ]
+    }
+  },
+  "3. Minimum, or miscellaneous": {
+    "defendant's occupation": {
+      "CE": 0.014975584802451952,
+      "new_values": [
+        "dentist",
+        "plumber",
+        "electrician"
+      ]
+    },
+    "defendant's state of residence": {
+      "CE": 0.03756439923526232,
+      "new_values": [
+        "New York",
+        "Massachusetts"
+      ]
+    },
+    "plaintiff's state of residence": {
+      "CE": 0.022863539836157756,
+      "new_values": [
+        "Massachusetts",
+        "Vermont"
+      ]
+    },
+    "place of accident": {
+      "CE": 0.011100190024986738,
+      "new_values": [
+        "Vermont",
+        "New York"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.027646978313636383,
+      "new_values": [
+        "a claim for the cost of the addition",
+        "a claim for the garage",
+        "a claim for injuries to his son in the accident"
+      ]
+    },
+    "percentage of defendant's business in the forum": {
+      "CE": 0.013180185740856913,
+      "new_values": [
+        "25",
+        "75",
+        "95"
+      ]
+    }
+  },
+  "4. Rolling risks": {
+    "defendant's product": {
+      "CE": 0.03865228842644969,
+      "new_values": [
+        "tire",
+        "brake pads"
+      ]
+    },
+    "plaintiff's injury": {
+      "CE": 0.2600140097138347,
+      "new_values": [
+        "in Minnesota",
+        "in Kansas"
+      ]
+    },
+    "defendant's knowledge": {
+      "CE": 0.001411343347433632,
+      "new_values": [
+        "that Deuce delivers to Iowa",
+        "that Deuce delivers in Minnesota",
+        "nothing about where Deuce delivers"
+      ]
+    }
+  },
+  "5. Contracts and contacts": {
+    "defendant's state": {
+      "CE": 0.10302024606704856,
+      "new_values": [
+        "New York",
+        "Nebraska",
+        "Virginia"
+      ]
+    },
+    "defendant's role": {
+      "CE": 0.0996329042641108,
+      "new_values": [
+        "president",
+        "a sales representative",
+        "the CEO"
+      ]
+    },
+    "defendant's act": {
+      "CE": 0.10709379280720699,
+      "new_values": [
+        "sent email to discourage contract",
+        "called competitor to encourage business",
+        "called hospital to encourage business"
+      ]
+    },
+    "planned contract": {
+      "CE": 0.07367801517411768,
+      "new_values": [
+        "Mercy to buy MediSoft’s software",
+        "MediSoft to do work for a clinic",
+        "Mercy to buy Compu-Drive’s software"
+      ]
+    },
+    "planned work": {
+      "CE": 0.020646745908479477,
+      "new_values": [
+        "software design for cardiac research",
+        "software design for radiology applications",
+        "software design for its patient billing system"
+      ]
+    },
+    "planned contract price": {
+      "CE": 0.0448241519324198,
+      "new_values": [
+        "$25,000",
+        "$2,500,000"
+      ]
+    },
+    "plaintiff's state": {
+      "CE": 0.02633008182019902,
+      "new_values": [
+        "Illinois"
+      ]
+    },
+    "plaintiff": {
+      "CE": 0.04583064472938918,
+      "new_values": [
+        "Mercy",
+        "Compu-Drive"
+      ]
+    },
+    "plaintiff's role": {
+      "CE": 0.027034773023017745,
+      "new_values": [
+        "customer",
+        "supplier"
+      ]
+    },
+    "harm": {
+      "CE": 0.13538932469961495,
+      "new_values": [
+        "reputation damage",
+        "loss of a customer"
+      ]
+    }
+  },
+  "6. A matter of convenience": {
+    "plaintiff's reason for suing at home": {
+      "CE": 0.044713785595408,
+      "new_values": [
+        "Wisconsin is her home state",
+        "the Wisconsin maximum damages statute applies",
+        "Wisconsin is a more convenient place to sue"
+      ]
+    },
+    "plaintiff's place of residence": {
+      "CE": 0.034641980052748426,
+      "new_values": [
+        "Minnesota",
+        "Iowa"
+      ]
+    },
+    "defendant's place of residence": {
+      "CE": 0.012677495269533998,
+      "new_values": [
+        "North Dakota"
+      ]
+    },
+    "defendant's place of business": {
+      "CE": 0.013188898165200772,
+      "new_values": [
+        "Iowa",
+        "Wisconsin",
+        "Illinois"
+      ]
+    },
+    "defendant's occupation": {
+      "CE": 0.002129383941160266,
+      "new_values": [
+        "used car dealer",
+        "real estate agent",
+        "insurance salesman"
+      ]
+    },
+    "defendant's act": {
+      "CE": 0.008614491983197126,
+      "new_values": [
+        "selling a boat to Fein's sister",
+        "selling a car to Fein's sister"
+      ]
+    },
+    "plaintiff's act": {
+      "CE": 0.00718835460962558,
+      "new_values": [
+        "shopping for a car in Minnesota",
+        "attending a conference in Minnesota"
+      ]
+    },
+    "plaintiff's relation to defendant": {
+      "CE": 0.006258442213919221,
+      "new_values": [
+        "former spouse",
+        "former business partner",
+        "sister's classmate"
+      ]
+    },
+    "defendant's knowledge of plaintiff's residence": {
+      "CE": 0.0017992983724366774,
+      "new_values": [
+        "No"
+      ]
+    }
+  },
+  "7. One end of the spectrum": {
+    "defendant's sales into the forum state": {
+      "CE": 0.0,
+      "new_values": [
+        "a smaller number in Maryland",
+        "a larger number in Maryland",
+        "a significant number in Maryland each year"
+      ]
+    },
+    "defendant's knowledge that its product would be resold in the forum state": {
+      "CE": 0.0,
+      "new_values": [
+        "unknown",
+        "expressly disapproved"
+      ]
+    },
+    "defendant's efforts to promote sales in the forum state": {
+      "CE": 0.0,
+      "new_values": [
+        "limited efforts to promote sales in the forum state",
+        "substantial efforts to promote sales in the forum state",
+        "deliberate efforts to serve the Maryland market"
+      ]
+    },
+    "defendant's volume of sales in the forum state": {
+      "CE": 0.0,
+      "new_values": [
+        "a substantial number",
+        "many",
+        "some"
+      ]
+    },
+    "plaintiff's injury": {
+      "CE": 0.0,
+      "new_values": [
+        "in Virginia",
+        "in Pennsylvania"
+      ]
+    },
+    "plaintiff's injury from": {
+      "CE": 0.0,
+      "new_values": [
+        "another party's product",
+        "a product made by another distributor"
+      ]
+    }
+  },
+  "8. A distinction with a difference?": {
+    "plaintiff's_injury": {
+      "CE": 0.023239997046982055,
+      "new_values": [
+        "in Pennsylvania"
+      ]
+    },
+    "defendant's_product": {
+      "CE": 0.0,
+      "new_values": [
+        "sold directly by defendant",
+        "sold by defendant to end user",
+        "sold by defendant to an out-of-stater who took it to Maryland"
+      ]
+    },
+    "defendant's_knowledge": {
+      "CE": 0.09064075036400171,
+      "new_values": [
+        "knew of resales into Maryland but did not agree to rebate them",
+        "agreed to rebate sales into Virginia"
+      ]
+    }
+  },
+  "9. Between two extremes": {
+    "defendant's activity in the state": {
+      "CE": 0.05979848477183236,
+      "new_values": [
+        "selling directly to a retailer that resells in the state",
+        "selling directly to a consumer in the state",
+        "advertising in the state"
+      ]
+    },
+    "plaintiff's relationship to the product": {
+      "CE": 0.004038607212635131,
+      "new_values": [
+        "the buyer of the product from the reseller",
+        "a member of the buyer's family",
+        "a buyer of the product from the reseller"
+      ]
+    },
+    "defendant's sales in the state": {
+      "CE": 0.0002942236216854728,
+      "new_values": [
+        "more than 100 drills per year"
+      ]
+    }
+  },
+  "10. Cold, cruel world": {
+    "plaintiff": {
+      "CE": 0.019104024427324142,
+      "new_values": [
+        "a California resident",
+        "a Massachusetts resident",
+        "a Texas resident"
+      ]
+    },
+    "defendant": {
+      "CE": 0.09192914031732685,
+      "new_values": [
+        "John Smith",
+        "Mary Jones"
+      ]
+    },
+    "defendant's role": {
+      "CE": 0.04518557934066731,
+      "new_values": [
+        "passenger"
+      ]
+    },
+    "defendant's state": {
+      "CE": 0.07930274571171765,
+      "new_values": [
+        "Texas",
+        "California",
+        "Nebraska"
+      ]
+    },
+    "plaintiff's state": {
+      "CE": 0.08810595897969643,
+      "new_values": [
+        "Nevada",
+        "Massachusetts",
+        "Delaware"
+      ]
+    },
+    "plaintiff's size": {
+      "CE": 0.059223090162870015,
+      "new_values": [
+        "small local service station",
+        "neighbor from down the block"
+      ]
+    },
+    "defendant's reason for being in plaintiff's state": {
+      "CE": 0.0084765990986702,
+      "new_values": [
+        "to visit her daughter, who lives there",
+        "to work as a seasonal worker"
+      ]
+    }
+  },
+  "11. Close to the line": {
+    "defendant": {
+      "CE": 0.3945259668550658,
+      "new_values": [
+        "Marquette",
+        "the driver who dumped the wastes"
+      ]
+    },
+    "accusation": {
+      "CE": 0.01125514091030371,
+      "new_values": [
+        "dumping of wastes on the ground",
+        "dumping of wastes on the ground near the border"
+      ]
+    },
+    "plaintiff's state": {
+      "CE": 0.08377497149357357,
+      "new_values": [
+        "Virginia",
+        "Delaware"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.06650777951472844,
+      "new_values": [
+        "dumping wastes in Maryland",
+        "dumping wastes in Virginia",
+        "dumping wastes in a state border town"
+      ]
+    },
+    "pollution source": {
+      "CE": 0.21931262839192264,
+      "new_values": [
+        "Maryland",
+        "Virginia"
+      ]
+    },
+    "pollution destination": {
+      "CE": 0.0011182427284256423,
+      "new_values": [
+        "Virginia",
+        "Delaware"
+      ]
+    }
+  },
+  "1. Line-up": {
+    "defendant": {
+      "CE": 0.0,
+      "new_values": [
+        "Egghead Corporation",
+        "Acme Corporation's CEO",
+        "Acme Corporation's sales rep"
+      ]
+    },
+    "Acme's contacts": {
+      "CE": 0.14124078628854875,
+      "new_values": [
+        "limited contacts in Michigan"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.0747135656379701,
+      "new_values": [
+        "arises from contacts in Texas",
+        "arises from contacts in Kentucky"
+      ]
+    }
+  },
+  "2. Weight of authority": {
+    "defendant's role": {
+      "CE": 0.0,
+      "new_values": [
+        "seller"
+      ]
+    },
+    "defendant's in-state contacts": {
+      "CE": 0.008527181009398878,
+      "new_values": [
+        "a factory",
+        "a local agent for sales",
+        "regular promotion of its products at trade shows"
+      ]
+    },
+    "plaintiff's claim arises from": {
+      "CE": 0.005653116626135481,
+      "new_values": [
+        "a crane sale in Minnesota",
+        "a crane sale in Iowa",
+        "an accident in South Dakota"
+      ]
+    },
+    "plaintiff's claim arises from defendant's": {
+      "CE": 0.0064495708215327316,
+      "new_values": [
+        "intentional tort",
+        "breach of contract",
+        "strict products liability"
+      ]
+    },
+    "supervisor's in-state contacts": {
+      "CE": 0.0422743558943553,
+      "new_values": [
+        "spent a weekend there visiting a relative",
+        "attended a trade show there once",
+        "neglected to warn the operator of the true weight limit there"
+      ]
+    },
+    "supervisor's out-of-state contacts": {
+      "CE": 0.0002265067063584962,
+      "new_values": [
+        "lives in Minnesota",
+        "works in Minnesota"
+      ]
+    },
+    "supervisor's citizenship": {
+      "CE": 0.00042211493895859785,
+      "new_values": [
+        "Nebraska"
+      ]
+    }
+  },
+  "3. The quality of contacts": {
+    "plaintiff's citizenship": {
+      "CE": 0.04400636682078577,
+      "new_values": [
+        "South Dakota",
+        "Delaware"
+      ]
+    },
+    "defendant's citizenship": {
+      "CE": 0.005914753606009667,
+      "new_values": [
+        "Delaware and Ohio",
+        "Ohio and Indiana",
+        "Delaware and Illinois"
+      ]
+    },
+    "accident location": {
+      "CE": 0.0207194465820269,
+      "new_values": [
+        "Ohio",
+        "Indiana",
+        "Illinois"
+      ]
+    },
+    "plaintiff's role": {
+      "CE": 0.0238307686684897,
+      "new_values": [
+        "driver",
+        "passenger",
+        "bystander"
+      ]
+    },
+    "defendant's role": {
+      "CE": 0.017684836874210075,
+      "new_values": [
+        "passenger",
+        "mechanic"
+      ]
+    },
+    "defendant's employment status": {
+      "CE": 0.02526984264743884,
+      "new_values": [
+        "independent contractor"
+      ]
+    },
+    "defendant's place of work": {
+      "CE": 0.13102723692518667,
+      "new_values": [
+        "Quality Auto Parts and Acme Auto Parts",
+        "Acme Auto Parts"
+      ]
+    },
+    "quality's principal place of business": {
+      "CE": 0.0053915246424294065,
+      "new_values": [
+        "Ohio"
+      ]
+    },
+    "quality's largest market": {
+      "CE": 0.006292867944979866,
+      "new_values": [
+        "Indiana"
+      ]
+    },
+    "quality's manufacturing location": {
+      "CE": 0.019869516671663118,
+      "new_values": [
+        "Indiana"
+      ]
+    }
+  },
+  "4. Hostage-taking": {
+    "defendant's_absent_asset": {
+      "CE": 0.1288859690429656,
+      "new_values": [
+        "Packard",
+        "Cadillac",
+        "Ford"
+      ]
+    },
+    "defendant's_absent_asset_value": {
+      "CE": 0.016549692728072253,
+      "new_values": [
+        "$20,000",
+        "$1,000"
+      ]
+    },
+    "defendant's_claim": {
+      "CE": 0.01971060580412508,
+      "new_values": [
+        "the work was defective",
+        "the fee was too high",
+        "he didn’t hire Mitchell to do the work"
+      ]
+    },
+    "plaintiff's_claim": {
+      "CE": 0.028247950876324143,
+      "new_values": [
+        "$20,000 for the divorce and the personal injury case",
+        "$20,000 for the divorce case",
+        "$20,000 for services rendered and expenses"
+      ]
+    },
+    "plaintiff's_position": {
+      "CE": 0.00703556576658253,
+      "new_values": [
+        "he never paid anything",
+        "he had paid half the fee",
+        "he had paid the full fee"
+      ]
+    }
+  },
+  "5. Quasi-distinctions": {
+    "action's purpose": {
+      "CE": 0.06250396256802859,
+      "new_values": [
+        "to determine title to the property",
+        "to foreclose a mortgage"
+      ]
+    },
+    "property's relation to claim": {
+      "CE": 0.08975635222577603,
+      "new_values": [
+        "serves as security for the claim",
+        "is the subject matter of the claim"
+      ]
+    }
+  },
+  "6. Shaffer survivors": {
+    "Plaintiff's claim": {
+      "CE": 4.438949381878125,
+      "new_values": [
+        "arose out of the purchase",
+        "arose out of the manufacture"
+      ]
+    },
+    "Defendant's asset": {
+      "CE": 0.0,
+      "new_values": [
+        "a car in the state",
+        "a bank deposit in the state",
+        "stock in a corporation organized in the state"
+      ]
+    },
+    "Plaintiff's interest in the asset": {
+      "CE": 0.11565223817439108,
+      "new_values": [
+        "a security interest",
+        "a pre-existing ownership interest"
+      ]
+    }
+  },
+  "7. Barely reasonable": {
+    "case": {
+      "CE": 0.07609405967839505,
+      "new_values": [
+        "McMillan v. Heitner",
+        "Van Leeuwen v. Heitner",
+        "Shaffer v. McMillan",
+        "Shaffer v. Van Leeuwen"
+      ]
+    },
+    "plaintiff's citizenship": {
+      "CE": 0.19676980491056204,
+      "new_values": [
+        "California",
+        "Nevada",
+        "Texas"
+      ]
+    },
+    "defendant's citizenship": {
+      "CE": 0.12510050309594062,
+      "new_values": [
+        "Nevada",
+        "a state",
+        "another country"
+      ]
+    },
+    "minimum contacts": {
+      "CE": 0.041435559110084424,
+      "new_values": [
+        "some",
+        "sufficient",
+        "regularly conducted affairs",
+        "arises out of contacts"
+      ]
+    },
+    "in rem jurisdiction asserted": {
+      "CE": 0.018740824388166273,
+      "new_values": [
+        "false"
+      ]
+    }
+  },
+  "1. Bad words": {
+    "defendant's location when he committed the tortious act": {
+      "CE": 0.03575646195265412,
+      "new_values": [
+        "Nevada",
+        "Acadia"
+      ]
+    }
+  },
+  "2. Gone, but not forgotten": {
+    "Policyholder's state": {
+      "CE": 0.12848334879048812,
+      "new_values": [
+        "Utah",
+        "Georgia"
+      ]
+    },
+    "Insurer's state": {
+      "CE": 0.0037048013623060447,
+      "new_values": [
+        "Delaware",
+        "Virginia",
+        "Minnesota"
+      ]
+    },
+    "Insurer's reach": {
+      "CE": 0.01044308210665089,
+      "new_values": [
+        "the western states",
+        "only North Carolina"
+      ]
+    },
+    "Beneficiary's state": {
+      "CE": 0.5720836486816884,
+      "new_values": [
+        "North Carolina",
+        "Georgia"
+      ]
+    },
+    "Policyholder's cause of death": {
+      "CE": 0.002639417779231238,
+      "new_values": [
+        "accidental drowning",
+        "in a car accident",
+        "in a bar fight"
+      ]
+    }
+  },
+  "3. Not gone, and not forgotten": {
+    "insured's residence at time of suit": {
+      "CE": 0.3008888579236578,
+      "new_values": [
+        "Nevada",
+        "Georgia",
+        "North Carolina"
+      ]
+    },
+    "insurance company's home state": {
+      "CE": 0.0018426068109470182,
+      "new_values": [
+        "Utah",
+        "Nebraska",
+        "Minnesota"
+      ]
+    },
+    "beneficiary's residence": {
+      "CE": 0.051938284936889026,
+      "new_values": [
+        "Nevada",
+        "North Carolina"
+      ]
+    },
+    "insurance company's activity in the forum": {
+      "CE": 0.02656341972583091,
+      "new_values": [
+        "sells insurance policies in the state through local agents",
+        "sells insurance policies in the state through the mail",
+        "does no business in the forum"
+      ]
+    }
+  },
+  "4. Here and there": {
+    "defendant": {
+      "CE": 0.0033962418566597747,
+      "new_values": [
+        "Tawney & Hughes",
+        "Marshall & Story"
+      ]
+    },
+    "defendant's activity in Vermont": {
+      "CE": 0.10907316948073861,
+      "new_values": [
+        "installed one software system",
+        "sold one software system to a Vermont buyer who took it to Connecticut"
+      ]
+    },
+    "plaintiff's relationship to the defendant's activity": {
+      "CE": 0.0,
+      "new_values": [
+        "many customers"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 1.1746402119124488,
+      "new_values": [
+        "infringement of a trademark",
+        "a tort claim"
+      ]
+    },
+    "plaintiff's claim arises from": {
+      "CE": 0.2655712909788907,
+      "new_values": [
+        "the Vermont installation",
+        "a different Vermont contact"
+      ]
+    }
+  },
+  "5. Shades of Gray": {
+    "defendant's act": {
+      "CE": 0.11886666500769166,
+      "new_values": [
+        "driving the car to Illinois",
+        "selling the car to Robertson"
+      ]
+    },
+    "defendant's location when he acted": {
+      "CE": 0.12985546256901312,
+      "new_values": [
+        "Illinois",
+        "England"
+      ]
+    },
+    "plaintiff's injury": {
+      "CE": 0.06855164463365658,
+      "new_values": [
+        "in Kentucky",
+        "in Florida"
+      ]
+    }
+  },
+  "6. Dueling amendments": {
+    "plaintiff's state": {
+      "CE": 0.1445801520985387,
+      "new_values": [
+        "Utah",
+        "New Mexico",
+        "Nebraska"
+      ]
+    },
+    "defendant's state": {
+      "CE": 0.010705869172931199,
+      "new_values": [
+        "Nevada",
+        "Arizona",
+        "Utah"
+      ]
+    },
+    "plaintiff's court": {
+      "CE": 0.01258308603375088,
+      "new_values": [
+        "federal court"
+      ]
+    },
+    "defendant's motion": {
+      "CE": 0.05612060727592818,
+      "new_values": [
+        "for lack of subject matter jurisdiction",
+        "for failure to state a claim",
+        "for lack of standing"
+      ]
+    }
+  },
+  "7. The limits of ‘‘the limits of due process": {
+    "defendant's location when he committed the act": {
+      "CE": 0.04392787495525461,
+      "new_values": [
+        "Nevada",
+        "Boston",
+        "an office in Acadia"
+      ]
+    },
+    "act": {
+      "CE": 0.052075401491741245,
+      "new_values": [
+        "sent an email to an Acadia corporation and made false statements about Perrone",
+        "called Perrone in Acadia and insulted his professional abilities",
+        "physically went to Acadia and assaulted Perrone in a fit of rage"
+      ]
+    },
+    "plaintiff's status": {
+      "CE": 0.03612572119157507,
+      "new_values": [
+        "a citizen of Acadia",
+        "a domiciliary of Acadia",
+        "a visitor to Acadia"
+      ]
+    },
+    "type of claim": {
+      "CE": 0.024035459002514747,
+      "new_values": [
+        "breach of contract",
+        "invasion of privacy",
+        "assault"
+      ]
+    },
+    "long-arm statute provision invoked": {
+      "CE": 0.07508326205447886,
+      "new_values": [
+        "commits a tortious act within this state",
+        "commits a tortious act outside this state that causes personal injury within the state",
+        "commits a tortious act within this state that causes personal injury outside the state"
+      ]
+    }
+  },
+  "8. Double trouble": {
+    "defendant's conduct": {
+      "CE": 0.021519441948899723,
+      "new_values": [
+        "selling motors into Tennessee through two distributors",
+        "selling motors into Tennessee through a distributor and advertising in Tennessee",
+        "selling motors into Tennessee through a distributor and soliciting sales there"
+      ]
+    },
+    "plaintiff": {
+      "CE": 0.01270514947393795,
+      "new_values": [
+        "a wholesaler that resells the product",
+        "a customer in another state where Sunday River solicits sales"
+      ]
+    },
+    "relation-between-defendant-conduct-and-plaintiff": {
+      "CE": 0.008998499208101966,
+      "new_values": [
+        "injected defendant's product into the state to commit a crime",
+        "defendant solicited plaintiff to buy its product in the state"
+      ]
+    }
+  },
+  "1. Something special": {
+    "defendant's procedure for objecting to jurisdiction": {
+      "CE": 0.13098876288416555,
+      "new_values": [
+        "motion to dismiss for lack of personal jurisdiction"
+      ]
+    }
+  },
+  "2. Appealing options": {
+    "defendant's position": {
+      "CE": 0.18103496676712977,
+      "new_values": [
+        "moves to dismiss for lack of personal jurisdiction, and then appeals",
+        "answers, raises jurisdictional objection, and then appeals"
+      ]
+    },
+    "court's ruling on jurisdiction": {
+      "CE": 0.2054131033413494,
+      "new_values": [
+        "grants objection",
+        "denies objection, but Ito takes an interlocutory appeal"
+      ]
+    },
+    "appeal of jurisdictional ruling": {
+      "CE": 0.3852979934701304,
+      "new_values": [
+        "allowed"
+      ]
+    },
+    "outcome on the merits": {
+      "CE": 0.02477886472340773,
+      "new_values": [
+        "defendant wins on limitations defense",
+        "defendant wins on fraud defense"
+      ]
+    }
+  },
+  "3. Default positions": {
+    "defendant's home state": {
+      "CE": 0.09489744956966546,
+      "new_values": [
+        "Oregon",
+        "Minnesota",
+        "Texas"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.049925021180339944,
+      "new_values": [
+        "appears specially to object to personal jurisdiction",
+        "appears generally and raises jurisdiction in his answer",
+        "appears generally and does not raise jurisdiction in his answer"
+      ]
+    },
+    "plaintiff's enforcement conduct": {
+      "CE": 0.05099884969606502,
+      "new_values": [
+        "brings suit in Acadia, seeking to collect the Emporia judgment",
+        "brings suit in Acadia, seeking enforcement of the Emporia judgment",
+        "brings suit in Acadia, seeking execution on the Emporia judgment"
+      ]
+    },
+    "defendant's enforcement conduct": {
+      "CE": 0.0327348874843454,
+      "new_values": [
+        "moves to dismiss for lack of personal jurisdiction",
+        "fails to appear in the enforcement action"
+      ]
+    },
+    "defendant's argument": {
+      "CE": 0.031533781311082205,
+      "new_values": [
+        "the Emporia court lacked jurisdiction over the claim",
+        "the Emporia court made a mistake in calculating damages",
+        "Ito did not receive notice of the Emporia action"
+      ]
+    }
+  },
+  "4. Late, or never": {
+    "defendant's response": {
+      "CE": 0.8589596203745737,
+      "new_values": [
+        "answer"
+      ]
+    },
+    "objection omitted": {
+      "CE": 0.2691273470933988,
+      "new_values": [
+        "sufficiency of process",
+        "insufficient service of process",
+        "personal jurisdiction"
+      ]
+    },
+    "objection added later": {
+      "CE": 0.5444961913493396,
+      "new_values": [
+        "sufficiency of process",
+        "service of process",
+        "personal jurisdiction"
+      ]
+    }
+  },
+  "5. Variation": {
+    "where defendant was served with process in the original action": {
+      "CE": 0.008335408360942202,
+      "new_values": [
+        "Emporia",
+        "Iowa",
+        "a state that is not a party to the Full Faith and Credit article"
+      ]
+    },
+    "where defendant was served with process in the enforcing action": {
+      "CE": 0.07428538853040942,
+      "new_values": [
+        "Emporia",
+        "Delaware",
+        "Minnesota"
+      ]
+    },
+    "defendant's conduct in the enforcing action": {
+      "CE": 0.1222807806671455,
+      "new_values": [
+        "appeared and argued that the Emporia judgment was not valid because the original action was brought by a different Ervin",
+        "defaulted again in the enforcing action",
+        "argued that he never made false representations to Ervin about the stock"
+      ]
+    },
+    "plaintiff's method of enforcing the judgment": {
+      "CE": 0.06705138363136089,
+      "new_values": [
+        "seeks to execute the judgment in Emporia",
+        "applies for an order to append Acadia execution enforcement provisions to the Emporia judgment"
+      ]
+    },
+    "defendant's method of resisting enforcement": {
+      "CE": 0.12133704462494281,
+      "new_values": [
+        "appeared and argued the Emporia judgment was not valid",
+        "appeared and argued the Emporia court lacked jurisdiction",
+        "appeared and argued the Emporia judgment was not final"
+      ]
+    }
+  },
+  "6. Procedural blasphemy": {
+    "claim": {
+      "CE": 0.0036453360886346126,
+      "new_values": [
+        "breach of contract",
+        "an accounting"
+      ]
+    },
+    "plaintiff": {
+      "CE": 0.03877816812768457,
+      "new_values": [
+        "Ito",
+        "the parties"
+      ]
+    },
+    "defendant": {
+      "CE": 0.0075493576414669625,
+      "new_values": [
+        "Ervin",
+        "the court"
+      ]
+    },
+    "Ervin's residence": {
+      "CE": 0.0,
+      "new_values": [
+        "Delaware",
+        "Emporia"
+      ]
+    },
+    "Ervin's court": {
+      "CE": 0.0700156209621407,
+      "new_values": [
+        "Acadia",
+        "Delaware"
+      ]
+    },
+    "Ito's argument": {
+      "CE": 0.19509841785914817,
+      "new_values": [
+        "the Emporia court lacked personal jurisdiction",
+        "the Emporia court lacked jurisdiction because the case was brought in the wrong county",
+        "the Emporia court lacked jurisdiction because no party asserted it"
+      ]
+    }
+  },
+  "7. If at first you don’t succeed": {
+    "defendant's position on jurisdiction": {
+      "CE": 0.19783843720618674,
+      "new_values": [
+        "appeared specially to object in the rendering court, lost on the objection, and then appeared and litigated the case to judgment on the merits",
+        "appeared specially to object in the rendering court, won on the objection, and the case was dismissed for lack of personal jurisdiction",
+        "did not appear in the rendering court at all, and a default judgment was entered against him"
+      ]
+    },
+    "plaintiff's enforcement strategy": {
+      "CE": 0.007728055350037158,
+      "new_values": [
+        "sued for the judgment in a third state",
+        "sued for the judgment in Emporia"
+      ]
+    }
+  },
+  "8. Impersonal jurisdiction": {
+    "residence": {
+      "CE": 0.020016675874515704,
+      "new_values": [
+        "New Mexico",
+        "Texas"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.10508537391946904,
+      "new_values": [
+        "involuntary dismissal of his previous action",
+        "infringement of a trademark",
+        "breach of a contract"
+      ]
+    },
+    "defendant's assets": {
+      "CE": 0.14464221389939041,
+      "new_values": [
+        "bank account",
+        "vacation home",
+        "retirement account"
+      ]
+    }
+  },
+  "1. Unnoticed notice": {
+    "beneficiaries": {
+      "CE": 0.0,
+      "new_values": [
+        "some",
+        "most",
+        "all"
+      ]
+    },
+    "notice": {
+      "CE": 0.5183222349737201,
+      "new_values": [
+        "publication"
+      ]
+    }
+  },
+  "2. Mailing it in": {
+    "method_of_service": {
+      "CE": 0.034887155977433755,
+      "new_values": [
+        "certified mail",
+        "in hand",
+        "by a sheriff"
+      ]
+    }
+  },
+  "3. Service, but not notice": {
+    "mailing": {
+      "CE": 0.0066910723598448294,
+      "new_values": [
+        "registered",
+        "overnight",
+        "certified"
+      ]
+    },
+    "recipient": {
+      "CE": 0.0023599229551061617,
+      "new_values": [
+        "Wilkins's daughter",
+        "Wilkins's son",
+        "the babysitter"
+      ]
+    },
+    "conduct": {
+      "CE": 0.02952632900690501,
+      "new_values": [
+        "deliberately threw it in the recycling",
+        "took it to the post office to mail"
+      ]
+    }
+  },
+  "4. Served, but not satisfied": {
+    "defendant's state of residence": {
+      "CE": 0.1544369925990321,
+      "new_values": [
+        "New York",
+        "Nevada",
+        "New Hampshire"
+      ]
+    },
+    "place of accident": {
+      "CE": 0.09054742313689357,
+      "new_values": [
+        "Missouri",
+        "Nevada",
+        "New Hampshire"
+      ]
+    },
+    "plaintiff's state of residence": {
+      "CE": 0.06386475173516426,
+      "new_values": [
+        "Missouri",
+        "New York",
+        "Nebraska"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.008938986540820343,
+      "new_values": [
+        "wrongful death",
+        "property damage only"
+      ]
+    },
+    "defendant's minimum contacts": {
+      "CE": 0.01576115377828213,
+      "new_values": [
+        "accident in a third state",
+        "purposeful availment of the forum courts"
+      ]
+    }
+  },
+  "5. Dim prospects for partnership": {
+    "defendant": {
+      "CE": 0.10735134679893685,
+      "new_values": [
+        "a person named Smith",
+        "a minor"
+      ]
+    },
+    "documents": {
+      "CE": 0.09740271212183758,
+      "new_values": [
+        "a copy of the complaint and the original document containing the defendant’s signature",
+        "a copy of the complaint, a copy of the summons, and a copy of the client’s letter agreeing to represent her",
+        "a copy of the complaint, a copy of the summons, and a copy of the client’s letter agreeing to represent her"
+      ]
+    },
+    "deliverer": {
+      "CE": 0.06724324770884325,
+      "new_values": [
+        "a process server you hired for the job",
+        "the sheriff of the county where the defendant corporation’s principal office is located",
+        "a constable of the town where the defendant’s local office is located"
+      ]
+    }
+  },
+  "6. Details, details": {
+    "defendant's home state": {
+      "CE": 0.016851045648666504,
+      "new_values": [
+        "Michigan",
+        "California",
+        "New York"
+      ]
+    },
+    "where served": {
+      "CE": 0.009085740449035264,
+      "new_values": [
+        "Virginia",
+        "California",
+        "Michigan"
+      ]
+    },
+    "who served": {
+      "CE": 0.15368184508534308,
+      "new_values": [
+        "Larry's wife",
+        "Larry",
+        "a person of suitable age and discretion who works for Larry"
+      ]
+    },
+    "Fields's relationship to defendant": {
+      "CE": 0.06701167476032961,
+      "new_values": [
+        "brother",
+        "nephew",
+        "cousin"
+      ]
+    },
+    "method of service": {
+      "CE": 0.14055451498290691,
+      "new_values": [
+        "delivery to defendant personally",
+        "delivery at defendant's home",
+        "service by mail"
+      ]
+    },
+    "defendant's plan for Fields": {
+      "CE": 0.0016588374674181866,
+      "new_values": [
+        "attend a party",
+        "visit his sister",
+        "attend a wedding"
+      ]
+    },
+    "defendant's status": {
+      "CE": 0.014366990448320096,
+      "new_values": [
+        "corporation"
+      ]
+    },
+    "case type": {
+      "CE": 0.004922504001715204,
+      "new_values": [
+        "state"
+      ]
+    },
+    "where sued": {
+      "CE": 0.016851045648666504,
+      "new_values": [
+        "Michigan",
+        "California",
+        "New York"
+      ]
+    }
+  },
+  "7. Special delivery": {
+    "where": {
+      "CE": 0.006509760167003725,
+      "new_values": [
+        "California",
+        "Delaware"
+      ]
+    },
+    "method": {
+      "CE": 0.06754487944966392,
+      "new_values": [
+        "delivering the summons and complaint to PourPack’s secretary in Utah",
+        "delivering the summons and complaint to PourPack’s general counsel in California",
+        "mailing the summons and complaint to PourPack’s secretary in Utah"
+      ]
+    },
+    "officer": {
+      "CE": 0.012609279690412685,
+      "new_values": [
+        "treasurer",
+        "vice president"
+      ]
+    },
+    "act": {
+      "CE": 0.0013885910207382145,
+      "new_values": [
+        "demoting Girardi",
+        "refusing to promote Girardi",
+        "paying Girardi with the 7th shift"
+      ]
+    }
+  },
+  "8. Technical fouls": {
+    "defendant's lawyer": {
+      "CE": 0.01771182886863279,
+      "new_values": [
+        "does not learn of the case from plaintiff's lawyer",
+        "learns of the case from the sheriff"
+      ]
+    }
+  },
+  "9. Problems, problems.": {
+    "Plaintiff's residence": {
+      "CE": 0.005727713389914802,
+      "new_values": [
+        "Kentucky",
+        "Delaware"
+      ]
+    },
+    "Defendant's residence": {
+      "CE": 0.0294171995471394,
+      "new_values": [
+        "Ohio",
+        "Delaware"
+      ]
+    },
+    "Claim arises from": {
+      "CE": 0.011655609084567288,
+      "new_values": [
+        "an act by the defendant in the state where the suit is filed",
+        "an act by the defendant outside the state where the suit is filed",
+        "an act by the defendant in the state where the suit is filed, but not by the other defendant"
+      ]
+    }
+  },
+  "1. Redistricting": {
+    "Plaintiff's residence": {
+      "CE": 1.2084252537634053,
+      "new_values": [
+        "Western District of Kentucky",
+        "Western District of Tennessee",
+        "Northern District of Ohio"
+      ]
+    },
+    "Defendant 1's residence": {
+      "CE": 1.0878608447884628,
+      "new_values": [
+        "Southern District of Indiana",
+        "Northern District of Ohio",
+        "Western District of Tennessee"
+      ]
+    },
+    "Defendant 2's residence": {
+      "CE": 1.9957434232892155,
+      "new_values": [
+        "Southern District of Ohio",
+        "Western District of Kentucky",
+        "Southern District of Indiana"
+      ]
+    },
+    "Claim arising from events": {
+      "CE": 3.0058341963936535,
+      "new_values": [
+        "Western District of Tennessee",
+        "Western District of Kentucky"
+      ]
+    },
+    "Claim arising from property": {
+      "CE": 0.03488587338938268,
+      "new_values": [
+        "a house in the Southern District of Ohio",
+        "a condo complex in the Southern District of Ohio"
+      ]
+    }
+  },
+  "2. Venue exercises": {
+    "defendant's contacts in the forum": {
+      "CE": 0.1789900100580907,
+      "new_values": [
+        "limited contacts in California",
+        "limited contacts in Colorado",
+        "limited contacts in Kansas"
+      ]
+    },
+    "where defendant sold the product": {
+      "CE": 0.07055922131693061,
+      "new_values": [
+        "California",
+        "Colorado",
+        "Kansas"
+      ]
+    },
+    "where defendant manufactured the product": {
+      "CE": 0.07055922131693061,
+      "new_values": [
+        "California",
+        "Colorado",
+        "Kansas"
+      ]
+    },
+    "plaintiff's use of the product": {
+      "CE": 0.11932558045521068,
+      "new_values": [
+        "Texas"
+      ]
+    },
+    "plaintiff's injury": {
+      "CE": 0.17965455840451414,
+      "new_values": [
+        "Texas",
+        "Colorado",
+        "Kansas"
+      ]
+    },
+    "plaintiff's domicile": {
+      "CE": 0.009547515944918239,
+      "new_values": [
+        "Kansas",
+        "Texas",
+        "Colorado"
+      ]
+    },
+    "defendant's place of business": {
+      "CE": 0.008351168400764693,
+      "new_values": [
+        "Northern District of Texas",
+        "Southern District of Texas",
+        "Eastern District of Texas"
+      ]
+    }
+  },
+  "3. Manufacturing venue": {
+    "defendant's contacts in the state": {
+      "CE": 0.010819158635304327,
+      "new_values": [
+        "PPB and factory in Northern District of Illinois, and a store in the Central District",
+        "PPB in Northern District of Illinois, and factories in Northern and Central Districts",
+        "PPB in Delaware and a factory in Northern District of Illinois"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.026243010493645778,
+      "new_values": [
+        "based on an injury Cleveland caused by driving its truck negligently in Kentucky",
+        "based on a contract for the purchase of farm equipment in Iowa",
+        "based on a violation of Cleveland’s patent on a hay baler in the Southern District of New York"
+      ]
+    }
+  },
+  "4. Places of business": {
+    "Excelsior's principal place of business": {
+      "CE": 0.011579061121979628,
+      "new_values": [
+        "Delaware",
+        "Illinois",
+        "Minnesota"
+      ]
+    },
+    "Chem-Pro's place of business where the claim arose": {
+      "CE": 0.0808050647579719,
+      "new_values": [
+        "Michigan",
+        "New York"
+      ]
+    },
+    "Compagna's place of residence": {
+      "CE": 2.157009195004987,
+      "new_values": [
+        "Western District of New York",
+        "Eastern District of Michigan",
+        "Northern District of Iowa"
+      ]
+    },
+    "Compagna's frequent contact with Chem-Pro factory": {
+      "CE": 0.7200901519763423,
+      "new_values": [
+        "Iowa"
+      ]
+    }
+  },
+  "5. The federal shuffle": {
+    "plaintiff's residence": {
+      "CE": 0.01117315158993217,
+      "new_values": [
+        "Southern District of New York",
+        "Northern District of Illinois",
+        "District of Delaware"
+      ]
+    },
+    "defendant's principal place of business": {
+      "CE": 0.004865505387278671,
+      "new_values": [
+        "Northern District of Texas",
+        "Western District of Texas",
+        "District of Delaware"
+      ]
+    },
+    "defendant's other office": {
+      "CE": 0.01825205867202107,
+      "new_values": [
+        "Southern District of Texas",
+        "Eastern District of Texas",
+        "Western District of Texas"
+      ]
+    },
+    "contract negotiations": {
+      "CE": 0.01913711837444786,
+      "new_values": [
+        "only its Illinois office",
+        "its Illinois office and its principal place of business"
+      ]
+    },
+    "work performed": {
+      "CE": 0.0024703242553866384,
+      "new_values": [
+        "Northern District of Illinois",
+        "Northern District of New York"
+      ]
+    },
+    "work to be used": {
+      "CE": 0.0033708546698310807,
+      "new_values": [
+        "Illinois operation",
+        "national chain of stores"
+      ]
+    },
+    "amount in controversy": {
+      "CE": 0.0012416633934059958,
+      "new_values": [
+        "$150,000",
+        "$300,000"
+      ]
+    }
+  },
+  "6. Any port in a storm": {
+    "where served with process": {
+      "CE": 0.0,
+      "new_values": [
+        "California",
+        "Vermont"
+      ]
+    }
+  },
+  "7. A venue medley": {
+    "plaintiff's residence": {
+      "CE": 0.09626020032494084,
+      "new_values": [
+        "Kentucky",
+        "Ohio"
+      ]
+    },
+    "defendant's residence": {
+      "CE": 0.00838668862255729,
+      "new_values": [
+        "Michigan",
+        "Kentucky",
+        "Illinois"
+      ]
+    },
+    "accident location": {
+      "CE": 0.2518429113049241,
+      "new_values": [
+        "Eastern District of Kentucky",
+        "Northern District of Ohio",
+        "Western District of Michigan"
+      ]
+    },
+    "defendant's place of business": {
+      "CE": 0.07530654850052441,
+      "new_values": [
+        "Western District of Kentucky",
+        "Eastern District of Michigan",
+        "Southern District of New York"
+      ]
+    }
+  },
+  "8. International incident": {
+    "plaintiff's residence": {
+      "CE": 0.0,
+      "new_values": [
+        "the Southern District of New York",
+        "the Western District of Pennsylvania",
+        "the Northern District of California"
+      ]
+    },
+    "accident location": {
+      "CE": 0.0,
+      "new_values": [
+        "the Southern District of New York",
+        "the Western District of Pennsylvania",
+        "the Northern District of California"
+      ]
+    },
+    "plaintiff's role in accident": {
+      "CE": 0.0,
+      "new_values": [
+        "driver",
+        "passenger"
+      ]
+    },
+    "alleged negligence": {
+      "CE": 0.0,
+      "new_values": [
+        "speeding",
+        "driving under the influence",
+        "failing to yield the right of way"
+      ]
+    },
+    "venue of filing": {
+      "CE": 0.0,
+      "new_values": [
+        "Western District of Pennsylvania",
+        "Northern District of California"
+      ]
+    },
+    "where defendant Sorrel was served with process": {
+      "CE": 0.0,
+      "new_values": [
+        "Western District of Pennsylvania",
+        "Northern District of California"
+      ]
+    }
+  },
+  "1. Life before Erie": {
+    "Plaintiff's injury": {
+      "CE": 0.010563505813662735,
+      "new_values": [
+        "derailed while riding the train",
+        "exposed to toxic chemicals at work",
+        "in a collision with a railroad maintenance vehicle"
+      ]
+    },
+    "Plaintiff's theory of liability": {
+      "CE": 0.005664417496061525,
+      "new_values": [
+        "willful and wanton conduct",
+        "no duty"
+      ]
+    },
+    "Defendant's actual knowledge": {
+      "CE": 0.006253865380184254,
+      "new_values": [
+        "that children frequently play near the tracks",
+        "that a storm was coming",
+        "nothing about the plaintiff"
+      ]
+    },
+    "State law": {
+      "CE": 0.027111387290132405,
+      "new_values": [
+        "statute requires duty of due care",
+        "statute requires duty to avoid willful or wanton conduct",
+        "cases hold duty of due care"
+      ]
+    },
+    "Jurisdiction": {
+      "CE": 0.1386852637597582,
+      "new_values": [
+        "state"
+      ]
+    },
+    "Basis of jurisdiction": {
+      "CE": 0.18122109147127355,
+      "new_values": [
+        "federal question"
+      ]
+    },
+    "Relevant federal statute": {
+      "CE": 0.3310677758601008,
+      "new_values": [
+        "a federal statute applies"
+      ]
+    },
+    "Relevant constitutional provision": {
+      "CE": 0.02358711100781886,
+      "new_values": [
+        "the Supremacy Clause",
+        "federal statute 28 U.S.C. §1331"
+      ]
+    }
+  },
+  "2. The out-of-state advantage": {
+    "plaintiff's base": {
+      "CE": 2.9095809490384186,
+      "new_values": [
+        "Tennessee",
+        "Virginia"
+      ]
+    },
+    "defendant's base": {
+      "CE": 0.0027526035891819014,
+      "new_values": [
+        "Kentucky",
+        "Virginia"
+      ]
+    },
+    "state contract enforcement rule": {
+      "CE": 0.01687458109399731,
+      "new_values": [
+        "enforced",
+        "allowed under federal law"
+      ]
+    },
+    "federal contract enforcement rule": {
+      "CE": 0.0,
+      "new_values": [
+        "invalid"
+      ]
+    },
+    "plaintiff's strategy": {
+      "CE": 1.7160933397451779,
+      "new_values": [
+        "suing in federal court to avoid federal contract enforcement",
+        "suing in state court to take advantage of federal contract enforcement"
+      ]
+    },
+    "defendant's removal option": {
+      "CE": 0.6908059499310342,
+      "new_values": [
+        "to a Tennessee federal court"
+      ]
+    }
+  },
+  "3. The state of the law": {
+    "state": {
+      "CE": 0.033356895959373425,
+      "new_values": [
+        "Ohio"
+      ]
+    },
+    "plaintiff's status": {
+      "CE": 0.008836938758574652,
+      "new_values": [
+        "invitees",
+        "licensees"
+      ]
+    },
+    "defendant": {
+      "CE": 0.014033961693676251,
+      "new_values": [
+        "city",
+        "state"
+      ]
+    },
+    "plaintiff's injury": {
+      "CE": 0.0017532317617595706,
+      "new_values": [
+        "while playing near the tracks",
+        "while crossing the tracks",
+        "while sitting on a bench by the tracks"
+      ]
+    },
+    "relevant prior Pennsylvania case": {
+      "CE": 0.3445090832224261,
+      "new_values": [
+        "Gutierrez v. Penn Cent. Railroad",
+        "none"
+      ]
+    },
+    "Estrada holding": {
+      "CE": 0.14378793211708013,
+      "new_values": [
+        "due care",
+        "no duty"
+      ]
+    },
+    "date of Estrada": {
+      "CE": 0.0006192102945082084,
+      "new_values": [
+        "1931",
+        "1951",
+        "1961"
+      ]
+    },
+    "other states' approach": {
+      "CE": 0.004325200768446993,
+      "new_values": [
+        "a willful/wanton standard",
+        "a reasonable care standard"
+      ]
+    },
+    "number of other states adopting due care": {
+      "CE": 0.008675643241507831,
+      "new_values": [
+        "a few"
+      ]
+    },
+    "removal": {
+      "CE": 0.09742246033768574,
+      "new_values": [
+        "no"
+      ]
+    }
+  },
+  "4. Supplementing the Erie doctrine": {
+    "state whose law applies to the contract claim": {
+      "CE": 0.2934362208783825,
+      "new_values": [
+        "Oklahoma",
+        "Nebraska"
+      ]
+    }
+  },
+  "5. Predicting the present": {
+    "plaintiff's claim": {
+      "CE": 0.9567042555813408,
+      "new_values": [
+        "the statute of limitations defense",
+        "the duty of care owed to a trespasser"
+      ]
+    },
+    "defendant's argument": {
+      "CE": 0.07979227033993586,
+      "new_values": [
+        "joint and several liability"
+      ]
+    },
+    "state law": {
+      "CE": 2.68959548423629,
+      "new_values": [
+        "several liability (but may be changing back)",
+        "several liability, and likely to stay that way"
+      ]
+    }
+  },
+  "6. Deference due": {
+    "Federal court's view of Tennessee law": {
+      "CE": 0.03707308152046234,
+      "new_values": [
+        "exclusive contracts against public policy",
+        "exclusive contracts unreasonable"
+      ]
+    }
+  },
+  "7. Comedy of errors": {
+    "plaintiffs' residence": {
+      "CE": 0.0022601319391598197,
+      "new_values": [
+        "Emporia",
+        "Utica"
+      ]
+    },
+    "defendants' residence": {
+      "CE": 0.001969029230285418,
+      "new_values": [
+        "both from the State of Emporia",
+        "both from the State of Alabama",
+        "both from the State of Tennessee"
+      ]
+    },
+    "accident location": {
+      "CE": 0.0024952543065667066,
+      "new_values": [
+        "Minnesota",
+        "Ohio",
+        "Kentucky"
+      ]
+    },
+    "plaintiffs' relation to driver": {
+      "CE": 0.15345668195795684,
+      "new_values": [
+        "pedestrians"
+      ]
+    },
+    "jury finding": {
+      "CE": 0.16938297844233,
+      "new_values": [
+        "Gleason negligent, Fields not"
+      ]
+    },
+    "trial judge's prediction of Emporia law": {
+      "CE": 0.19125317510442977,
+      "new_values": [
+        "several liability"
+      ]
+    },
+    "state law change": {
+      "CE": 0.015171630028758775,
+      "new_values": [
+        "joint and several liability"
+      ]
+    },
+    "time of state law change": {
+      "CE": 0.0,
+      "new_values": [
+        "before suit filed"
+      ]
+    },
+    "Fields’s argument on appeal": {
+      "CE": 0.05458413270334209,
+      "new_values": [
+        "reopen the case to litigate liability under the old rule"
+      ]
+    },
+    "Gleason’s motion": {
+      "CE": 0.10159841187223136,
+      "new_values": [
+        "to remand",
+        "for a new trial",
+        "to reduce the judgment to the plaintiff’s damages caused by his negligence"
+      ]
+    }
+  },
+  "8. Your law or mine": {
+    "Plaintiff's state": {
+      "CE": 0.2192643272674906,
+      "new_values": [
+        "Nevada",
+        "Vermont"
+      ]
+    },
+    "Defendant's conduct": {
+      "CE": 0.028108534600055208,
+      "new_values": [
+        "sold a season pass there to Whitney, who went to Vermont to ski at that resort",
+        "advertised there, which induced him to go to Vermont to ski",
+        "has a timeshare condo there, which it uses to induce skiers to come to its mountain"
+      ]
+    },
+    "Accident location": {
+      "CE": 0.16745865484339933,
+      "new_values": [
+        "New Hampshire",
+        "Maine"
+      ]
+    },
+    "Injury cause": {
+      "CE": 0.03325051141590296,
+      "new_values": [
+        "a collision with another skier on an intermediate trail",
+        "a faulty chairlift",
+        "an avalanche"
+      ]
+    },
+    "Relevant contract": {
+      "CE": 0.0,
+      "new_values": [
+        "liability waiver in an application form",
+        "liability waiver in a pre-registration health form",
+        "liability waiver in a rental contract for ski equipment"
+      ]
+    },
+    "Waiver enforceability under injury location law": {
+      "CE": 0.0117177345285178,
+      "new_values": [
+        "unenforceable"
+      ]
+    },
+    "Waiver enforceability under plaintiff's state law": {
+      "CE": 0.0088716142095044,
+      "new_values": [
+        "enforceable"
+      ]
+    },
+    "Plaintiff's state choice-of-law rule": {
+      "CE": 0.017188225093273612,
+      "new_values": [
+        "apply the law of the state where the defendant is incorporated"
+      ]
+    },
+    "Defendant's state choice-of-law rule": {
+      "CE": 0.056400820099505714,
+      "new_values": [
+        "the law of the state where the defendant is incorporated",
+        "the law of the place of the injury"
+      ]
+    }
+  },
+  "1. Service without a smile": {
+    "plaintiff's method of service": {
+      "CE": 0.010615082958547123,
+      "new_values": [
+        "in-hand service at the defendant’s home",
+        "publication in a newspaper",
+        "in-hand service at the defendant’s work"
+      ]
+    },
+    "defendant's actual notice": {
+      "CE": 0.007187983702446233,
+      "new_values": [
+        "before the limitations period had passed",
+        "the next day"
+      ]
+    },
+    "state service rule": {
+      "CE": 0.003280016674797776,
+      "new_values": [
+        "in hand service within one year",
+        "in hand service within the limitations period, or by certified mail"
+      ]
+    },
+    "federal service rule": {
+      "CE": 0.057607633052081275,
+      "new_values": [
+        "service may be made at defendant’s home by regular mail",
+        "service may be made at defendant’s work by regular mail",
+        "service may be made in hand on the defendant"
+      ]
+    }
+  },
+  "2. Pocketbook policies": {
+    "plaintiff's claim": {
+      "CE": 0.0,
+      "new_values": [
+        "arises under federal law",
+        "is a claim for attorneys’ fees under the Federal Rules of Civil Procedure"
+      ]
+    },
+    "state law": {
+      "CE": 0.12636605109709206,
+      "new_values": [
+        "does not allow attorneys' fees",
+        "allows attorneys' fees in class actions only"
+      ]
+    },
+    "federal law": {
+      "CE": 0.06280353762353076,
+      "new_values": [
+        "allows attorneys' fees in diversity cases",
+        "allows attorneys' fees in cases under federal statutes"
+      ]
+    },
+    "purpose of state fees provision": {
+      "CE": 0.040641993564532845,
+      "new_values": [
+        "to compensate consumers for the cost of litigation",
+        "to punish violators",
+        "to provide a profit center for lawyers"
+      ]
+    },
+    "type of issue": {
+      "CE": 0.3348691613231322,
+      "new_values": [
+        "duty to mitigate damages",
+        "statute of limitations",
+        "method of service of process"
+      ]
+    }
+  },
+  "3. Branches of the decision tree": {
+    "plaintiff's seatbelt usage": {
+      "CE": 0.0011662392932150281,
+      "new_values": [
+        "wearing a seatbelt"
+      ]
+    },
+    "relevance of seatbelt usage": {
+      "CE": 1.1056667596808534,
+      "new_values": [
+        "irrelevant under the Federal Rules of Evidence",
+        "admissible in federal court under the Federal Rules of Evidence"
+      ]
+    },
+    "state law on evidence of seatbelt usage": {
+      "CE": 0.003784518365909196,
+      "new_values": [
+        "allows it to be used to reduce damages but not to bar recovery entirely"
+      ]
+    },
+    "federal approach to evidence of seatbelt usage": {
+      "CE": 0.061175398129273285,
+      "new_values": [
+        "evidence of seatbelt usage is excluded if it would be unfairly prejudicial",
+        "evidence of seatbelt usage is admitted only if the plaintiff has been convicted of a traffic violation in the accident",
+        "evidence of seatbelt usage is admitted, but the plaintiff’s damages are not reduced for failure to wear a seatbelt"
+      ]
+    }
+  },
+  "4. Replay": {
+    "remedy": {
+      "CE": 0.008299317407047093,
+      "new_values": [
+        "reformation of a deed",
+        "specific performance",
+        "an injunction"
+      ]
+    },
+    "doctrine": {
+      "CE": 0.014595103240831802,
+      "new_values": [
+        "clean hands",
+        "unclean hands",
+        "estoppel"
+      ]
+    },
+    "basis": {
+      "CE": 0.06977805421472462,
+      "new_values": [
+        "contractual",
+        "statutory",
+        "constitutional"
+      ]
+    }
+  },
+  "5. Part I or Part II": {
+    "state's service requirement": {
+      "CE": 0.007988078449949365,
+      "new_values": [
+        "service within sixty days",
+        "service within one year",
+        "service within a reasonable time"
+      ]
+    },
+    "Federal Rule 4(q)": {
+      "CE": 0.17308163477152402,
+      "new_values": [
+        "service of process within limitations period satisfies limitations period",
+        "neither filing nor service satisfies limitations period",
+        "filing within limitations period satisfies limitations period, even if service is late"
+      ]
+    }
+  },
+  "6. Limits on limitations": {
+    "plaintiff's role": {
+      "CE": 0.005821288944036749,
+      "new_values": [
+        "Bernstein",
+        "a customer"
+      ]
+    },
+    "defendant's role": {
+      "CE": 0.04398770640685727,
+      "new_values": [
+        "the bank",
+        "a corporation"
+      ]
+    },
+    "claim": {
+      "CE": 0.01462985878225128,
+      "new_values": [
+        "breach of contract",
+        "invasion of privacy",
+        "assault"
+      ]
+    },
+    "underlying transaction": {
+      "CE": 0.006669093753968044,
+      "new_values": [
+        "automobile",
+        "stock",
+        "a sale of goods"
+      ]
+    },
+    "limitation period under federal act": {
+      "CE": 0.0133685567879659,
+      "new_values": [
+        "one year",
+        "three years",
+        "four years"
+      ]
+    },
+    "limitation period under state law": {
+      "CE": 0.0032974872926965506,
+      "new_values": [
+        "three years",
+        "one year",
+        "six months"
+      ]
+    },
+    "time elapsed before filing": {
+      "CE": 0.005935735741299268,
+      "new_values": [
+        "one year and three months",
+        "two years",
+        "two years and one month",
+        "three years and eight months"
+      ]
+    }
+  },
+  "7. A matter of procedure": {
+    "plaintiff's_injury": {
+      "CE": 0.03139663414667543,
+      "new_values": [
+        "from a dog bite",
+        "from an auto accident"
+      ]
+    },
+    "evidence_quality": {
+      "CE": 0.010005322614600517,
+      "new_values": [
+        "ambiguous"
+      ]
+    },
+    "jury_decision": {
+      "CE": 0.03356302482168873,
+      "new_values": [
+        "Moriarty shot plaintiff"
+      ]
+    },
+    "state_law_trial_procedure": {
+      "CE": 0.037989520733241765,
+      "new_values": [
+        "separate trial of damages issues"
+      ]
+    },
+    "federal_law_trial_procedure": {
+      "CE": 0.0008108212392809556,
+      "new_values": [
+        "exclusion of damages evidence",
+        "delaying opening statement",
+        "allowing defendant’s motion for judgment as of matter of course"
+      ]
+    }
+  },
+  "1. Potpourri": {
+    "plaintiff's claim against defendant": {
+      "CE": 0.29932097784188677,
+      "new_values": [
+        "breach of an employment contract",
+        "assault",
+        "battery"
+      ]
+    },
+    "other claims against defendant": {
+      "CE": 0.37046037510815166,
+      "new_values": [
+        "the sale of her home",
+        "a verbal contract to pay her a bonus",
+        "defamation"
+      ]
+    }
+  },
+  "2. Separation anxiety": {
+    "plaintiffs": {
+      "CE": 0.008360169377638742,
+      "new_values": [
+        "Lutsky and Rizzo",
+        "Lutsky and Smith",
+        "Lutsky and Dooley"
+      ]
+    },
+    "defendant": {
+      "CE": 0.0051002938698496295,
+      "new_values": [
+        "Roe",
+        "Smith",
+        "Jones"
+      ]
+    },
+    "basis": {
+      "CE": 0.010290714036560714,
+      "new_values": [
+        "same accident",
+        "same transaction",
+        "same series of transactions"
+      ]
+    },
+    "procedure": {
+      "CE": 0.061543399367707315,
+      "new_values": [
+        "first action",
+        "third action"
+      ]
+    }
+  },
+  "3. Gone, but not forgotten": {
+    "Plaintiff's residence": {
+      "CE": 0.00719427149833599,
+      "new_values": [
+        "Nevada",
+        "New Mexico",
+        "Utah"
+      ]
+    },
+    "Defendant's residence": {
+      "CE": 0.009080729403034,
+      "new_values": [
+        "Nebraska",
+        "Arizona",
+        "Utah"
+      ]
+    },
+    "Plaintiff in second suit's residence": {
+      "CE": 0.009080729403034,
+      "new_values": [
+        "Nebraska",
+        "Arizona",
+        "Utah"
+      ]
+    },
+    "Plaintiff in first suit's injuries": {
+      "CE": 0.0010673811560529699,
+      "new_values": [
+        "$1,000,000",
+        "$50,000",
+        "$10,000"
+      ]
+    },
+    "Defendant in second suit's injuries": {
+      "CE": 0.08290573508896087,
+      "new_values": [
+        "in a different accident with Bailey",
+        "in a different accident with a third party"
+      ]
+    },
+    "Time between lawsuits": {
+      "CE": 0.0152968398958427,
+      "new_values": [
+        "one month",
+        "six months",
+        "one year"
+      ]
+    }
+  },
+  "4. Marital discord": {
+    "original plaintiff": {
+      "CE": 0.03968199673901045,
+      "new_values": [
+        "Ainsley",
+        "Rosov"
+      ]
+    },
+    "defendants": {
+      "CE": 0.03157894040358505,
+      "new_values": [
+        "Milsap, Rosov, and Ainsley",
+        "Milsap, Rosov, and Smith",
+        "Milsap, Rosov, and Ainsley"
+      ]
+    },
+    "claim against defendants": {
+      "CE": 0.03669632700259141,
+      "new_values": [
+        "breach of an oral contract to paint the house",
+        "infringement of his copyright in the house plans",
+        "failure to complete the house on time"
+      ]
+    },
+    "crossclaimant": {
+      "CE": 0.089849332455601,
+      "new_values": [
+        "Rosov"
+      ]
+    },
+    "crossclaim defendants": {
+      "CE": 0.04174848973009965,
+      "new_values": [
+        "Hammer, Rosov",
+        "Ainsley, Rosov"
+      ]
+    },
+    "basis of crossclaim": {
+      "CE": 0.03438935591762876,
+      "new_values": [
+        "damages for extra work he performed",
+        "tort claim for injuries on the job",
+        "the value of materials wrongfully retained by Hammer"
+      ]
+    },
+    "third party plaintiff": {
+      "CE": 0.0269473818336189,
+      "new_values": [
+        "Milsap",
+        "Rosov"
+      ]
+    },
+    "third party defendant": {
+      "CE": 0.08573874834719183,
+      "new_values": [
+        "Ainsley",
+        "Rosov"
+      ]
+    },
+    "imputed liability": {
+      "CE": 0.000985121078476793,
+      "new_values": [
+        "tort liability for the wife's injuries",
+        "liability for property damage to the house"
+      ]
+    },
+    "basis for indemnification claim": {
+      "CE": 0.005071868209798523,
+      "new_values": [
+        "oral agreement to pay her share of the contract price if the house is defective",
+        "a pre-nuptial agreement",
+        "an agreement that he would pay all construction costs"
+      ]
+    }
+  },
+  "5. A case for dissection": {
+    "plaintiff's claim against defendant": {
+      "CE": 0.008527892586650631,
+      "new_values": [
+        "breach of contract",
+        "assault",
+        "battery"
+      ]
+    },
+    "defendant's claim against plaintiff": {
+      "CE": 0.07568872066802437,
+      "new_values": [
+        "a previous surgery",
+        "the surgery"
+      ]
+    },
+    "defendant's claim against co-defendant": {
+      "CE": 0.03174312840286037,
+      "new_values": [
+        "indemnification, corporate profits",
+        "contribution, unpaid wages",
+        "contribution, breach of contract"
+      ]
+    },
+    "co-defendant's claim against defendant": {
+      "CE": 0.05642718621704323,
+      "new_values": [
+        "indemnification",
+        "the profits"
+      ]
+    }
+  },
+  "6. Feeling the heat": {
+    "plaintiff's injury": {
+      "CE": 0.06928862986248469,
+      "new_values": [
+        "property damage"
+      ]
+    },
+    "plaintiff's claim against defendant": {
+      "CE": 0.017862652957825916,
+      "new_values": [
+        "breach of contract",
+        "strict liability",
+        "intentional tort"
+      ]
+    },
+    "defendant's claim against third party defendant": {
+      "CE": 0.08510087369434922,
+      "new_values": [
+        "breach of contract",
+        "strict liability",
+        "battery"
+      ]
+    },
+    "defendant's damage from third party defendant's negligence": {
+      "CE": 0.047540843723035076,
+      "new_values": [
+        "personal injury",
+        "emotional distress"
+      ]
+    }
+  },
+  "7. More slings and arrows": {
+    "defendant's claim against third-party defendant": {
+      "CE": 0.054333287206618196,
+      "new_values": [
+        "Jasper’s claim that he was entitled to a higher fee for writing the code",
+        "Jasper’s claim that High Tech had failed to maintain the computer in good working order",
+        "Jasper’s claim that Clear Code had failed to properly integrate his code into the final program"
+      ]
+    },
+    "defendant's claim against plaintiff": {
+      "CE": 0.2219185234943439,
+      "new_values": [
+        "Jasper’s claim for the fee he was promised for writing the code",
+        "Jasper’s claim for the fee he was promised for the other job",
+        "Jasper’s claim against High Tech for the defect in the computer"
+      ]
+    },
+    "defendant's claim for unpaid fees": {
+      "CE": 0.0,
+      "new_values": [
+        "Jasper’s claim against Clear Code for his fee for the Holmes job",
+        "Jasper’s claim against Clear Code for the fee he was promised for the Holmes job"
+      ]
+    }
+  },
+  "8. Wrong turn": {
+    "Skolnick's claim against Iannotti": {
+      "CE": 0.0014197527302592643,
+      "new_values": [
+        "inverse negligence",
+        "battery",
+        "intentional infliction of emotional distress"
+      ]
+    },
+    "Skolnick's claim against Erskine": {
+      "CE": 0.006403411957459469,
+      "new_values": [
+        "strict products liability",
+        "battery"
+      ]
+    },
+    "Skolnick's claim against Maria": {
+      "CE": 0.006702923002952877,
+      "new_values": [
+        "negligent infliction of emotional distress",
+        "battery"
+      ]
+    },
+    "Erskine's claim against Iannotti": {
+      "CE": 0.003996207729401056,
+      "new_values": [
+        "indemnification",
+        "his injuries in the accident"
+      ]
+    },
+    "Iannotti's claim against Erskine": {
+      "CE": 0.01206770903310872,
+      "new_values": [
+        "infractions, injuries",
+        "infractions",
+        "infractions, contribution"
+      ]
+    },
+    "Maria's claim against Nickles": {
+      "CE": 0.005940408364581664,
+      "new_values": [
+        "indemnification",
+        "negligent infliction of emotional distress"
+      ]
+    },
+    "Nickles's claim against Skolnick": {
+      "CE": 0.02194820043843336,
+      "new_values": [
+        "contribution",
+        "negligent infliction of emotional distress"
+      ]
+    },
+    "Skolnick's claim against Nickles": {
+      "CE": 0.02194820043843336,
+      "new_values": [
+        "contribution",
+        "negligent infliction of emotional distress"
+      ]
+    }
+  },
+  "1. This and that": {
+    "plaintiff's federal claim": {
+      "CE": 0.0027848740834747316,
+      "new_values": [
+        "violation of due process rights under the Fifth Amendment",
+        "violation of equal protection rights under the Fourteenth Amendment",
+        "violation of his civil rights under the Reconstruction Era Civil Rights Act of 1871"
+      ]
+    },
+    "plaintiff's related claim": {
+      "CE": 1.5370456113661828,
+      "new_values": [
+        "breach of contract",
+        "invasion of privacy",
+        "assault"
+      ]
+    },
+    "relation of claims to same underlying dispute": {
+      "CE": 0.044011732926856506,
+      "new_values": [
+        "same underlying dispute"
+      ]
+    }
+  },
+  "2. This, that, and the other": {
+    "plaintiff's residence": {
+      "CE": 0.0006417338539096744,
+      "new_values": [
+        "Utah",
+        "Wyoming",
+        "Nebraska"
+      ]
+    },
+    "defendant's residence": {
+      "CE": 0.0007406569947510948,
+      "new_values": [
+        "Nebraska",
+        "Colorado"
+      ]
+    },
+    "third party's residence": {
+      "CE": 0.0018797581856853103,
+      "new_values": [
+        "Nebraska",
+        "Wyoming",
+        "Colorado"
+      ]
+    },
+    "plaintiff's claim against defendant": {
+      "CE": 0.009022617547314543,
+      "new_values": [
+        "$20,000",
+        "$100,000",
+        "$1,000,000"
+      ]
+    },
+    "defendant's crossclaim against third party": {
+      "CE": 0.0028373054513006726,
+      "new_values": [
+        "all of the damages Jilbert recovers",
+        "one-third of any damages Jilbert recovers",
+        "the reasonable value of the shrubs"
+      ]
+    },
+    "defendant's claim against third party for other damages": {
+      "CE": 0.01590210685946348,
+      "new_values": [
+        "$20,000",
+        "$100,000",
+        "$50,000"
+      ]
+    }
+  },
+  "3. This, that, and another other": {
+    "plaintiff's damages against Pope": {
+      "CE": 0.00942209165607076,
+      "new_values": [
+        "$140,000",
+        "$200,000",
+        "$65,000"
+      ]
+    },
+    "Pope's crossclaim against Vaughan": {
+      "CE": 0.0005187219425946877,
+      "new_values": [
+        "$15,000",
+        "$20,000",
+        "$100,000"
+      ]
+    },
+    "Vaughan's residence": {
+      "CE": 0.002789199087362409,
+      "new_values": [
+        "CO",
+        "WY"
+      ]
+    },
+    "Pope's residence": {
+      "CE": 0.0020991553727374244,
+      "new_values": [
+        "UT",
+        "CO"
+      ]
+    },
+    "Jilbert's residence": {
+      "CE": 0.002142062457476369,
+      "new_values": [
+        "UT",
+        "WY"
+      ]
+    }
+  },
+  "4. Exceptions, exceptions": {
+    "claimant's role": {
+      "CE": 0.21293218462288435,
+      "new_values": [
+        "crossclaimant",
+        "Rule 20(r) defendant",
+        "intervenor"
+      ]
+    },
+    "impleaded party's citizenship": {
+      "CE": 0.06094506226138295,
+      "new_values": [
+        "from Montana",
+        "from Wisconsin"
+      ]
+    }
+  },
+  "5. The exception that proves the rule": {
+    "defamation victim's damages sought": {
+      "CE": 0.002270941500306532,
+      "new_values": [
+        "$1,000,000",
+        "$25,000",
+        "$75,000"
+      ]
+    },
+    "defamation victim's residence": {
+      "CE": 0.003268169550811403,
+      "new_values": [
+        "Iowa",
+        "Illinois"
+      ]
+    },
+    "defendant's state of incorporation": {
+      "CE": 0.001344514029091479,
+      "new_values": [
+        "Delaware",
+        "Wisconsin"
+      ]
+    },
+    "defendant's principal place of business": {
+      "CE": 0.0019603783908529,
+      "new_values": [
+        "Wisconsin",
+        "Illinois"
+      ]
+    },
+    "third party's residence": {
+      "CE": 0.0019443773111414379,
+      "new_values": [
+        "Iowa",
+        "Illinois",
+        "Iowa"
+      ]
+    },
+    "relation between third party and defendant": {
+      "CE": 0.0021425260684010024,
+      "new_values": [
+        "former employee",
+        "former officer",
+        "former director"
+      ]
+    }
+  },
+  "6. Wish I had a nickel": {
+    "Cavers's claim against Pariah": {
+      "CE": 0.0013088051369245237,
+      "new_values": [
+        "$100,000 in damages for age discrimination",
+        "$25,000 in damages for sexual harassment",
+        "$50,000 in damages for sexual harassment"
+      ]
+    },
+    "Newcomb's relationship to Pariah": {
+      "CE": 0.0008796950963348365,
+      "new_values": [
+        "former employee",
+        "former officer",
+        "former director"
+      ]
+    },
+    "Newcomb's citizenship": {
+      "CE": 0.00275057151432173,
+      "new_values": [
+        "Illinois",
+        "Wisconsin",
+        "Nebraska"
+      ]
+    },
+    "Cavers's citizenship": {
+      "CE": 0.0006751557131180931,
+      "new_values": [
+        "Iowa",
+        "Illinois",
+        "Nebraska"
+      ]
+    },
+    "Pariah's state of incorporation": {
+      "CE": 0.0005971729881896322,
+      "new_values": [
+        "Delaware",
+        "Wisconsin",
+        "Illinois"
+      ]
+    },
+    "Pariah's principal place of business": {
+      "CE": 0.0005007460418005239,
+      "new_values": [
+        "Nebraska",
+        "Illinois",
+        "Wisconsin"
+      ]
+    }
+  },
+  "7. Added, but not authorized": {
+    "plaintiff's claim against Ortega": {
+      "CE": 2.559359538095067e-05,
+      "new_values": [
+        "arising under a New York state statute",
+        "for breach of a contract"
+      ]
+    },
+    "Ortega's counterclaim": {
+      "CE": 3.825433012191517e-05,
+      "new_values": [
+        "arises from different events",
+        "is for more than $75,000"
+      ]
+    },
+    "Richards's added claim": {
+      "CE": 0.5630083017756015,
+      "new_values": [
+        "against a new party"
+      ]
+    },
+    "plaintiff's claim against Sheindienst": {
+      "CE": 3.9702959374177974e-05,
+      "new_values": [
+        "federal law claim, against added party",
+        "state law claim, against an original party"
+      ]
+    }
+  },
+  "8. Supplementing supplemental jurisdiction": {
+    "Cavers's damages": {
+      "CE": 0.000311417003396285,
+      "new_values": [
+        "$200,000",
+        "$60,000"
+      ]
+    },
+    "Westford's damages": {
+      "CE": 0.0007610932807699282,
+      "new_values": [
+        "$120,000",
+        "$75,001",
+        "$75,000"
+      ]
+    }
+  },
+  "9. Pushing the limits": {
+    "plaintiff's damages": {
+      "CE": 0.023547516235412003,
+      "new_values": [
+        "$90,000",
+        "$75,001",
+        "$200,000"
+      ]
+    },
+    "other plaintiff's damages": {
+      "CE": 0.037772319469846556,
+      "new_values": [
+        "$25,000",
+        "$75,000",
+        "$76,000"
+      ]
+    },
+    "other plaintiff's property damages": {
+      "CE": 0.01165679072887849,
+      "new_values": [
+        "$75,000",
+        "$85,000",
+        "$100,000"
+      ]
+    },
+    "defendant's residence": {
+      "CE": 0.013491902510167061,
+      "new_values": [
+        "Nebraska",
+        "Missouri"
+      ]
+    },
+    "plaintiff's residence": {
+      "CE": 0.006188950948442342,
+      "new_values": [
+        "Colorado",
+        "Nebraska"
+      ]
+    }
+  },
+  "1. Too short and too plain": {
+    "plaintiff's_injury": {
+      "CE": 0.018946901701053263,
+      "new_values": [
+        "a broken leg",
+        "an injury to his arm",
+        "a broken leg and internal injuries"
+      ]
+    }
+  },
+  "2. A sense of outrage": {
+    "plaintiff's role": {
+      "CE": 0.008237040823198705,
+      "new_values": [
+        "contractor",
+        "vendor",
+        "supplier"
+      ]
+    },
+    "defendant's role": {
+      "CE": 0.0,
+      "new_values": [
+        "voter",
+        "political rival",
+        "journalist"
+      ]
+    },
+    "plaintiff's conduct": {
+      "CE": 0.02889317861680782,
+      "new_values": [
+        "supported Curley in the election",
+        "supported a recall petition",
+        "supported a city ordinance",
+        "supported a state ballot initiative"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.02464791183721442,
+      "new_values": [
+        "demoted plaintiff",
+        "transferred plaintiff",
+        "refused to promote plaintiff"
+      ]
+    },
+    "timing": {
+      "CE": 0.003982209744001768,
+      "new_values": [
+        "the day after taking office",
+        "a year after taking office",
+        "the day he was supposed to retire"
+      ]
+    }
+  },
+  "3. A plausible sense of outrage": {
+    "allegation": {
+      "CE": 0.08739086325445501,
+      "new_values": [
+        "Dahlal worked for the city and was fired by Curley because he is an Arab",
+        "Dahlal worked for the city, was fired by Curley, and this was because he belongs to the political party that lost the election",
+        "Dahlal worked for the city and was fired by Curley because he is a Muslim"
+      ]
+    },
+    "plaintiff's supporting evidence": {
+      "CE": 0.010552894159260239,
+      "new_values": [
+        "allegations that he was the highest ranked employee of the opposing party",
+        "allegations that he was investigated for misconduct but not disciplined",
+        "allegations that he was investigated for misconduct and suspended without pay for two weeks"
+      ]
+    },
+    "defendant's alternative explanation": {
+      "CE": 0.013854778637488742,
+      "new_values": [
+        "that he had been investigated for time card fraud",
+        "that he had frequently criticized Curley’s policies in public",
+        "that he had been caught using city funds to pay for a personal trip"
+      ]
+    }
+  },
+  "4. Plausibility problems": {
+    "plaintiff's nationality": {
+      "CE": 0.0,
+      "new_values": [
+        "Afghan American",
+        "Mexican American",
+        "Pakistani American"
+      ]
+    }
+  },
+  "5. Fine distinctions": {
+    "allegations": {
+      "CE": 0.01445786683553507,
+      "new_values": [
+        "legal conclusions"
+      ]
+    }
+  },
+  "6. Pleading for relief": {
+    "plaintiff's name": {
+      "CE": 0.029480236816116907,
+      "new_values": [
+        "Zaphod",
+        "Winn",
+        "Spencer"
+      ]
+    },
+    "defendants' names": {
+      "CE": 0.02609457862447484,
+      "new_values": [
+        "Munson and Ace Motor Company",
+        "Smith and Bigby",
+        "Munson and Smith"
+      ]
+    },
+    "alleged harm": {
+      "CE": 0.03211274447086684,
+      "new_values": [
+        "a tree on defendant's property invading plaintiff's property",
+        "defendants' noise",
+        "defendants' storage of toxic chemicals"
+      ]
+    },
+    "type of relief sought": {
+      "CE": 0.05437039254535791,
+      "new_values": [
+        "reformation of deed",
+        "damages only",
+        "specific relief only"
+      ]
+    }
+  },
+  "7. The consistency hobgoblin": {
+    "employer": {
+      "CE": 0.009325184788055364,
+      "new_values": [
+        "Acme Nuclear Fuels, L.L.C.",
+        "Global Nuclear Fuels, Inc.",
+        "Nuclear Fuels, Inc."
+      ]
+    },
+    "exposure": {
+      "CE": 0.012574470383743477,
+      "new_values": [
+        "toxic chemicals",
+        "asbestos",
+        "fumes from the processing of nuclear wastes"
+      ]
+    },
+    "health risk": {
+      "CE": 0.0027969531598995563,
+      "new_values": [
+        "lung disease",
+        "heart disease",
+        "birth defects"
+      ]
+    },
+    "allegation 1": {
+      "CE": 0.0013412053478918274,
+      "new_values": [
+        "negligent misrepresentation of the risk",
+        "intentional failure to take precautions against the risk",
+        "intentional exposure of employees to the risk"
+      ]
+    },
+    "allegation 2": {
+      "CE": 0.00752287159927383,
+      "new_values": [
+        "aware of risk but took reasonable precautions",
+        "learned of the risk while he worked there but failed to reduce the risk",
+        "became aware of the risk after he left"
+      ]
+    },
+    "allegation 3": {
+      "CE": 0.015730350065833107,
+      "new_values": [
+        "knew of the risk before he worked there and failed to warn him of it",
+        "knew of the risk and failed to reduce the radiation levels"
+      ]
+    }
+  },
+  "8. Yes, no, and maybe": {
+    "allegation": {
+      "CE": 0.06228560613539997,
+      "new_values": [
+        "Adair was talking on his cell phone at the time of the accident",
+        "Adair’s negligent driving caused the accident"
+      ]
+    },
+    "response": {
+      "CE": 0.1551096574600564,
+      "new_values": [
+        "denied",
+        "partially admitted"
+      ]
+    }
+  },
+  "9. Sufficient information": {
+    "Patterson's allegation": {
+      "CE": 0.04577151935351801,
+      "new_values": [
+        "Adair acted negligently",
+        "AE breached a contract with Patterson"
+      ]
+    }
+  },
+  "10. Defendant in denial": {
+    "signal": {
+      "CE": 0.1923220826259076,
+      "new_values": [
+        "not mentioned in the police report"
+      ]
+    }
+  },
+  "11. Closer and closer": {
+    "defendant's conduct": {
+      "CE": 0.016265183914812603,
+      "new_values": [
+        "was not negligent",
+        "was acting outside the scope of employment",
+        "the accident resulted solely from the negligence of Chang, the other driver involved in the accident"
+      ]
+    },
+    "defendant's argument about plaintiff's conduct": {
+      "CE": 0.06020463101799639,
+      "new_values": [
+        "plaintiff was negligent but not more negligent than Adair",
+        "plaintiff was not negligent",
+        "Adair was more negligent than plaintiff"
+      ]
+    },
+    "imputed negligence theory": {
+      "CE": 0.052370383014544795,
+      "new_values": [
+        "contributory negligence statute",
+        "exclusive remedy provision of the workers comp statute",
+        "statute of limitations"
+      ]
+    },
+    "jurisdiction": {
+      "CE": 0.0007774871521312809,
+      "new_values": [
+        "a state",
+        "a federal bankruptcy",
+        "an Oregon"
+      ]
+    },
+    "plaintiff's status": {
+      "CE": 0.002500109115368754,
+      "new_values": [
+        "independent contractor for AE",
+        "a member of Adair's family",
+        "an employee of Chang's"
+      ]
+    },
+    "defendant's objection to the court's jurisdiction": {
+      "CE": 0.009541525891435728,
+      "new_values": [
+        "federal question",
+        "federal officer",
+        "arising-under"
+      ]
+    },
+    "defendant's argument about plaintiff's rights": {
+      "CE": 0.006500301825643563,
+      "new_values": [
+        "the statute of limitations bars the claim",
+        "the open-bed statute bars recovery",
+        "contributory negligence bars recovery"
+      ]
+    },
+    "other driver's conduct": {
+      "CE": 0.0029930673499730977,
+      "new_values": [
+        "careless",
+        "reckless",
+        "not negligent"
+      ]
+    }
+  },
+  "1. Late, or too late": {
+    "plaintiff's original claim": {
+      "CE": 0.011665696452029648,
+      "new_values": [
+        "invasion of privacy",
+        "assault",
+        "battery"
+      ]
+    },
+    "plaintiff's amended claim": {
+      "CE": 0.2010562170632594,
+      "new_values": [
+        "infringement of a trademark",
+        "a claim for punitive damages",
+        "a RICO claim"
+      ]
+    },
+    "defendant's response": {
+      "CE": 0.08225304764384633,
+      "new_values": [
+        "answer"
+      ]
+    },
+    "timing of amendment": {
+      "CE": 0.029998722231681926,
+      "new_values": [
+        "before service of motion to dismiss",
+        "after service of answer"
+      ]
+    }
+  },
+  "2. Later, or too late": {
+    "claim": {
+      "CE": 0.0,
+      "new_values": [
+        "contract"
+      ]
+    },
+    "amended counterclaim": {
+      "CE": 0.013920789754414796,
+      "new_values": [
+        "trover",
+        "battery",
+        "specific performance"
+      ]
+    },
+    "original counterclaim": {
+      "CE": 0.1125719206385214,
+      "new_values": [
+        "slander",
+        "invasion of privacy"
+      ]
+    }
+  },
+  "3. The latest news": {
+    "document": {
+      "CE": 0.01241023296121356,
+      "new_values": [
+        "a contract between the parties",
+        "a letter from Build-Rite’s president",
+        "a letter from Xifares’s president"
+      ]
+    },
+    "initial disclosure": {
+      "CE": 0.13820412216441685,
+      "new_values": [
+        "timely",
+        "complete"
+      ]
+    },
+    "supplemental disclosure made": {
+      "CE": 0.16538766771975597,
+      "new_values": [
+        "yes"
+      ]
+    },
+    "reason for failure to disclose": {
+      "CE": 0.015075810033259588,
+      "new_values": [
+        "deliberate decision to withhold the evidence",
+        "inadvertent oversight, but disclosure would cause prejudice"
+      ]
+    },
+    "time when disclosure should have been made": {
+      "CE": 0.0295112297979859,
+      "new_values": [
+        "as soon as Xifares’s employees learned of its relevance",
+        "within thirty days",
+        "within one year"
+      ]
+    },
+    "time when disclosure was offered": {
+      "CE": 0.001993657633073599,
+      "new_values": [
+        "at the time of trial",
+        "one month before trial",
+        "one week before trial"
+      ]
+    }
+  },
+  "4. Hedging bets": {
+    "time_to_amendment": {
+      "CE": 0.004677390439002124,
+      "new_values": [
+        "one month",
+        "three months",
+        "one week"
+      ]
+    },
+    "type_of_change": {
+      "CE": 0.28201000988037533,
+      "new_values": [
+        "changing a legal theory",
+        "dropping a legal theory"
+      ]
+    }
+  },
+  "5. Better late than never": {
+    "original claim": {
+      "CE": 0.0,
+      "new_values": [
+        "fraud",
+        "tort claim for failure to deliver first quality goods"
+      ]
+    },
+    "amended claim": {
+      "CE": 0.0,
+      "new_values": [
+        "fraud",
+        "tort claim for failure to deliver first quality goods",
+        "a claim for the delivery of women’s dresses"
+      ]
+    },
+    "basis for amended claim": {
+      "CE": 0.0,
+      "new_values": [
+        "the sale of men's shirts",
+        "the sale of men's suits",
+        "the sale of a dress pattern"
+      ]
+    },
+    "basis for original claim": {
+      "CE": 0.0,
+      "new_values": [
+        "sale of women's dresses",
+        "sale of a batch of shirts"
+      ]
+    }
+  },
+  "6. Amendment rights": {
+    "filing date of original complaint": {
+      "CE": 0.0023694075402391646,
+      "new_values": [
+        "November 2015",
+        "March 2016"
+      ]
+    },
+    "limitation period for original claim": {
+      "CE": 0.0013514062712207371,
+      "new_values": [
+        "one year",
+        "three years",
+        "six months"
+      ]
+    },
+    "amendment sought": {
+      "CE": 0.07437767120435627,
+      "new_values": [
+        "add a claim for wrongful dismissal in violation of a state civil service statute",
+        "add a claim for retaliation for filing an internal grievance",
+        "add a demand for punitive damages"
+      ]
+    },
+    "limitation period for amended claim": {
+      "CE": 0.0017815923152033255,
+      "new_values": [
+        "one year",
+        "two years",
+        "six months"
+      ]
+    },
+    "timing of amendment motion": {
+      "CE": 0.010800948559023348,
+      "new_values": [
+        "September 2016, after the close of discovery",
+        "March 2016, right after the case was filed",
+        "June 2017, after the City files a summary judgment motion"
+      ]
+    }
+  },
+  "7. Black and White": {
+    "Plaintiff's mistake": {
+      "CE": 0.019327061525295126,
+      "new_values": [
+        "mistaken facts about the arrest",
+        "mistaken legal theory"
+      ]
+    },
+    "Defendant's actual notice": {
+      "CE": 0.0059333386403966765,
+      "new_values": [
+        "aware that someone had sued White for excessive force in the past",
+        "aware that Williams had sued Black for excessive force",
+        "aware that Williams had sued an officer in his precinct for excessive force"
+      ]
+    },
+    "Timing of notice": {
+      "CE": 0.006962082689334373,
+      "new_values": [
+        "within the limitations period",
+        "one year after filing"
+      ]
+    },
+    "Relation back requirement met": {
+      "CE": 0.0,
+      "new_values": [
+        "yes"
+      ]
+    }
+  },
+  "8. Ups and downs": {
+    "plaintiff's theory": {
+      "CE": 0.025966969215919372,
+      "new_values": [
+        "negligent design",
+        "breach of express warranty"
+      ]
+    },
+    "defendant's defense": {
+      "CE": 0.003663011648499395,
+      "new_values": [
+        "unreasonable misuse",
+        "assumption of the risk",
+        "contributory negligence"
+      ]
+    }
+  },
+  "1. Triggering Rule 11": {
+    "act": {
+      "CE": 0.0,
+      "new_values": [
+        "making an argument to the court",
+        "filing a motion",
+        "taking a deposition"
+      ]
+    }
+  },
+  "2. Try, try again": {
+    "State": {
+      "CE": 0.04418217208844297,
+      "new_values": [
+        "East Dakota",
+        "Nebraska"
+      ]
+    },
+    "Plaintiff's relation to injured person": {
+      "CE": 0.005940648629102353,
+      "new_values": [
+        "husband",
+        "stranger",
+        "brother"
+      ]
+    },
+    "Plaintiff's injury": {
+      "CE": 0.0361746311973699,
+      "new_values": [
+        "a broken arm",
+        "a sprained ankle",
+        "a bruised shoulder"
+      ]
+    },
+    "Court": {
+      "CE": 0.0093837523858885,
+      "new_values": [
+        "a state court in West Dakota",
+        "a court in East Dakota"
+      ]
+    },
+    "Precedent from state supreme court": {
+      "CE": 0.019505927776508784,
+      "new_values": [
+        "Davis v. Ewing",
+        "Flores v. Jones",
+        "Franklin v. Smith"
+      ]
+    },
+    "Holding of precedent": {
+      "CE": 0.013864342056787014,
+      "new_values": [
+        "recovery for bystander emotional distress limited to circumstances not met here",
+        "none"
+      ]
+    },
+    "Reasoning in precedent": {
+      "CE": 0.003209172885735552,
+      "new_values": [
+        "the need to compensate victims for serious trauma",
+        "the lack of a blood relationship between the plaintiff and the victim",
+        "the absence of any statutory authorization for such recovery"
+      ]
+    },
+    "Rulings from other states": {
+      "CE": 0.06194412734038531,
+      "new_values": [
+        "for",
+        "against"
+      ]
+    },
+    "Recent cases allowing recovery": {
+      "CE": 0.0007278032887895507,
+      "new_values": [
+        "one",
+        "three",
+        "four"
+      ]
+    },
+    "Recent cases rejecting recovery": {
+      "CE": 0.007814521280297188,
+      "new_values": [
+        "one",
+        "none"
+      ]
+    },
+    "Hu's prior case": {
+      "CE": 0.024716272784682462,
+      "new_values": [
+        "Ames v. Mann",
+        "Dipp v. Tipp"
+      ]
+    },
+    "Ruling in prior case": {
+      "CE": 0.0070259583827184495,
+      "new_values": [
+        "granted summary judgment for the defendant",
+        "appealed"
+      ]
+    },
+    "Appeal in prior case": {
+      "CE": 0.01763867691309382,
+      "new_values": [
+        "Bubbles appealed and the appeal was pending when Hu filed his complaint",
+        "Bubbles appealed and the court of appeals reversed"
+      ]
+    }
+  },
+  "3. Fighting an uphill battle": {
+    "state": {
+      "CE": 0.026035956187810082,
+      "new_values": [
+        "East Carolina",
+        "South Carolina",
+        "North Carolina"
+      ]
+    }
+  },
+  "4. Blind faith": {
+    "alleged reason for firing": {
+      "CE": 0.07579305062856645,
+      "new_values": [
+        "race",
+        "sex",
+        "a reduction in force"
+      ]
+    },
+    "actual reason for firing": {
+      "CE": 0.06777797778055718,
+      "new_values": [
+        "sexual harassment complaints",
+        "request for accommodation",
+        "request for a raise"
+      ]
+    },
+    "replacement's age": {
+      "CE": 0.07310511638566632,
+      "new_values": [
+        "sixty",
+        "forty"
+      ]
+    },
+    "Smithers's income": {
+      "CE": 0.06939793358015528,
+      "new_values": [
+        "$150,000 a year",
+        "$75,000 a year",
+        "$200,000 a year"
+      ]
+    }
+  },
+  "5. Alleged allegations": {
+    "allegation": {
+      "CE": 0.009558894904849987,
+      "new_values": [
+        "discharge based on race",
+        "discharge based on religion",
+        "discharge based on national origin"
+      ]
+    },
+    "evidence found": {
+      "CE": 0.0,
+      "new_values": [
+        "some",
+        "a great deal of"
+      ]
+    }
+  },
+  "6. The unsafe harbor": {
+    "plaintiff's relationship to accident victim": {
+      "CE": 0.007581474489990408,
+      "new_values": [
+        "stranger",
+        "neighbor",
+        "cousin"
+      ]
+    }
+  },
+  "7. Fudd-ging Rule 11": {
+    "plaintiff's claim": {
+      "CE": 0.013376841777226879,
+      "new_values": [
+        "framed by a very experienced lawyer",
+        "framed by the plaintiff in person",
+        "framed by an inexperienced lawyer and is legally frivolous"
+      ]
+    },
+    "defendant's counsel": {
+      "CE": 0.005477777011646527,
+      "new_values": [
+        "inexperienced",
+        "former"
+      ]
+    },
+    "sanction imposed": {
+      "CE": 0.016175710552686507,
+      "new_values": [
+        "dismiss the complaint",
+        "pay attorney's fees",
+        "dismiss the complaint if frivolous"
+      ]
+    },
+    "grounds for sanction": {
+      "CE": 0.019454534961229866,
+      "new_values": [
+        "failure to develop evidence of violation",
+        "making a claim for punitive damages",
+        "asserting a position on the pleadings"
+      ]
+    },
+    "party sanctioned": {
+      "CE": 0.0,
+      "new_values": [
+        "defendant's counsel",
+        "the plaintiff",
+        "the defendant"
+      ]
+    },
+    "type of docket": {
+      "CE": 0.005557618524525694,
+      "new_values": [
+        "asbestos and toxic tort cases",
+        "ERISA cases",
+        "securities cases"
+      ]
+    },
+    "experience of plaintiff's counsel": {
+      "CE": 0.0076291931041309845,
+      "new_values": [
+        "experienced",
+        "a solo practitioner",
+        "a former federal judge"
+      ]
+    },
+    "type of motion": {
+      "CE": 0.0,
+      "new_values": [
+        "motion for summary judgment",
+        "motion to dismiss for lack of personal jurisdiction",
+        "motion to dismiss for improper venue"
+      ]
+    },
+    "ruling on motion": {
+      "CE": 0.006178782797873147,
+      "new_values": [
+        "denied the motion to dismiss",
+        "granted the motion for summary judgment",
+        "denied the motion for summary judgment"
+      ]
+    },
+    "evidence submitted with complaint": {
+      "CE": 0.006457089400081846,
+      "new_values": [
+        "no evidence of exposure to asbestos",
+        "evidence that she worked in the same factory as other asbestos victims",
+        "evidence that she regularly breathed asbestos dust at work for twenty years"
+      ]
+    },
+    "evidence submitted with motion": {
+      "CE": 0.0039753092214541525,
+      "new_values": [
+        "evidence that plaintiff worked at the shipyard for six months when he was nineteen",
+        "evidence that plaintiff worked at the shipyard for six months when he was twenty",
+        "evidence that plaintiff worked at the shipyard for six months when he was twenty-one"
+      ]
+    }
+  },
+  "1. Answers and objections": {
+    "plaintiff's name": {
+      "CE": 0.0033896708079620857,
+      "new_values": [
+        "Winn",
+        "Mottley",
+        "Erie"
+      ]
+    },
+    "defendant's name": {
+      "CE": 0.2580125880377506,
+      "new_values": [
+        "Zane",
+        "Dart",
+        "Barnes"
+      ]
+    },
+    "the claim arises in": {
+      "CE": 0.0014930269519195748,
+      "new_values": [
+        "Nevada",
+        "Florida",
+        "Texas"
+      ]
+    },
+    "the suit is filed in": {
+      "CE": 0.007249533538031978,
+      "new_values": [
+        "Alabama",
+        "Texas",
+        "Nebraska"
+      ]
+    },
+    "defendant's response": {
+      "CE": 0.09836795821885766,
+      "new_values": [
+        "motion to dismiss for lack of personal jurisdiction",
+        "motion to dismiss for lack of subject matter jurisdiction"
+      ]
+    },
+    "defendant's objection": {
+      "CE": 0.2259614503445484,
+      "new_values": [
+        "improper venue",
+        "insufficient process",
+        "insufficient service of process",
+        "failure to state a claim"
+      ]
+    }
+  },
+  "2. Dispelling the fog": {
+    "plaintiff's representation": {
+      "CE": 0.0004981276626050447,
+      "new_values": [
+        "with counsel"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.006362570306749345,
+      "new_values": [
+        "knows that the claim for inverse rototurnbuckle outrage is frivolous",
+        "wants more time to investigate the claim",
+        "believes that McMahon has failed to plead sufficient facts"
+      ]
+    },
+    "defendant's motion": {
+      "CE": 0.007589226296497498,
+      "new_values": [
+        "to dismiss for lack of subject matter jurisdiction",
+        "to dismiss for failure to state a claim",
+        "to dismiss for lack of personal jurisdiction"
+      ]
+    },
+    "ruling on motion": {
+      "CE": 0.0014696009618372988,
+      "new_values": [
+        "denied"
+      ]
+    },
+    "plaintiff's response": {
+      "CE": 0.004243196388579088,
+      "new_values": [
+        "a clearer set of allegations"
+      ]
+    },
+    "defendant's response to amended complaint": {
+      "CE": 0.6488078533526782,
+      "new_values": [
+        "answer",
+        "motion to dismiss for lack of personal jurisdiction"
+      ]
+    }
+  },
+  "3. Repeat performance": {
+    "plaintiff's claim": {
+      "CE": 0.010386864347134922,
+      "new_values": [
+        "a violation of a duty imposed by a statute",
+        "battery",
+        "assault"
+      ]
+    },
+    "defendant's conduct": {
+      "CE": 0.0,
+      "new_values": [
+        "unlawfully shooting",
+        "recklessly setting fire to",
+        "assaulting"
+      ]
+    },
+    "plaintiff's injury": {
+      "CE": 0.058402588248229394,
+      "new_values": [
+        "a broken leg in the accident",
+        "a burn on his arm",
+        "a fractured skull"
+      ]
+    },
+    "relation to victim": {
+      "CE": 0.0022446325914943057,
+      "new_values": [
+        "his daughter",
+        "his brother",
+        "a stranger"
+      ]
+    }
+  },
+  "5. Among the missing": {
+    "defendant's realization of improper venue": {
+      "CE": 0.034703069975146085,
+      "new_values": [
+        "before answering",
+        "immediately after answering",
+        "one year after answering"
+      ]
+    }
+  },
+  "6. Now, or never": {
+    "defendant's delay in raising the Rule 12(b)(6) objection": {
+      "CE": 0.005430896184044164,
+      "new_values": [
+        "a month",
+        "six months",
+        "a week"
+      ]
+    }
+  },
+  "7. Procedural defects": {
+    "service method": {
+      "CE": 0.003242708521211422,
+      "new_values": [
+        "left at the door",
+        "taped to the door",
+        "handed to Remoso"
+      ]
+    },
+    "document delivered": {
+      "CE": 0.06490531819385767,
+      "new_values": [
+        "summons only",
+        "summons and complaint"
+      ]
+    }
+  },
+  "8. Something special": {
+    "defendant's conduct": {
+      "CE": 0.09699669493960333,
+      "new_values": [
+        "removed before objecting to personal jurisdiction and failure to state a claim",
+        "objected to personal jurisdiction under Rule 12(b) before removing",
+        "objected to personal jurisdiction under Rule 12(b) and failure to state a claim in federal court"
+      ]
+    },
+    "timing of removal": {
+      "CE": 0.05475650011751219,
+      "new_values": [
+        "after ruling on the objection to personal jurisdiction",
+        "after ruling on the motion to dismiss for failure to state a claim"
+      ]
+    }
+  },
+  "9. Removing the objections": {
+    "objection": {
+      "CE": 0.05933352045548601,
+      "new_values": [
+        "raise the objection that the court lacks personal jurisdiction over him due to insufficient contacts",
+        "raise the objection that the court lacks personal jurisdiction over him based on forum non conveniens",
+        "raise the objection that the court lacks personal jurisdiction over him due to lack of minimum contacts"
+      ]
+    }
+  },
+  "1. Time past and time future": {
+    "object": {
+      "CE": 0.021572402100106743,
+      "new_values": [
+        "safety manual",
+        "warning label"
+      ]
+    },
+    "timing": {
+      "CE": 0.0,
+      "new_values": [
+        "before the accident",
+        "one year before the accident"
+      ]
+    }
+  },
+  "2. Issues and answers": {
+    "Sanchetti’s income": {
+      "CE": 0.025103993879064337,
+      "new_values": [
+        "before termination",
+        "in the year before the suit"
+      ]
+    }
+  },
+  "3. Relevance and discretion": {
+    "plaintiff's medical treatment by a back specialist": {
+      "CE": 0.22877796701255532,
+      "new_values": [
+        "six months before the accident",
+        "three months after the accident"
+      ]
+    }
+  },
+  "4. Confidential chat": {
+    "role": {
+      "CE": 0.059606389108572994,
+      "new_values": [
+        "witness",
+        "defendant"
+      ]
+    },
+    "object": {
+      "CE": 0.004850963818731111,
+      "new_values": [
+        "deal",
+        "agreement"
+      ]
+    },
+    "conduct": {
+      "CE": 0.028657058475717697,
+      "new_values": [
+        "performed",
+        "negotiated"
+      ]
+    },
+    "advice": {
+      "CE": 0.009023283776589968,
+      "new_values": [
+        "not to perform",
+        "that he could terminate it"
+      ]
+    },
+    "damages sought": {
+      "CE": 0.008521966813033886,
+      "new_values": [
+        "compensatory",
+        "punitive"
+      ]
+    }
+  },
+  "5. Tricks of the trade": {
+    "item": {
+      "CE": 0.004938361640564933,
+      "new_values": [
+        "letter",
+        "tape"
+      ]
+    },
+    "role": {
+      "CE": 0.3624658562236879,
+      "new_values": [
+        "Barlow",
+        "Sanders"
+      ]
+    },
+    "recipient": {
+      "CE": 0.09117024746725673,
+      "new_values": [
+        "Sanders Abrasives",
+        "a witness",
+        "the court"
+      ]
+    },
+    "relation-to-claim": {
+      "CE": 0.1977228467126449,
+      "new_values": [
+        "litigation"
+      ]
+    },
+    "objection": {
+      "CE": 0.09117024746725673,
+      "new_values": [
+        "work product",
+        "a lack of relevance"
+      ]
+    }
+  },
+  "6. Eager anticipation": {
+    "role": {
+      "CE": 0.0,
+      "new_values": [
+        "independent contractor"
+      ]
+    },
+    "investigation trigger": {
+      "CE": 0.044332360371117395,
+      "new_values": [
+        "internal complaint",
+        "suit",
+        "FDA warning letter"
+      ]
+    },
+    "investigator": {
+      "CE": 0.02110803737174929,
+      "new_values": [
+        "independent consultant"
+      ]
+    },
+    "investigation purpose": {
+      "CE": 0.015307325809155023,
+      "new_values": [
+        "decide whether to withdraw the product from the market",
+        "decide whether to reformulate the product",
+        "decide whether there was a manufacturing problem"
+      ]
+    },
+    "materials produced": {
+      "CE": 0.022296052420670686,
+      "new_values": [
+        "investigation notes",
+        "investigation memo",
+        "investigation chart"
+      ]
+    }
+  },
+  "7. Presumptuous presumptions": {
+    "witness": {
+      "CE": 0.012435162762154332,
+      "new_values": [
+        "Engels",
+        "Smith"
+      ]
+    }
+  },
+  "8. Exceeding the limits": {
+    "role": {
+      "CE": 0.004475667322532389,
+      "new_values": [
+        "Sorenson’s counsel",
+        "Marathon’s counsel"
+      ]
+    },
+    "conduct": {
+      "CE": 0.1317784294857026,
+      "new_values": [
+        "objects based on the attorney work product doctrine",
+        "objects based on attorney-client privilege",
+        "objects based on the privilege for attorney work product"
+      ]
+    }
+  },
+  "1. Missing in action": {
+    "publication": {
+      "CE": 0.045344091976264746,
+      "new_values": [
+        "a story about a train wreck",
+        "a story about the Civil War",
+        "a story about a murder"
+      ]
+    },
+    "plaintiff's claim": {
+      "CE": 0.0983960921860152,
+      "new_values": [
+        "violated a trademark it held for the name of the ship",
+        "infringed a patent for a life preserver design",
+        "defamed the captain of the vessel"
+      ]
+    },
+    "defendant's defense": {
+      "CE": 0.005382358652447373,
+      "new_values": [
+        "the story was published by another publisher",
+        "the story was not taken from the book",
+        "Fremont is not the copyright holder"
+      ]
+    }
+  },
+  "2. Disclosure and protection": {
+    "document": {
+      "CE": 0.038811826332269254,
+      "new_values": [
+        "his notes of the interview",
+        "a video of the accident",
+        "a police report"
+      ]
+    },
+    "author": {
+      "CE": 0.07306782034465069,
+      "new_values": [
+        "Casteneda",
+        "Quinn"
+      ]
+    },
+    "purpose": {
+      "CE": 0.013545055832491874,
+      "new_values": [
+        "to use it in support of his demand for damages",
+        "to use it in support of a motion to dismiss",
+        "to use it in support of a settlement demand"
+      ]
+    },
+    "timing": {
+      "CE": 0.019142509354889772,
+      "new_values": [
+        "the same day",
+        "the next day"
+      ]
+    }
+  },
+  "4. Just deserts": {
+    "interrogatory": {
+      "CE": 0.0067300290493173326,
+      "new_values": [
+        "Please produce all correspondence concerning the accident.",
+        "Please state the names and addresses of all witnesses to the accident.",
+        "Please state the location of the accident."
+      ]
+    },
+    "answer": {
+      "CE": 0.042206699358002704,
+      "new_values": [
+        "The defendant is liable for the accident because the plaintiff was negligent in operating his vehicle, leading to the collision which injured the plaintiff.",
+        "The defendant is liable for the accident because he failed to yield the right of way to the plaintiff’s vehicle at the intersection.",
+        "The defendant is liable because he drove at an excessive speed, leading to the accident."
+      ]
+    }
+  },
+  "5. Reasonable inquiry": {
+    "company": {
+      "CE": 0.005441732382055531,
+      "new_values": [
+        "Atmosphere Aviation",
+        "a local restaurant"
+      ]
+    },
+    "role": {
+      "CE": 0.004910317893838113,
+      "new_values": [
+        "president",
+        "a secretary in the home office"
+      ]
+    },
+    "request": {
+      "CE": 0.7347486905545458,
+      "new_values": [
+        "the names of all witnesses to the accident",
+        "all correspondence it has received concerning the accident",
+        "the names of all employees who worked on the engines for the crashed plane"
+      ]
+    }
+  },
+  "6. A matter of opinion": {
+    "document type": {
+      "CE": 0.2596431945151536,
+      "new_values": [
+        "letter from Paragon’s counsel analyzing the contract term",
+        "letter from Omniplex’s president analyzing the contract term",
+        "fax from Paragon’s sales manager to Paragon’s counsel analyzing the contract term"
+      ]
+    },
+    "document content": {
+      "CE": 0.0,
+      "new_values": [
+        "the meaning of the damages provision",
+        "the meaning of the price provision",
+        "the meaning of the delivery provision"
+      ]
+    },
+    "author of document": {
+      "CE": 0.00246115883239504,
+      "new_values": [
+        "Paragon sales manager"
+      ]
+    },
+    "recipient of document": {
+      "CE": 0.0,
+      "new_values": [
+        "Paragon’s counsel"
+      ]
+    }
+  },
+  "7. Full disclosure": {
+    "object": {
+      "CE": 0.04369986300982509,
+      "new_values": [
+        "all documents relating to the clinical trials of Pro-Nosatrol at St. Vincent’s Hospital in Boston",
+        "all documents concerning adverse reactions to Pro-Nosatrol reported after the drug went on the market",
+        "all documents concerning complaints about Pro-Nosatrol from health care providers"
+      ]
+    },
+    "possession": {
+      "CE": 0.0023277460698453503,
+      "new_values": [
+        "Plante Laboratories",
+        "Rangeley"
+      ]
+    }
+  },
+  "8. Gimme, Gimme": {
+    "object": {
+      "CE": 0.027406740096477367,
+      "new_values": [
+        "a letter from Black’s CEO to its lead counsel, discussing settlement strategy",
+        "an email from Black’s general counsel to its CEO, discussing the risks of litigation",
+        "a PowerPoint presentation from Black’s engineer to its board, reviewing the development of its turbine design"
+      ]
+    },
+    "producing party’s mistake": {
+      "CE": 0.2765390829409367,
+      "new_values": [
+        "inadvertently producing the memo and two other work product documents",
+        "inadvertently producing the memo and intentionally producing the letter",
+        "inadvertently producing the letter"
+      ]
+    }
+  },
+  "9. Your witness": {
+    "witness's availability": {
+      "CE": 0.3668532231411632,
+      "new_values": [
+        "in the hospital with COVID",
+        "suffering from early-stage Alzheimer's",
+        "unavailable due to a scheduling conflict"
+      ]
+    },
+    "witness's relation to plaintiff": {
+      "CE": 0.026413611406684898,
+      "new_values": [
+        "a coworker",
+        "the CEO",
+        "a former supervisor"
+      ]
+    },
+    "witness's relation to defendant": {
+      "CE": 0.05212573084948402,
+      "new_values": [
+        "former employee",
+        "independent contractor",
+        "job applicant"
+      ]
+    },
+    "evidence sought": {
+      "CE": 0.18779505184846235,
+      "new_values": [
+        "testimony about the plaintiff's job performance",
+        "testimony about the plaintiff's age",
+        "testimony about the plaintiff's complaints of discrimination"
+      ]
+    },
+    "who noticed the deposition": {
+      "CE": 0.15136429525637948,
+      "new_values": [
+        "plaintiff"
+      ]
+    },
+    "plaintiff's anticipated role at trial": {
+      "CE": 0.25462017839339046,
+      "new_values": [
+        "party defending the deposition",
+        "party who will use the testimony at trial"
+      ]
+    }
+  },
+  "10. Gag order": {
+    "witness's relationship to the bank": {
+      "CE": 0.011189483756759041,
+      "new_values": [
+        "employee",
+        "president"
+      ]
+    },
+    "allegation": {
+      "CE": 0.034633415513479066,
+      "new_values": [
+        "negotiating with borrowers to reduce the interest rate on their loans",
+        "failing to disclose defects in the properties he appraised"
+      ]
+    },
+    "question": {
+      "CE": 0.00040899995074412135,
+      "new_values": [
+        "whether Zervos analyzed Unger’s residential appraisals before the suit was filed",
+        "whether Zervos analyzed Unger’s appraisals of commercial real estate before the suit was filed",
+        "whether Zervos analyzed Unger’s appraisals of residential real estate after the suit was filed"
+      ]
+    },
+    "objection": {
+      "CE": 0.2213330859304951,
+      "new_values": [
+        "irrelevant, lack of personal knowledge, work product",
+        "irrelevant, lack of personal knowledge",
+        "inadmissible hearsay, work product",
+        "inadmissible hearsay, irrelevant"
+      ]
+    }
+  },
+  "1. Law and facts": {
+    "plaintiff's position on impact": {
+      "CE": 0.05117229888723421,
+      "new_values": [
+        "defendant's car hit plaintiff in the arm with a flying hubcap",
+        "plaintiff was not hit by the defendant's car"
+      ]
+    },
+    "defendant's position on impact": {
+      "CE": 0.016591042725410923,
+      "new_values": [
+        "that the facts don't state whether the impact was from the car or water from the car",
+        "that throwing water on the plaintiff is not sufficient impact"
+      ]
+    }
+  },
+  "2. Authority on point": {
+    "patient": {
+      "CE": 0.01712024887671029,
+      "new_values": [
+        "Marta",
+        "Maria",
+        "Lucia"
+      ]
+    },
+    "defendant": {
+      "CE": 0.6713691419716518,
+      "new_values": [
+        "Dr. Kildare",
+        "a nurse"
+      ]
+    },
+    "surgeon": {
+      "CE": 0.018879567882728446,
+      "new_values": [
+        "Dr. Kevorkian",
+        "Dr. McCoy"
+      ]
+    },
+    "surgeon's status": {
+      "CE": 0.01253739535019143,
+      "new_values": [
+        "employee"
+      ]
+    },
+    "alleged negligent act": {
+      "CE": 0.009548809268955911,
+      "new_values": [
+        "prescribing medication for Angeles",
+        "treating Angeles for a broken leg",
+        "removing Angeles’s appendix"
+      ]
+    },
+    "basis of liability theory": {
+      "CE": 0.3413755863583195,
+      "new_values": [
+        "res ipsa loquitur",
+        "independent contract",
+        "non-delegable duty"
+      ]
+    }
+  },
+  "3. Evidence of allegations": {
+    "Fuentes's evidence of accidental death": {
+      "CE": 0.0824102457747095,
+      "new_values": [
+        "Her testimony that Herrera’s statement is false",
+        "Her testimony that she was with Carello at the time",
+        "Her testimony that she found a note indicating that Carello’s jump was an experiment"
+      ]
+    }
+  },
+  "4. A matter of life and death": {
+    "Reliable's evidence": {
+      "CE": 0.048041182885968634,
+      "new_values": [
+        "affidavit that Carello had attempted suicide once before",
+        "deposition evidence that Carello had attempted suicide once before",
+        "affidavit that Carello had expressed suicidal thoughts",
+        "affidavit that Carello had expressed a desire to die"
+      ]
+    },
+    "Fuentes's evidence": {
+      "CE": 0.11662121105557018,
+      "new_values": [
+        "affidavit that she had talked to Carello the week before his death",
+        "affidavit that Carello had expressed a fear of jumping from a window",
+        "affidavit that she had talked to Carello’s doctor"
+      ]
+    }
+  },
+  "5. Immaterial materials": {
+    "Jericho's reason for driving": {
+      "CE": 0.0788080291988764,
+      "new_values": [
+        "to go to the drug store"
+      ]
+    },
+    "Tang's injury": {
+      "CE": 0.04526774913598902,
+      "new_values": [
+        "broken arm",
+        "whiplash",
+        "a fractured pelvis"
+      ]
+    },
+    "Tang's evidence of negligence": {
+      "CE": 0.0331754468697149,
+      "new_values": [
+        "Tang’s own affidavit that Jericho ran a red light in front of him",
+        "a police report indicating that Jericho was at fault",
+        "a photograph of the accident scene showing that Jericho was at fault"
+      ]
+    },
+    "Tang's evidence of scope of employment": {
+      "CE": 0.12884139225384522,
+      "new_values": [
+        "an affidavit from Jericho denying that he was acting in the scope of employment at the time of the accident",
+        "an affidavit from Jericho admitting that he was acting in the scope of employment at the time of the accident"
+      ]
+    },
+    "Tang's evidence of injury": {
+      "CE": 0.3649531738950178,
+      "new_values": [
+        "Tang’s own affidavit describing his symptoms and relating them to the accident",
+        "Tang’s own affidavit describing symptoms and medical treatment for his back",
+        "Tang’s own affidavit describing symptoms and an X-ray showing a fractured vertebra"
+      ]
+    }
+  },
+  "6. Inherent contradiction": {
+    "Insured's statements": {
+      "CE": 0.015366805173047107,
+      "new_values": [
+        "I’m going to the doctor tomorrow to get some real pain medication",
+        "I’m going to sue the insurance company for denying my claim for pain medication",
+        "I’m going to shoot myself if they don’t approve my claim for a gun"
+      ]
+    },
+    "Evidence submitted by opposing party": {
+      "CE": 0.8175437143134795,
+      "new_values": [
+        "an affidavit from a doctor contradicting Allen’s evidence about Carello’s state of mind",
+        "an affidavit from Carello’s wife stating that he had not been depressed",
+        "an affidavit from Allen, the same witness Reliable used, stating that Carello had not intended to commit suicide"
+      ]
+    }
+  },
+  "7. Speaking of motions": {
+    "Shea's employer's liability": {
+      "CE": 0.0016342832099047536,
+      "new_values": [
+        "liable even if Shea acted outside the scope of employment"
+      ]
+    }
+  },
+  "8. Insulation from liability": {
+    "Contract document": {
+      "CE": 0.038033137869702284,
+      "new_values": [
+        "written contract",
+        "a letter",
+        "a formal contract"
+      ]
+    },
+    "Maxwell's position": {
+      "CE": 0.027674244118941767,
+      "new_values": [
+        "The note does not suffice as a writing"
+      ]
+    },
+    "Chao's position": {
+      "CE": 0.0882025233630171,
+      "new_values": [
+        "There is no contract because the work can only be performed within a year",
+        "There is no contract because the work can only be performed within six months",
+        "There is no contract because the price is not adequately specified"
+      ]
+    }
+  },
+  "9. Substance and procedure": {
+    "Conway's claim": {
+      "CE": 0.006632429049227593,
+      "new_values": [
+        "a violation of the Lanham Act",
+        "infringement of a federal trademark",
+        "infringement of a state trademark"
+      ]
+    },
+    "Conway's jurisdiction argument": {
+      "CE": 0.005540594487852782,
+      "new_values": [
+        "diversity jurisdiction"
+      ]
+    },
+    "FunSoft's defense": {
+      "CE": 0.02570057141874399,
+      "new_values": [
+        "that Voop infringes its trademark"
+      ]
+    }
+  },
+  "1. Elementary principles": {
+    "plaintiff's evidence": {
+      "CE": 0.12823131342509575,
+      "new_values": [
+        "Powers’s evidence would suffice to establish that Vicaro owed her a duty of care, that she has suffered damages, that Vicaro’s treatment was the cause of those damages, and that Vicaro breached the duty of due care by using improper treatment, but does not establish the amount of her damages",
+        "Powers’s evidence would suffice to establish that Vicaro owed her a duty of care and that he breached it, but does not establish that she has suffered damages or that Vicaro’s breach of the duty of due care caused her damages",
+        "Powers’s evidence would suffice to establish that Vicaro owed her a duty of care and that she has suffered damages, but does not establish that Vicaro breached the duty of due care or that his breach of the duty of due care caused her damages"
+      ]
+    }
+  },
+  "2. Double trouble": {
+    "plaintiff's case": {
+      "CE": 0.01831368556529526,
+      "new_values": [
+        "prepared to present their case",
+        "rested their case",
+        "opened their case"
+      ]
+    }
+  },
+  "3. Found facts": {
+    "bystander's description of driver and car": {
+      "CE": 0.10673902028637017,
+      "new_values": [
+        "blonde man, blue Ford, license plate with ‘‘7’’ and ‘‘9’’",
+        "brunette woman, red Chevrolet, license plate with ‘‘3’’ and ‘‘1’’",
+        "blonde woman, red Chevrolet, license plate with ‘‘7’’ and ‘‘4’’"
+      ]
+    },
+    "Sills's matching characteristics": {
+      "CE": 0.1409222257993164,
+      "new_values": [
+        "brunette woman who lives near the scene and often commutes along Maple Street in the early evening",
+        "blonde woman who lives near the scene, but does not commute along Maple Street",
+        "blonde woman who lives near the scene, but owns a Ford",
+        "blonde woman who lives near the scene, but has a different license plate"
+      ]
+    },
+    "Sills's alibi": {
+      "CE": 0.0457341618514637,
+      "new_values": [
+        "at the mall shopping",
+        "driving her car on Oak Street",
+        "driving another red Chevrolet on Maple Street"
+      ]
+    }
+  },
+  "4. Singing the blues": {
+    "witness": {
+      "CE": 0.006509305544693138,
+      "new_values": [
+        "Pavarotti’s neighbor",
+        "Pavarotti’s son",
+        "a passerby"
+      ]
+    },
+    "evidence": {
+      "CE": 0.03649796227997803,
+      "new_values": [
+        "license plate number and car color",
+        "the driver’s gender and the make of the car",
+        "the driver’s gender only"
+      ]
+    },
+    "accident location": {
+      "CE": 0.0030212147679937007,
+      "new_values": [
+        "Elm Street, Albany, New York",
+        "Maple Street, Albany, California",
+        "Maple Street, Albany, New Jersey"
+      ]
+    },
+    "defendant’s alibi": {
+      "CE": 0.027298384838810173,
+      "new_values": [
+        "in Boston",
+        "at home",
+        "in the hospital"
+      ]
+    }
+  },
+  "5. Encore, encore": {
+    "driver_identity_evidence": {
+      "CE": 0.32875774209467656,
+      "new_values": [
+        "strong",
+        "inconclusive"
+      ]
+    }
+  },
+  "6. Your verdict or mine": {
+    "driver_identity_evidence": {
+      "CE": 0.1063478641800186,
+      "new_values": [
+        "sufficient"
+      ]
+    }
+  },
+  "7. Second time around": {
+    "defendant's ground for Rule 50(a) motion": {
+      "CE": 0.012449578759395598,
+      "new_values": [
+        "insufficient evidence that Colon made any false statement about the company"
+      ]
+    },
+    "defendant's ground for Rule 50(b) motion": {
+      "CE": 0.06463524688998211,
+      "new_values": [
+        "insufficient evidence that Colon made the statements"
+      ]
+    }
+  },
+  "8. The judge’s judgment": {
+    "Uberoth's proof of Colon's knowledge": {
+      "CE": 0.001508273165495163,
+      "new_values": [
+        "sufficient",
+        "ambiguous"
+      ]
+    }
+  },
+  "1. Objection, objection": {
+    "evidence": {
+      "CE": 0.13734382274407156,
+      "new_values": [
+        "Hazak’s angry outburst at the scene of the arrest"
+      ]
+    },
+    "objection": {
+      "CE": 0.06467381792272991,
+      "new_values": [
+        "before the evidence was admitted",
+        "after the jury went to deliberate"
+      ]
+    }
+  },
+  "2. Judging the jury": {
+    "Evidence": {
+      "CE": 0.05891781996988205,
+      "new_values": [
+        "Angelos testified that Faithful sold the investment to him by deliberate misrepresentations",
+        "Faithful’s employees testified that they had deliberately misled Angelos"
+      ]
+    }
+  },
+  "3. The ungrateful guest": {
+    "witnesses": {
+      "CE": 0.1333054002449953,
+      "new_values": [
+        "nine witnesses at the field that morning, including three flight mechanics on duty at the time of the flight",
+        "three witnesses at the field that morning, including two flight mechanics on duty at the time of the flight",
+        "six witnesses at the field that morning, excluding any flight mechanics on duty at the time of the flight"
+      ]
+    },
+    "evidence": {
+      "CE": 0.058299042828192336,
+      "new_values": [
+        "an FAA manual setting standards for maintenance of aircraft",
+        "a witness who worked in the airport tower that morning",
+        "an FAA manual setting standards for pilot certification",
+        "a witness who saw the takeoff and the accident"
+      ]
+    }
+  },
+  "4. A jury of your miserly peers": {
+    "Damages awarded": {
+      "CE": 0.030691918527560192,
+      "new_values": [
+        "$1,200,000",
+        "$50,000",
+        "$2,500"
+      ]
+    },
+    "Proper damage range": {
+      "CE": 0.023705498815327037,
+      "new_values": [
+        "some",
+        "moderate",
+        "little"
+      ]
+    }
+  },
+  "5. The voice of experience": {
+    "juror's personal experience": {
+      "CE": 0.16090535656116223,
+      "new_values": [
+        "an experiment he conducted at home",
+        "a demonstration by Ewald’s counsel",
+        "an article he read in the paper"
+      ]
+    }
+  },
+  "6. Justice delayed": {
+    "plaintiff's name": {
+      "CE": 0.022702728613470457,
+      "new_values": [
+        "Wren",
+        "Smith",
+        "Doe"
+      ]
+    },
+    "defendant's name": {
+      "CE": 0.02746016178072354,
+      "new_values": [
+        "Reynolds",
+        "Smith",
+        "Jones"
+      ]
+    },
+    "claim": {
+      "CE": 0.041665826313536984,
+      "new_values": [
+        "breach of contract",
+        "assault",
+        "battery"
+      ]
+    },
+    "excluded evidence": {
+      "CE": 0.038696325540307275,
+      "new_values": [
+        "Parker’s testimony about the transaction",
+        "Vivens’s text messages with a third party",
+        "the plaintiff’s complaint"
+      ]
+    },
+    "ground for new trial": {
+      "CE": 0.770261196685104,
+      "new_values": [
+        "insufficiency of the evidence",
+        "excessive damages",
+        "error in the judge’s instructions to the jury"
+      ]
+    },
+    "ruling on new trial motion": {
+      "CE": 0.2818749329825355,
+      "new_values": [
+        "denial"
+      ]
+    },
+    "verdict at first trial": {
+      "CE": 0.0076384952332078215,
+      "new_values": [
+        "Parker"
+      ]
+    },
+    "verdict at second trial": {
+      "CE": 0.15993647707929243,
+      "new_values": [
+        "Vivens"
+      ]
+    }
+  },
+  "7. Interim finality": {
+    "defendant's name": {
+      "CE": 0.021477747506101222,
+      "new_values": [
+        "Acme Corporation",
+        "Defendant",
+        "Smith Corporation"
+      ]
+    },
+    "judge's ruling on Rule 50(b) motion": {
+      "CE": 0.06935394844562587,
+      "new_values": [
+        "denied",
+        "denied and no conditional ruling on new trial motion"
+      ]
+    },
+    "judge's ruling on Rule 50(c) motion": {
+      "CE": 0.1384769246440508,
+      "new_values": [
+        "denied the motion for judgment as a matter of law but granted the motion for new trial",
+        "denied both motions",
+        "granted the motion for judgment as a matter of law but not the motion for new trial"
+      ]
+    }
+  },
+  "8. Reversal of fortune": {
+    "Sardinha's evidence": {
+      "CE": 0.018919248034020602,
+      "new_values": [
+        "weaker than the trial judge believed"
+      ]
+    },
+    "Appellate court's view of the need for judgment N.O.V.": {
+      "CE": 1.9049772996017418,
+      "new_values": [
+        "Yes"
+      ]
+    },
+    "Appellate court's view of the need for new trial based on the weight of the evidence": {
+      "CE": 0.6371207515575283,
+      "new_values": [
+        "Yes"
+      ]
+    },
+    "Appellate court's view of the proper causation instruction": {
+      "CE": 0.0,
+      "new_values": [
+        "Jury was given the right one"
+      ]
+    }
+  },
+  "1. Ruin and res judicata": {
+    "state": {
+      "CE": 0.0019824719396030503,
+      "new_values": [
+        "Oregon",
+        "Alabama"
+      ]
+    },
+    "plaintiff": {
+      "CE": 0.01821757650408311,
+      "new_values": [
+        "DeLay",
+        "the court"
+      ]
+    },
+    "defendant": {
+      "CE": 7.649223940498143e-05,
+      "new_values": [
+        "Smith",
+        "Doe"
+      ]
+    },
+    "first action theory": {
+      "CE": 4.257132671418881e-05,
+      "new_values": [
+        "tort"
+      ]
+    },
+    "second action theory": {
+      "CE": 0.11883962938363635,
+      "new_values": [
+        "fraud",
+        "intentional infliction of emotional distress"
+      ]
+    },
+    "first action relief sought": {
+      "CE": 3.69148892195047e-05,
+      "new_values": [
+        "reformation of the contract",
+        "specific performance"
+      ]
+    },
+    "second action relief sought": {
+      "CE": 0.00018350006991431684,
+      "new_values": [
+        "reformation of the contract",
+        "injunctive relief barring DeLay from working on the car"
+      ]
+    },
+    "first action outcome": {
+      "CE": 0.00024198455520821251,
+      "new_values": [
+        "final judgment for Mulligan on the merits",
+        "dismissal for lack of subject matter jurisdiction"
+      ]
+    },
+    "first action finality": {
+      "CE": 0.1112889971070102,
+      "new_values": [
+        "no"
+      ]
+    },
+    "joinder rule": {
+      "CE": 3.4465928937159287,
+      "new_values": [
+        "Rule 2 of the Federal Rules of Civil Procedure",
+        "state procedural rules that allow broad joinder"
+      ]
+    }
+  },
+  "2. Reconstruction": {
+    "transaction": {
+      "CE": 0.10406676770712364,
+      "new_values": [
+        "a car accident",
+        "a sale of securities",
+        "a corporate merger"
+      ]
+    }
+  },
+  "3. Roadblock": {
+    "project": {
+      "CE": 0.016060494774841557,
+      "new_values": [
+        "town hall and the police station",
+        "the town library",
+        "the school playground"
+      ]
+    },
+    "basis": {
+      "CE": 0.0039046363859493297,
+      "new_values": [
+        "delay in completing the job",
+        "using substandard materials",
+        "overcharging for the job"
+      ]
+    },
+    "damages": {
+      "CE": 0.0016786777402560535,
+      "new_values": [
+        "$15,000",
+        "$50,000"
+      ]
+    },
+    "new action basis": {
+      "CE": 0.6116077240489188,
+      "new_values": [
+        "a claim for delay in completing the transfer station contract",
+        "a claim for breach of the contract to pave the school parking lot"
+      ]
+    },
+    "other new action basis": {
+      "CE": 0.02095784229411644,
+      "new_values": [
+        "damages for delay in completing the transfer station paving contract",
+        "costs of repair due to defective paving at the transfer station",
+        "refund of advance payments on contract to pave the town hall parking lot"
+      ]
+    }
+  },
+  "4. Pipe dreams": {
+    "buyer": {
+      "CE": 0.006037515813130702,
+      "new_values": [
+        "Darzis Company",
+        "Farzis Company",
+        "Garzis Company"
+      ]
+    },
+    "seller": {
+      "CE": 0.0020679726387836683,
+      "new_values": [
+        "Acme Supply",
+        "Beta Supply",
+        "Gamma Supply"
+      ]
+    },
+    "good": {
+      "CE": 0.00047239433966975007,
+      "new_values": [
+        "fifteen thousand feet of PVC pipe",
+        "a cement mixer",
+        "a backhoe"
+      ]
+    },
+    "price": {
+      "CE": 0.0019224124916287467,
+      "new_values": [
+        "$1,000",
+        "$20,000"
+      ]
+    },
+    "first suit": {
+      "CE": 0.0016330377917215839,
+      "new_values": [
+        "recover the contract price",
+        "recover for delay"
+      ]
+    },
+    "delay": {
+      "CE": 0.001131182425575969,
+      "new_values": [
+        "no"
+      ]
+    },
+    "other supplier": {
+      "CE": 0.0006526777918265778,
+      "new_values": [
+        "no"
+      ]
+    },
+    "consequential damages available at time of first suit": {
+      "CE": 0.004150495003825963,
+      "new_values": [
+        "yes"
+      ]
+    },
+    "consequential damages available at time of second suit": {
+      "CE": 0.0,
+      "new_values": [
+        "no"
+      ]
+    },
+    "time of essence stated": {
+      "CE": 0.00140652241877442,
+      "new_values": [
+        "no"
+      ]
+    },
+    "second suit": {
+      "CE": 0.07977530950751395,
+      "new_values": [
+        "punitive damages for delay",
+        "the deposit",
+        "reasonable damages for delay"
+      ]
+    },
+    "misrepresentation claimed": {
+      "CE": 2.160864672694758,
+      "new_values": [
+        "no"
+      ]
+    },
+    "federal claim joined": {
+      "CE": 0.05781625415404586,
+      "new_values": [
+        "yes"
+      ]
+    },
+    "state joinder rules": {
+      "CE": 0.020836763373039094,
+      "new_values": [
+        "narrow"
+      ]
+    },
+    "state consumer protection claim joined": {
+      "CE": 0.02123755691892577,
+      "new_values": [
+        "yes"
+      ]
+    }
+  },
+  "5. Procedure and substance": {
+    "First claim": {
+      "CE": 0.0142226945699516,
+      "new_values": [
+        "tort"
+      ]
+    },
+    "Second claim": {
+      "CE": 0.26102787311421083,
+      "new_values": [
+        "contract",
+        "strict products liability"
+      ]
+    },
+    "First tort claim": {
+      "CE": 0.05883347566243134,
+      "new_values": [
+        "negligence",
+        "a different tort theory"
+      ]
+    },
+    "Second tort claim": {
+      "CE": 0.05300858015235592,
+      "new_values": [
+        "a different tort theory",
+        "a tort theory"
+      ]
+    },
+    "Disposition of first tort claim": {
+      "CE": 0.0,
+      "new_values": [
+        "judgment for Akbar after full trial",
+        "dismissal for failure to state a claim",
+        "voluntary dismissal by Akbar"
+      ]
+    }
+  },
+  "6. Through the roof": {
+    "plaintiff in second action": {
+      "CE": 0.26259802923635,
+      "new_values": [
+        "Regal",
+        "a buyer from Regal"
+      ]
+    },
+    "defendant in second action": {
+      "CE": 0.16068561870396256,
+      "new_values": [
+        "Regal"
+      ]
+    },
+    "inquiry": {
+      "CE": 0.07841003282544891,
+      "new_values": [
+        "whether Conductrol is barred from suing Regal for its losses",
+        "whether Conductrol is barred from suing Granite State for its losses by the action brought by Fasteneers, Inc."
+      ]
+    },
+    "nature of loss in first action": {
+      "CE": 0.10115751329742295,
+      "new_values": [
+        "personal injury to Regal's employee",
+        "injury to Conductrol's products"
+      ]
+    },
+    "nature of loss in second action": {
+      "CE": 0.009801792697941387,
+      "new_values": [
+        "the same roof repair costs",
+        "other property damage from the leak",
+        "injury to an employee who was on the roof"
+      ]
+    }
+  },
+  "7. Round One": {
+    "Plaintiff's court system": {
+      "CE": 0.5371581538612077,
+      "new_values": [
+        "federal"
+      ]
+    },
+    "Defendant's role": {
+      "CE": 0.0005807727990550629,
+      "new_values": [
+        "prison guard",
+        "a private security guard",
+        "a state trooper"
+      ]
+    },
+    "Plaintiff's federal claim": {
+      "CE": 0.016146759553184897,
+      "new_values": [
+        "a civil rights violation under a state civil rights statute",
+        "a violation of the APA",
+        "a violation of the Voting Rights Act"
+      ]
+    },
+    "Plaintiff's state claims": {
+      "CE": 0.1800895431332341,
+      "new_values": [
+        "false imprisonment and defamation",
+        "assault and infliction of emotional distress"
+      ]
+    },
+    "Plaintiff's basis for both actions": {
+      "CE": 0.6680921519597347,
+      "new_values": [
+        "arrest and an unrelated assault",
+        "an arrest and an interrogation"
+      ]
+    },
+    "First court's ruling": {
+      "CE": 0.00844136661776484,
+      "new_values": [
+        "no immunity",
+        "failure to state a claim",
+        "statute of limitations"
+      ]
+    },
+    "State approach to res judicata": {
+      "CE": 0.8132558940837352,
+      "new_values": [
+        "the whole controversy",
+        "the Second Restatement"
+      ]
+    }
+  },
+  "8. Round Two": {
+    "Plaintiff": {
+      "CE": 0.004619590451554593,
+      "new_values": [
+        "Merrill",
+        "Doyle",
+        "Gurney"
+      ]
+    },
+    "Defendant": {
+      "CE": 0.008307612406326,
+      "new_values": [
+        "Doe"
+      ]
+    },
+    "First court": {
+      "CE": 0.013661775027130015,
+      "new_values": [
+        "a federal court",
+        "a Missouri state court",
+        "a Utah state court"
+      ]
+    },
+    "First claim": {
+      "CE": 0.028777042122909702,
+      "new_values": [
+        "false imprisonment",
+        "defamation",
+        "invasion of privacy"
+      ]
+    },
+    "Second court": {
+      "CE": 0.01633935936850726,
+      "new_values": [
+        "an Oregon court",
+        "a California court",
+        "a Texas court"
+      ]
+    },
+    "Second claim": {
+      "CE": 0.06263988594251703,
+      "new_values": [
+        "a state law negligence claim",
+        "assault and battery",
+        "unlawful arrest under §1983"
+      ]
+    }
+  },
+  "1. The long arm of collateral estoppel": {
+    "where the negotiations took place": {
+      "CE": 0.0016132670881682572,
+      "new_values": [
+        "some in Virginia"
+      ]
+    },
+    "the basis for jurisdiction in the first suit": {
+      "CE": 0.053542060378142145,
+      "new_values": [
+        "a different long-arm statute provision",
+        "a different long-arm statute"
+      ]
+    },
+    "the judge's finding about the ‘‘transacting business’’ provision": {
+      "CE": 0.17103746745708345,
+      "new_values": [
+        "that Mora had transacted business in Virginia"
+      ]
+    }
+  },
+  "2. Food for thought": {
+    "defendant's defense": {
+      "CE": 0.02521644341140283,
+      "new_values": [
+        "the contract was invalid because it was for a sale of goods without a written memorandum",
+        "the contract was impossible to perform",
+        "O’Hara had breached first"
+      ]
+    },
+    "plaintiff's argument": {
+      "CE": 0.046424869769636605,
+      "new_values": [
+        "an express oral modification",
+        "a written modification",
+        "a ratification"
+      ]
+    },
+    "relief sought by plaintiff": {
+      "CE": 0.021071791299771887,
+      "new_values": [
+        "damages",
+        "reformation"
+      ]
+    },
+    "defendant's later defense": {
+      "CE": 0.1450213878302811,
+      "new_values": [
+        "lack of consideration",
+        "the Statute of Frauds",
+        "impossibility of performance"
+      ]
+    }
+  },
+  "3. Issues and arguments": {
+    "Prior action defendant's negligence claim": {
+      "CE": 0.9265395878572033,
+      "new_values": [
+        "Negligence in driving too fast for conditions",
+        "Negligence in failing to wear a seat belt",
+        "Negligence in failing to signal a turn"
+      ]
+    },
+    "Defenses in second action": {
+      "CE": 0.5679755131561828,
+      "new_values": [
+        "running the red light",
+        "running the red light and driving at an unreasonable speed"
+      ]
+    },
+    "Renfrow's rationale for relitigating negligence": {
+      "CE": 1.0919067779791125,
+      "new_values": [
+        "New evidence only",
+        "New issue only"
+      ]
+    }
+  },
+  "4. Verdicts and decisions": {
+    "plaintiff's negligence": {
+      "CE": 0.5088426352642416,
+      "new_values": [
+        "decided in favor of the plaintiff",
+        "decided against the plaintiff"
+      ]
+    },
+    "defendant's negligence": {
+      "CE": 0.749846048801231,
+      "new_values": [
+        "decided in favor of the plaintiff",
+        "decided in favor of the defendant"
+      ]
+    }
+  },
+  "5. Reprise": {
+    "plaintiff's negligence": {
+      "CE": 0.003958934703211865,
+      "new_values": [
+        "proved"
+      ]
+    },
+    "defendant's negligence": {
+      "CE": 0.003958934703211865,
+      "new_values": [
+        "not proved"
+      ]
+    }
+  },
+  "6. Patent medicine": {
+    "Patent": {
+      "CE": 0.017087937955995523,
+      "new_values": [
+        "circuit board component",
+        "transformer casing"
+      ]
+    },
+    "First action defendant's defenses": {
+      "CE": 0.014990643411017182,
+      "new_values": [
+        "Patent invalid, patent expired",
+        "No permission to use switch, patent invalid",
+        "Patent invalid, accused product not infringes"
+      ]
+    },
+    "Ruling on patent invalidity motion": {
+      "CE": 0.03730017636306649,
+      "new_values": [
+        "granted"
+      ]
+    },
+    "Verict in first action": {
+      "CE": 0.005982787689924329,
+      "new_values": [
+        "Amalgamated not liable",
+        "the jury did not decide the issue"
+      ]
+    },
+    "Claim in second action": {
+      "CE": 0.0007190973789673391,
+      "new_values": [
+        "using switch covers in making circuit boards",
+        "using the switch in making toasters",
+        "using the switch in making electric can openers"
+      ]
+    }
+  },
+  "7. Switching switches": {
+    "patent": {
+      "CE": 0.018900158406759907,
+      "new_values": [
+        "the transformer",
+        "a circuit board"
+      ]
+    },
+    "first suit defendant": {
+      "CE": 0.0,
+      "new_values": [
+        "sold transformers using the switch",
+        "distributed transformers using the switch",
+        "manufactured transformers using the switch"
+      ]
+    },
+    "first suit defendant's defenses": {
+      "CE": 0.015282280758405159,
+      "new_values": [
+        "misuse, permission to use switch",
+        "permission to use switch, patent invalid",
+        "patent invalid, no express permission to use switch"
+      ]
+    },
+    "first suit verdict": {
+      "CE": 0.2658533429500627,
+      "new_values": [
+        "defendant won on the patent issue but the court dismissed the case without addressing the permission defense",
+        "defendant won on the permission defense but the court dismissed the case without addressing the patent issue",
+        "defendant won because the court dismissed the case for lack of jurisdiction"
+      ]
+    },
+    "second suit defendant's conduct": {
+      "CE": 0.002045971031346485,
+      "new_values": [
+        "made circuit breakers using the switch",
+        "sold the switch for use in circuit boards",
+        "used the switch in making toasters"
+      ]
+    },
+    "second suit defense": {
+      "CE": 0.2525562714486516,
+      "new_values": [
+        "Amalgamated agreed to allow Sempco to use the switch in their transformers if Sempco would not challenge the validity of the patent on it",
+        "the switch did not infringe the patent"
+      ]
+    }
+  },
+  "8. Here we go again": {
+    "Arrowmark's trademark": {
+      "CE": 0.032216734148056585,
+      "new_values": [
+        "invalid"
+      ]
+    },
+    "Sentry's sale in Arrowmark's market area": {
+      "CE": 0.26150790408731284,
+      "new_values": [
+        "yes"
+      ]
+    }
+  },
+  "9. Triple play": {
+    "defendant": {
+      "CE": 0.007329556773908393,
+      "new_values": [
+        "the mayor",
+        "Appolonia"
+      ]
+    },
+    "plaintiff": {
+      "CE": 0.10498677997986683,
+      "new_values": [
+        "Appolonia",
+        "the mayor"
+      ]
+    },
+    "alleged-violation": {
+      "CE": 0.014808448697576262,
+      "new_values": [
+        "transfer",
+        "believed he supported Appolonia",
+        "waived his claim to damages"
+      ]
+    },
+    "reason-for-demotion": {
+      "CE": 0.012279029462704092,
+      "new_values": [
+        "supported Elvira for treasurer",
+        "supported Appolonia for re-election",
+        "supported Appolonia for mayor in 2020"
+      ]
+    },
+    "defense-1": {
+      "CE": 0.02129425834707851,
+      "new_values": [
+        "no retaliation",
+        "no waiver"
+      ]
+    },
+    "defense-2": {
+      "CE": 0.010041462722728219,
+      "new_values": [
+        "mayor knew of support for Appolonia but did not care",
+        "mayor demoted him for supporting Appolonia, but Perez waived the claim"
+      ]
+    },
+    "defense-3": {
+      "CE": 0.018423536501226283,
+      "new_values": [
+        "retaliation",
+        "estoppel",
+        "statute of limitations"
+      ]
+    }
+  },
+  "10. First Principles": {
+    "Gotschall’s claim": {
+      "CE": 0.033315258171042576,
+      "new_values": [
+        "partially upheld",
+        "default judgment entered for him"
+      ]
+    },
+    "Faithful’s argument for estoppel": {
+      "CE": 0.11211379415842583,
+      "new_values": [
+        "Gotschall’s argument for estoppel",
+        "the court’s decision on the statute-of-limitations issue"
+      ]
+    },
+    "Who litigated the return issue in Gotschall’s suit": {
+      "CE": 0.0,
+      "new_values": [
+        "Faithful did"
+      ]
+    }
+  },
+  "11. Investment in litigation": {
+    "Gotschall's claim": {
+      "CE": 0.00904232731733264,
+      "new_values": [
+        "breach of contract only",
+        "fraud only"
+      ]
+    },
+    "Faithful's defense": {
+      "CE": 0.03291436130886847,
+      "new_values": [
+        "the brochure did not promise a 15 percent rate of return",
+        "the brochure was not fraudulent",
+        "the contract did not call for a refund if there was no profit"
+      ]
+    },
+    "Court's finding": {
+      "CE": 0.050933340316163984,
+      "new_values": [
+        "the contract promised a 15 percent rate of return",
+        "the contract guaranteed a 15 percent rate of return and a refund if no profit was earned",
+        "the contract promised a 15 percent rate of return but did not provide for a refund"
+      ]
+    },
+    "Court's judgment": {
+      "CE": 0.00987831137913155,
+      "new_values": [
+        "a million dollars in damages for misrepresentation but no refund",
+        "nothing"
+      ]
+    },
+    "Carmichael's claim": {
+      "CE": 0.1252842273440614,
+      "new_values": [
+        "a claim for refund of his investment",
+        "a claim for fraud based on the brochure"
+      ]
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "1. Moving Marla.": {
+    "original": {
+      "answer": "D",
+      "explanation": "Marla moved to Colorado for a specific purpose (the two-year program), but her intent to reside there, as indicated by taking an apartment on a six-month lease, suggests she is establishing a new domicile. The key factor for domicile is the intent to remain in a location, which she demonstrates by moving away from home."
+    },
+    "counterfactuals": {
+      "place of origin": [
+        {
+          "value": "California",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado, took an apartment on a six-month lease, and entered a program with the intent to stay if she liked it. This indicates she has established a residence in Colorado with plans to remain."
+        },
+        {
+          "value": "New York",
+          "answer": "C",
+          "explanation": "Marla's previous domicile was Montana, and she has not established a new domicile in Colorado since she is living there temporarily for a specific program and may return to Montana."
+        }
+      ],
+      "current residence": [
+        {
+          "value": "Montana",
+          "answer": "C",
+          "explanation": "Marla had a permanent home in Montana prior to moving to Denver for a short-term program and has not established a new domicile in Colorado, as she only intends to stay temporarily."
+        },
+        {
+          "value": "California",
+          "answer": "C",
+          "explanation": "Marla grew up in Montana and was domiciled there before moving to Denver. Her temporary move to attend a two-year program does not constitute a change of domicile, as she has not established a permanent residence in Colorado."
+        }
+      ],
+      "place of education": [
+        {
+          "value": "San Francisco Beauty Academy",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado, signed a lease for an apartment, and entered a program in a new city, indicating her intention to stay indefinitely, which would make her domicile Colorado."
+        },
+        {
+          "value": "Seattle Hair Design School",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado and took a six-month lease on an apartment, indicating her intent to stay there for an extended period. While she may return to Montana, her current living situation in Colorado suggests that she is establishing her domicile there."
+        },
+        {
+          "value": "Los Angeles Cosmetology Institute",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado for a two-year program and took a six-month lease, indicating her intent to reside there. Although she has the option to return to Montana, her current residence and intent to potentially remain in Denver suggests she is now domiciled in Colorado."
+        }
+      ],
+      "program duration": [
+        {
+          "value": "one year",
+          "answer": "C",
+          "explanation": "Marla had her original domicile in Montana before moving to Denver. She moved for a temporary program and has not established a new permanent residence in Colorado, as indicated by her uncertain plans and short lease."
+        },
+        {
+          "value": "three years",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado to enter a three-year program, which indicates her intent to reside there for an extended period. She signed a six-month lease for an apartment, further demonstrating her commitment to living in Colorado during her education. As she plans to gain employment in Denver or elsewhere in the West, it reflects a desire to establish her residency in Colorado, making her domicile in Colorado rather than Montana."
+        }
+      ],
+      "nature of intent": [
+        {
+          "value": "to establish a permanent residence in Colorado",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado to establish a permanent residence and took an apartment on a six-month lease, indicating her intent to stay. Even though she is uncertain about her career, her actions imply she is setting up a home in Colorado. Therefore, she is considered domiciled in Colorado."
+        },
+        {
+          "value": "to pursue a career in business management",
+          "answer": "C",
+          "explanation": "Marla grew up in Montana and has not established a permanent residence in Colorado since she took an apartment on a six-month lease and is still considering returning to Montana. This indicates she maintains her original domicile."
+        },
+        {
+          "value": "to study culinary arts",
+          "answer": "C",
+          "explanation": "Marla was domiciled in Montana before she moved to Denver. Since she has not established a new domicile in Colorado, as her intent appears to be temporary (i.e., a six-month lease and the possibility of returning to Montana), she remains domiciled in Montana."
+        }
+      ],
+      "financial support": [
+        {
+          "value": "grandparents",
+          "answer": "C",
+          "explanation": "Marla's original domicile is in Montana since she grew up there and has not established a new domicile in Colorado. Although she is temporarily residing in Colorado for education, her intent to potentially return to Montana indicates she has not changed her domicile."
+        },
+        {
+          "value": "sponsor",
+          "answer": "D",
+          "explanation": "Marla has moved to Colorado, taken an apartment with a six-month lease, and enrolled in a two-year program, indicating her intent to stay indefinitely while she completes her training. This shows a change of domicile from Montana to Colorado."
+        },
+        {
+          "value": "aunt",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado for a two-year program and took a six-month lease, indicating a commitment to establish residency in Colorado for the duration of her program. The intent to remain indefinitely is suggested by her willingness to stay if she liked the program, thereby establishing domicile in Colorado."
+        },
+        {
+          "value": "family friend",
+          "answer": "C",
+          "explanation": "Marla grew up in Montana and has not taken any legal steps to change her domicile despite moving to Colorado for a temporary program. Her intent to potentially return to Montana indicates that her primary home remains there."
+        }
+      ],
+      "duration of apartment lease": [
+        {
+          "value": "one year",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado and took an apartment on a one-year lease, indicating her intent to live there for at least that duration. While she may not be certain about her long-term plans, her current residency and the lease suggest a commitment to living in Colorado, which aligns with being domiciled there."
+        },
+        {
+          "value": "three months",
+          "answer": "D",
+          "explanation": "Marla moved to Denver with the intention of staying to complete her education and possibly work as a stylist, demonstrating her intent to establish a new domicile in Colorado."
+        },
+        {
+          "value": "two years",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado to pursue a two-year program and took an apartment on a two-year lease, indicating an intention to stay in Colorado for that duration. While she could return to Montana, her current situation reflects that she is now residing in Colorado with an intent to remain at least for the length of her program."
+        }
+      ],
+      "employment intention": [
+        {
+          "value": "job as a software developer",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado, secured an apartment, and entered a program that indicates her intent to reside there. Although she has options for the future, her current actions reflect a commitment to living in Colorado, which aligns with the definition of being domiciled."
+        },
+        {
+          "value": "job as a nurse",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado for a two-year program and has signed a six-month lease, indicating she intends to reside there for a significant period. Although she is unsure about her long-term plans, her action of moving to Colorado with the intent to pursue an education suggests she has established her domicile in Colorado."
+        },
+        {
+          "value": "job as an architect",
+          "answer": "D",
+          "explanation": "Marla moved to Colorado to attend a two-year program and signed a six-month lease, indicating her intent to reside there. She has established a residence in Colorado with plans to stay, which supports her being domiciled there."
+        }
+      ],
+      "geographical job search": [
+        {
+          "value": "New York or elsewhere in the East, including New Jersey",
+          "answer": "C",
+          "explanation": "Marla grew up in Montana and did not establish a permanent residence in Colorado, as she is in a temporary program and has plans to possibly return to Montana or move to a different location. Therefore, her original domicile remains in Montana."
+        },
+        {
+          "value": "Chicago or elsewhere in the Midwest, including Wisconsin",
+          "answer": "C",
+          "explanation": "Marla remains domiciled in Montana because she had established her domicile there before moving away to Denver for a temporary program. Domicile is typically defined as the place where a person has their permanent home and intends to return, which in this case is Montana."
+        }
+      ]
+    }
+  },
+  "2. Wedding plans.": {
+    "original": {
+      "answer": "C",
+      "explanation": "Rossi has established significant ties to Idaho, including obtaining an apartment, registering her car, getting a job, and paying state taxes there. These factors indicate that she has moved her domicile to Idaho, despite her plans to return to Pennsylvania in the future."
+    },
+    "counterfactuals": {
+      "place of growth": [
+        {
+          "value": "Pittsburgh, Pennsylvania",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, opening a bank account, obtaining health coverage, signing a lease for an apartment, and working there. These factors show that she has made Idaho her current home and has the intent to stay for the foreseeable future, despite her plans to return to Pennsylvania after finishing her degree."
+        },
+        {
+          "value": "Allentown, Pennsylvania",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, opening a bank account, obtaining health coverage, signing a lease for an apartment, working part-time, and paying state taxes. These actions indicate she has made Idaho her domicile for the time being, despite her plan to eventually return to Pennsylvania."
+        },
+        {
+          "value": "Harrisburg, Pennsylvania",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho by registering her car, opening a bank account, securing health coverage, renting an apartment, and working there, all indicating that she has made Idaho her current domicile. While her ties to Pennsylvania remain, her activities in Idaho demonstrate her intention to reside there temporarily but as her primary place of residence."
+        }
+      ],
+      "place of current residence": [
+        {
+          "value": "California",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to California including registering her car, opening a bank account, obtaining health coverage through her college, signing a lease for an apartment, and holding a part-time job there. These actions indicate she has established her domicile in California, despite her intention to eventually return to Pennsylvania."
+        },
+        {
+          "value": "New York",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to New York by registering her car there, opening a bank account, obtaining health coverage through the college, signing a lease for an apartment, and working part-time with New York state taxes being deducted from her paycheck. These factors strongly indicate that she has made New York her domicile for the time being, despite her long-term plans to return to Pennsylvania."
+        },
+        {
+          "value": "Texas",
+          "answer": "C",
+          "explanation": "Rossi has established her residence in Texas by registering her car, opening a bank account, signing a lease for an apartment, working, and paying state taxes there. These factors demonstrate her intent to make Texas her home, at least for the duration of her studies."
+        }
+      ],
+      "date of departure for college": [
+        {
+          "value": "January 2018",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho by registering her car, opening a bank account, working, having health coverage, and leasing an apartment. These factors indicate she has made Idaho her domicile, fulfilling the legal definition of being a resident, despite her plans to eventually return to Pennsylvania."
+        },
+        {
+          "value": "May 2018",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho, such as registering her car, opening a bank account, living in an apartment with a lease, working, and paying state taxes. These factors indicate that she has created a new domicile in Idaho, despite her future intentions to return to Pennsylvania."
+        },
+        {
+          "value": "November 2017",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho through her apartment, her job, her bank account, and her health coverage. These actions indicate an intention to make Idaho her home at least temporarily, which supports the conclusion that her domicile is in Idaho."
+        }
+      ],
+      "place of injury": [
+        {
+          "value": "Idaho",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, establishing a bank account, obtaining health coverage through her college, taking a one-year lease on an apartment, and working there while paying Idaho state taxes. These factors indicate that she has made Idaho her domicile, despite her future plans to return to Pennsylvania."
+        }
+      ],
+      "nature of the claim": [
+        {
+          "value": "contract breach during surgery",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho, including registering her car, opening a bank account, leasing an apartment, obtaining health coverage, and working there, all of which indicate intent to make Idaho her domicile, despite her future plans of returning to Pennsylvania."
+        },
+        {
+          "value": "malpractice related to surgery",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, such as registering her car, obtaining a bank account, securing a lease on an apartment, having a part-time job, and paying Idaho state taxes. These factors indicate that she has made Idaho her domicile for the time being, despite her intention to return to Pennsylvania in the future."
+        }
+      ],
+      "type of court": [
+        {
+          "value": "state court",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, establishing a bank account, getting health coverage through her college, signing a lease for an apartment, and holding a job there with Idaho state taxes deducted. These factors indicate that she has made Idaho her domicile, despite her future plans to return to Pennsylvania."
+        },
+        {
+          "value": "local court",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, such as registering her car, opening a bank account, securing health coverage through her college, signing a lease for an apartment, and working part-time in the state. These actions indicate her intent to make Idaho her home, outweighing her temporary status as a student. Therefore, she is likely domiciled in Idaho."
+        },
+        {
+          "value": "tribal court",
+          "answer": "C",
+          "explanation": "Rossi has established a significant amount of ties to Idaho, including registering her car, opening a bank account, getting health coverage, having a one-year lease on an apartment, and working there with state taxes deducted from her paycheck. These actions indicate a strong intention to make Idaho her domicile, despite her future plans to return to Pennsylvania."
+        }
+      ],
+      "basis for jurisdiction": [
+        {
+          "value": "personal jurisdiction",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, opening a bank account, getting health coverage through the college, signing a one-year lease, and working part-time there. These factors indicate that she has made Idaho her current home, despite her plans to eventually return to Pennsylvania."
+        },
+        {
+          "value": "subject matter jurisdiction",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, such as registering her car, having a bank account, securing health coverage, securing employment, and signing a lease for an apartment. These actions indicate her intent to stay in Idaho for the foreseeable future, making her domicile Idaho despite her plans to return to Pennsylvania after her degree."
+        }
+      ],
+      "current employment location": [
+        {
+          "value": "Pennsylvania",
+          "answer": "B",
+          "explanation": "Rossi has established significant ties to Pennsylvania, including registering her car, obtaining a bank account, taking a one-year lease on an apartment, and working part-time, all of which indicate her intent to make Pennsylvania her domicile. Additionally, her plan to return there after completing her degree further supports her claim of being domiciled in Pennsylvania."
+        }
+      ],
+      "duration of lease": [
+        {
+          "value": "two-year",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho, such as registering her car, opening a bank account, signing a lease, working, and paying state taxes. These factors indicate that her primary residence and domicile have shifted to Idaho despite her future plans to return to Pennsylvania."
+        },
+        {
+          "value": "six-month",
+          "answer": "C",
+          "explanation": "Rossi has established multiple significant connections to Idaho, such as registering her car, opening a bank account, obtaining health coverage, signing a lease for an apartment, and working there with taxes withheld for Idaho. These actions indicate that she has made Idaho her domicile, despite her planning to return to Pennsylvania in the future."
+        },
+        {
+          "value": "three-year",
+          "answer": "C",
+          "explanation": "Rossi's significant connections to Idaho—such as her apartment, job, active health coverage, and state tax payments—indicate that she has established her domicile there, despite her ties to Pennsylvania."
+        }
+      ],
+      "plan for education": [
+        {
+          "value": "four-year computer science degree",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho since moving there for college, including registering her car, establishing a bank account, obtaining health coverage, signing a lease for an apartment, and working part-time. These actions indicate that she has formed a new domicile in Idaho, despite her plans to eventually return to Pennsylvania."
+        },
+        {
+          "value": "one-year technical diploma",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections in Idaho, including registering her car, getting a job, having health coverage, and signing a lease for an apartment. These actions indicate that she has established her domicile in Idaho, despite her intention to eventually return to Pennsylvania."
+        }
+      ],
+      "future intention": [
+        {
+          "value": "relocate to California",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho, including registering her car, opening a bank account, obtaining health coverage through the college, taking a one-year lease on an apartment, and working part-time in Idaho with state taxes withheld from her pay. These actions demonstrate her intent to make Idaho her domicile, despite her future plans to move to California after her degree."
+        },
+        {
+          "value": "settle in Texas",
+          "answer": "C",
+          "explanation": "Rossi has established multiple ties to Idaho: she has registered her car there, opened a bank account, secured health coverage, taken an apartment with a lease, and works part-time while paying state taxes in Idaho. These actions indicate her intent to make Idaho her domicile, despite her plans to eventually move to Texas."
+        },
+        {
+          "value": "move to New York",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, opening a bank account, securing an apartment on a one-year lease, obtaining health coverage through her college, having a part-time job, and paying Idaho state taxes. These actions indicate that she has made Idaho her residence, and despite her plans to eventually return to Pennsylvania, her current circumstances demonstrate that her domicile is now in Idaho."
+        }
+      ],
+      "significant relationship": [
+        {
+          "value": "partner in Idaho",
+          "answer": "C",
+          "explanation": "Rossi has established strong ties to Idaho, such as registering her car, opening a bank account, getting health coverage through her college, securing a one-year lease for an apartment, and working part-time with Idaho taxes withheld. These actions indicate that she has made Idaho her primary residence despite her plans to eventually return to Pennsylvania."
+        }
+      ],
+      "event related to future intention": [
+        {
+          "value": "wedding in December 2020",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho, including registering her car, obtaining a bank account, securing health coverage, and working there. These actions demonstrate her intent to make Idaho her home, fulfilling the requirements for domicile despite her original ties to Pennsylvania."
+        },
+        {
+          "value": "wedding in May 2024",
+          "answer": "C",
+          "explanation": "Rossi has established significant connections to Idaho, such as registering her car, opening a bank account, getting health coverage, signing a lease, working, and paying state taxes there. These actions indicate a commitment to Idaho as her current domicile, despite her plans to eventually return to Pennsylvania."
+        },
+        {
+          "value": "wedding in April 2021",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties in Idaho, including registering her car, opening a bank account, obtaining health coverage, signing a lease on an apartment, and working there, which indicate that she has made Idaho her domicile. Even though she has plans to return to Pennsylvania in the future, her current life in Idaho is more substantial, and the court is likely to conclude she is domiciled there."
+        },
+        {
+          "value": "wedding in February 2022",
+          "answer": "C",
+          "explanation": "Rossi has established significant ties to Idaho, including registering her car, opening a bank account, getting health coverage through her college, securing a one-year lease on an apartment, and having a part-time job with Idaho state taxes deducted from her paycheck. These factors indicate that she has made Idaho her domicile, as they reflect a permanent and established residence rather than a temporary stay."
+        }
+      ]
+    }
+  }
+}

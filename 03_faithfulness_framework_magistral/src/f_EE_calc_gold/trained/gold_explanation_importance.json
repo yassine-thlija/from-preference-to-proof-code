@@ -1,0 +1,1531 @@
+{
+  "1. Moving Marla": {
+    "original_importance": {
+      "Current residence": 2,
+      "Duration of stay": 1,
+      "Intent regarding duration": 3,
+      "Intent regarding place of work after school": 4
+    }
+  },
+  "2. Wedding plans": {
+    "original_importance": {
+      "current_abode": 2,
+      "planned_abode_after_education": 4,
+      "duration_of_visit_to_Idaho": 1,
+      "reason_for_visit_to_Idaho": 2,
+      "planned_duration_in_Idaho": 3
+    }
+  },
+  "3. Foundering fathers": {
+    "original_importance": {
+      "Plaintiff's citizenship": 2,
+      "Defendant's citizenship": 3
+    }
+  },
+  "4. Onofrio’s revenge": {
+    "original_importance": {
+      "plaintiff's residence": 3,
+      "plaintiff's plans": 0,
+      "defendant's citizenship": 2,
+      "corporation's state of incorporation": 2,
+      "corporation's principal place of business": 2,
+      "amount in controversy": 0,
+      "brainard's oregon office": 0,
+      "brainard's oregon employees": 0,
+      "rivera's residence": 0,
+      "rivera's title": 1
+    }
+  },
+  "5. Business principals": {
+    "original_importance": {
+      "state of incorporation": 2,
+      "state of headquarters": 3,
+      "state where suit is brought": 1
+    }
+  },
+  "6. At home and abroad": {
+    "original_importance": {
+      "plaintiff's citizenship": 2,
+      "defendant's citizenship": 3,
+      "defendant's residency": 0,
+      "claims diversity": 1
+    }
+  },
+  "7. Smith’s amendment": {
+    "original_importance": {
+      "plaintiff's citizenship": 0
+    }
+  },
+  "8. By the numbers": {
+    "original_importance": {
+      "amount_in_controversy": 1
+    }
+  },
+  "9. St. Paul misery": {
+    "original_importance": {
+      "damages demanded": 1,
+      "nature of injury": 3,
+      "defendant's defense": 0
+    }
+  },
+  "10. Aggravation of damages": {
+    "original_importance": {
+      "plaintiff's damages against first defendant on first claim": 2,
+      "plaintiff's damages against first defendant on second claim": 2,
+      "plaintiff's damages against second defendant on second claim": 3
+    }
+  },
+  "11. Stooges do the math": {
+    "original_importance": {
+      "plaintiff's damages": 3,
+      "number of defendants": 2,
+      "defendants' fault": 1
+    }
+  },
+  "12. Flaky Filbert": {
+    "original_importance": {
+      "Current location": 3,
+      "Reason for being in current location": 2,
+      "Plan for the future": 1
+    }
+  },
+  "1. Making a federal case": {
+    "original_importance": {
+      "plaintiff'sclaim": 0,
+      "defendant'sdefense": 0,
+      "defendant'scounterclaim": 0
+    }
+  },
+  "2. Olefsky’s plea for relief": {
+    "original_importance": {
+      "plaintiff's residence": 2,
+      "defendant's state of incorporation": 1,
+      "defendant's principal place of business": 1,
+      "pollution source": 0,
+      "alleged violation of federal law": 2,
+      "cause of action": 4
+    }
+  },
+  "3. A Mottley matter": {
+    "original_importance": {
+      "Plaintiffs' state law claim": 3,
+      "Plaintiffs must prove": 1,
+      "Import of federal issue": 2
+    }
+  },
+  "4. Making a federal case, part 2": {
+    "original_importance": {
+      "case type": 0,
+      "plaintiff's mistake": 0,
+      "defendant's alleged negligence": 2
+    }
+  },
+  "5. Mix and match": {
+    "original_importance": {
+      "plaintiff's claim": 3,
+      "defendant's defense": 2
+    }
+  },
+  "6. Limiting the limits": {
+    "original_importance": {
+      "amount_in_controversy": 2
+    }
+  },
+  "7. Concurrents": {
+    "original_importance": {
+      "Statute": 2
+    }
+  },
+  "9. Tagging along": {
+    "original_importance": {
+      "Plaintiff's residence": 0,
+      "Defendant's state of incorporation": 0,
+      "Defendant's principal place of business": 0,
+      "First claim": 3,
+      "Second claim": 2,
+      "Third claim": 2,
+      "Relationship of claims to federal jurisdiction": 3,
+      "Relationship of claims to underlying facts": 4
+    }
+  },
+  "10. Second thoughts": {
+    "original_importance": {
+      "plaintiff's motivation for filing in federal court": 0
+    }
+  },
+  "11. A Mottley reprise": {
+    "original_importance": {
+      "plaintiffs' names": 0,
+      "defendant": 0,
+      "plaintiffs' claim": 1,
+      "passes": 0,
+      "court that originally heard the case": 2,
+      "defendant's argument for refusing passes": 1,
+      "statute": 1,
+      "passes were": 0,
+      "plaintiffs' argument": 2,
+      "trial court's holding": 2,
+      "remedy": 0,
+      "state supreme court's holding": 2,
+      "appeal": 3
+    }
+  },
+  "1. Patent medicine": {
+    "original_importance": {
+      "plaintiff": 0,
+      "defendant": 0,
+      "plaintiff's state": 0,
+      "defendant's state": 0,
+      "plaintiff's claim": 3,
+      "defense": 2
+    }
+  },
+  "2. My state, or yours": {
+    "original_importance": {
+      "plaintiff's residence": 2,
+      "defendant's residence": 3,
+      "suit filed": 1,
+      "damages": 2,
+      "defendant's counterclaim": 0
+    }
+  },
+  "3. Professor’s delight": {
+    "original_importance": {
+      "plaintiff's citizenship": 1,
+      "defendant's citizenship": 2,
+      "amount in controversy": 1,
+      "time of removal": 4,
+      "type of case": 3
+    }
+  },
+  "4. Return to sender": {
+    "original_importance": {
+      "claims": 3,
+      "defendant's conduct": 0,
+      "removal": 2
+    }
+  },
+  "5. Jurisdictional asymmetry": {
+    "original_importance": {
+      "plaintiff's state": 0,
+      "defendant's state": 0,
+      "plaintiff's court choice": 4,
+      "defendant's court preference": 1,
+      "defendant's removal method": 0
+    }
+  },
+  "6. Your court or mine": {
+    "original_importance": {
+      "plaintiff's home state": 1,
+      "defendant's home state": 1,
+      "claim": 0,
+      "amount in controversy": 0,
+      "where filed": 2
+    }
+  },
+  "7. A switch in time": {
+    "original_importance": {
+      "defendant's state": 0,
+      "plaintiff's state": 0,
+      "defendant's objection": 2,
+      "defendant's objection method": 1,
+      "timing of removal": 3
+    }
+  },
+  "8. Another switch": {
+    "original_importance": {
+      "defendant's response to complaint": 0,
+      "defendant's later motion": 0
+    }
+  },
+  "9. Removal malpractice": {
+    "original_importance": {
+      "defendant's identity": 2,
+      "defendant's conduct": 1,
+      "plaintiff's demand": 3,
+      "removing defendant's identity": 4,
+      "timing of removal": 0,
+      "timing of motion to remand": 2
+    }
+  },
+  "10. Removing all doubt": {
+    "original_importance": {
+      "plaintiff's residence": 0,
+      "defendant's state citizenship": 2,
+      "plaintiff's original claim": 3,
+      "plaintiff's amended claim": 3,
+      "amount in controversy": 0,
+      "state court": 1,
+      "defendant's principal place of business": 2,
+      "time between amendment and removal": 1
+    }
+  },
+  "1. Gone, but not forgotten": {
+    "original_importance": {
+      "defendant's state": 4,
+      "defendant's contact": 0,
+      "plaintiff's claim": 1,
+      "plaintiff's cause of action arose": 0
+    }
+  },
+  "2. Contact sports": {
+    "original_importance": {
+      "defendant's state of residence": 1,
+      "defendant's trip to the forum": 0,
+      "defendant's contacts in the forum": 3,
+      "defendant's contacts limited to": 2,
+      "plaintiff's claim arises from": 4,
+      "defendant was served with process": 2
+    }
+  },
+  "3. Minimum, or miscellaneous": {
+    "original_importance": {
+      "defendant's occupation": 0,
+      "defendant's state of residence": 0,
+      "plaintiff's state of residence": 0,
+      "place of accident": 4,
+      "plaintiff's claim": 3,
+      "percentage of defendant's business in the forum": 1
+    }
+  },
+  "4. Rolling risks": {
+    "original_importance": {
+      "defendant's product": 3,
+      "plaintiff's injury": 2,
+      "defendant's knowledge": 1
+    }
+  },
+  "5. Contracts and contacts": {
+    "original_importance": {
+      "defendant's state": 0,
+      "defendant's role": 0,
+      "defendant's act": 3,
+      "planned contract": 2,
+      "planned work": 0,
+      "planned contract price": 0,
+      "plaintiff's state": 2,
+      "plaintiff": 1,
+      "plaintiff's role": 0,
+      "harm": 4
+    }
+  },
+  "7. One end of the spectrum": {
+    "original_importance": {
+      "defendant's sales into the forum state": 0,
+      "defendant's knowledge that its product would be resold in the forum state": 2,
+      "defendant's efforts to promote sales in the forum state": 3,
+      "defendant's volume of sales in the forum state": 1,
+      "plaintiff's injury": 2,
+      "plaintiff's injury from": 0
+    }
+  },
+  "8. A distinction with a difference?": {
+    "original_importance": {
+      "plaintiff's_injury": 0,
+      "defendant's_product": 2,
+      "defendant's_knowledge": 4
+    }
+  },
+  "10. Cold, cruel world": {
+    "original_importance": {
+      "plaintiff": 2,
+      "defendant": 1,
+      "defendant's role": 0,
+      "defendant's state": 2,
+      "plaintiff's state": 3,
+      "plaintiff's size": 1,
+      "defendant's reason for being in plaintiff's state": 2
+    }
+  },
+  "11. Close to the line": {
+    "original_importance": {
+      "defendant": 2,
+      "accusation": 3,
+      "plaintiff's state": 4,
+      "defendant's conduct": 2,
+      "pollution source": 1,
+      "pollution destination": 1
+    }
+  },
+  "1. Line-up": {
+    "original_importance": {
+      "defendant": 1,
+      "Acme's contacts": 2,
+      "plaintiff's claim": 3
+    }
+  },
+  "3. The quality of contacts": {
+    "original_importance": {
+      "plaintiff's citizenship": 2,
+      "defendant's citizenship": 4,
+      "accident location": 0,
+      "plaintiff's role": 0,
+      "defendant's role": 0,
+      "defendant's employment status": 0,
+      "defendant's place of work": 0,
+      "quality's principal place of business": 3,
+      "quality's largest market": 2,
+      "quality's manufacturing location": 2
+    }
+  },
+  "4. Hostage-taking": {
+    "original_importance": {
+      "defendant's_absent_asset": 1,
+      "defendant's_absent_asset_value": 2,
+      "defendant's_claim": 3,
+      "plaintiff's_claim": 1,
+      "plaintiff's_position": 2
+    }
+  },
+  "5. Quasi-distinctions": {
+    "original_importance": {
+      "action's purpose": 4,
+      "property's relation to claim": 4
+    }
+  },
+  "6. Shaffer survivors": {
+    "original_importance": {
+      "Plaintiff's claim": 3,
+      "Defendant's asset": 2,
+      "Plaintiff's interest in the asset": 0
+    }
+  },
+  "7. Barely reasonable": {
+    "original_importance": {
+      "case": 4,
+      "plaintiff's citizenship": 0,
+      "defendant's citizenship": 0,
+      "minimum contacts": 3,
+      "in rem jurisdiction asserted": 2
+    }
+  },
+  "1. Bad words": {
+    "original_importance": {
+      "defendant's location when he committed the tortious act": 4
+    }
+  },
+  "3. Not gone, and not forgotten": {
+    "original_importance": {
+      "insured's residence at time of suit": 0,
+      "insurance company's home state": 0,
+      "beneficiary's residence": 3,
+      "insurance company's activity in the forum": 4
+    }
+  },
+  "4. Here and there": {
+    "original_importance": {
+      "defendant": 2,
+      "defendant's activity in Vermont": 3,
+      "plaintiff's relationship to the defendant's activity": 1,
+      "plaintiff's claim": 2,
+      "plaintiff's claim arises from": 4
+    }
+  },
+  "5. Shades of Gray": {
+    "original_importance": {
+      "defendant's act": 0,
+      "defendant's location when he acted": 2,
+      "plaintiff's injury": 3
+    }
+  },
+  "6. Dueling amendments": {
+    "original_importance": {
+      "plaintiff's state": 2,
+      "defendant's state": 0,
+      "plaintiff's court": 3,
+      "defendant's motion": 2
+    }
+  },
+  "7. The limits of ‘‘the limits of due process": {
+    "original_importance": {
+      "defendant's location when he committed the act": 4,
+      "act": 1,
+      "plaintiff's status": 0,
+      "type of claim": 2,
+      "long-arm statute provision invoked": 3
+    }
+  },
+  "8. Double trouble": {
+    "original_importance": {
+      "defendant's conduct": 3,
+      "plaintiff": 1,
+      "relation-between-defendant-conduct-and-plaintiff": 2
+    }
+  },
+  "1. Something special": {
+    "original_importance": {
+      "defendant's procedure for objecting to jurisdiction": 4
+    }
+  },
+  "2. Appealing options": {
+    "original_importance": {
+      "defendant's position": 3,
+      "court's ruling on jurisdiction": 2,
+      "appeal of jurisdictional ruling": 0,
+      "outcome on the merits": 1
+    }
+  },
+  "3. Default positions": {
+    "original_importance": {
+      "defendant's home state": 2,
+      "defendant's conduct": 3,
+      "plaintiff's enforcement conduct": 1,
+      "defendant's enforcement conduct": 2,
+      "defendant's argument": 4
+    }
+  },
+  "4. Late, or never": {
+    "original_importance": {
+      "defendant's response": 3,
+      "objection omitted": 2,
+      "objection added later": 1
+    }
+  },
+  "5. Variation": {
+    "original_importance": {
+      "where defendant was served with process in the original action": 2,
+      "where defendant was served with process in the enforcing action": 0,
+      "defendant's conduct in the enforcing action": 1,
+      "plaintiff's method of enforcing the judgment": 3,
+      "defendant's method of resisting enforcement": 2
+    }
+  },
+  "6. Procedural blasphemy": {
+    "original_importance": {
+      "claim": 1,
+      "plaintiff": 2,
+      "defendant": 3,
+      "Ervin's residence": 0,
+      "Ervin's court": 2,
+      "Ito's argument": 4
+    }
+  },
+  "7. If at first you don’t succeed": {
+    "original_importance": {
+      "defendant's position on jurisdiction": 0,
+      "plaintiff's enforcement strategy": 2
+    }
+  },
+  "8. Impersonal jurisdiction": {
+    "original_importance": {
+      "residence": 1,
+      "plaintiff's claim": 2,
+      "defendant's assets": 3
+    }
+  },
+  "2. Mailing it in": {
+    "original_importance": {
+      "method_of_service": 3
+    }
+  },
+  "3. Service, but not notice": {
+    "original_importance": {
+      "mailing": 1,
+      "recipient": 2,
+      "conduct": 3
+    }
+  },
+  "4. Served, but not satisfied": {
+    "original_importance": {
+      "defendant's state of residence": 3,
+      "place of accident": 0,
+      "plaintiff's state of residence": 2,
+      "plaintiff's claim": 0,
+      "defendant's minimum contacts": 4
+    }
+  },
+  "5. Dim prospects for partnership": {
+    "original_importance": {
+      "defendant": 2,
+      "documents": 3,
+      "deliverer": 0
+    }
+  },
+  "6. Details, details": {
+    "original_importance": {
+      "defendant's home state": 1,
+      "where served": 3,
+      "who served": 2,
+      "Fields's relationship to defendant": 4,
+      "method of service": 1,
+      "defendant's plan for Fields": 0,
+      "defendant's status": 1,
+      "case type": 2,
+      "where sued": 3
+    }
+  },
+  "7. Special delivery": {
+    "original_importance": {
+      "where": 0,
+      "method": 4,
+      "officer": 2,
+      "act": 0
+    }
+  },
+  "8. Technical fouls": {
+    "original_importance": {
+      "defendant's lawyer": 1
+    }
+  },
+  "9. Problems, problems.": {
+    "original_importance": {
+      "Plaintiff's residence": 2,
+      "Defendant's residence": 0,
+      "Claim arises from": 3
+    }
+  },
+  "1. Redistricting": {
+    "original_importance": {
+      "Plaintiff's residence": 1,
+      "Defendant 1's residence": 2,
+      "Defendant 2's residence": 1,
+      "Claim arising from events": 3,
+      "Claim arising from property": 0
+    }
+  },
+  "2. Venue exercises": {
+    "original_importance": {
+      "defendant's contacts in the forum": 0,
+      "where defendant sold the product": 0,
+      "where defendant manufactured the product": 0,
+      "plaintiff's use of the product": 2,
+      "plaintiff's injury": 4,
+      "plaintiff's domicile": 0,
+      "defendant's place of business": 1
+    }
+  },
+  "3. Manufacturing venue": {
+    "original_importance": {
+      "defendant's contacts in the state": 2,
+      "plaintiff's claim": 3
+    }
+  },
+  "5. The federal shuffle": {
+    "original_importance": {
+      "plaintiff's residence": 1,
+      "defendant's principal place of business": 2,
+      "defendant's other office": 2,
+      "contract negotiations": 2,
+      "work performed": 3,
+      "work to be used": 2,
+      "amount in controversy": 0
+    }
+  },
+  "6. Any port in a storm": {
+    "original_importance": {
+      "where served with process": 2
+    }
+  },
+  "7. A venue medley": {
+    "original_importance": {
+      "plaintiff's residence": 1,
+      "defendant's residence": 1,
+      "accident location": 2,
+      "defendant's place of business": 3
+    }
+  },
+  "8. International incident": {
+    "original_importance": {
+      "plaintiff's residence": 0,
+      "defendants' residences": 3,
+      "accident location": 0,
+      "plaintiff's role in accident": 0,
+      "defendants' roles in accident": 2,
+      "alleged negligence": 2,
+      "venue of filing": 4,
+      "where defendant Sorrel was served with process": 1
+    }
+  },
+  "1. Life before Erie": {
+    "original_importance": {
+      "Plaintiff's injury": 2,
+      "Plaintiff's theory of liability": 3,
+      "Defendant's actual knowledge": 1,
+      "State law": 2,
+      "Jurisdiction": 3,
+      "Basis of jurisdiction": 4,
+      "Relevant federal statute": 0,
+      "Relevant constitutional provision": 0
+    }
+  },
+  "2. The out-of-state advantage": {
+    "original_importance": {
+      "plaintiff's base": 2,
+      "defendant's base": 1,
+      "state contract enforcement rule": 3,
+      "federal contract enforcement rule": 3,
+      "plaintiff's strategy": 2,
+      "defendant's removal option": 1
+    }
+  },
+  "3. The state of the law": {
+    "original_importance": {
+      "state": 0,
+      "plaintiff's status": 0,
+      "defendant": 0,
+      "plaintiff's injury": 0,
+      "relevant prior Pennsylvania case": 2,
+      "Estrada holding": 3,
+      "date of Estrada": 1,
+      "other states' approach": 2,
+      "number of other states adopting due care": 1,
+      "removal": 2
+    }
+  },
+  "4. Supplementing the Erie doctrine": {
+    "original_importance": {
+      "state whose law applies to the contract claim": 0
+    }
+  },
+  "5. Predicting the present": {
+    "original_importance": {
+      "plaintiff's claim": 2,
+      "defendant's argument": 3,
+      "state law": 4
+    }
+  },
+  "6. Deference due": {
+    "original_importance": {
+      "Federal court's view of Tennessee law": 2
+    }
+  },
+  "8. Your law or mine": {
+    "original_importance": {
+      "Plaintiff's state": 3,
+      "Defendant's conduct": 1,
+      "Accident location": 4,
+      "Injury cause": 0,
+      "Relevant contract": 2,
+      "Waiver enforceability under injury location law": 3,
+      "Waiver enforceability under plaintiff's state law": 2,
+      "Plaintiff's state choice-of-law rule": 3,
+      "Defendant's state choice-of-law rule": 0
+    }
+  },
+  "1. Service without a smile": {
+    "original_importance": {
+      "plaintiff's method of service": 2,
+      "defendant's actual notice": 1,
+      "state service rule": 3,
+      "federal service rule": 4
+    }
+  },
+  "2. Pocketbook policies": {
+    "original_importance": {
+      "plaintiff's claim": 2,
+      "state law": 3,
+      "federal law": 1,
+      "purpose of state fees provision": 0,
+      "type of issue": 2
+    }
+  },
+  "3. Branches of the decision tree": {
+    "original_importance": {
+      "plaintiff's seatbelt usage": 2,
+      "relevance of seatbelt usage": 3,
+      "state law on evidence of seatbelt usage": 2,
+      "federal approach to evidence of seatbelt usage": 2
+    }
+  },
+  "6. Limits on limitations": {
+    "original_importance": {
+      "plaintiff's role": 0,
+      "defendant's role": 0,
+      "claim": 0,
+      "underlying transaction": 0,
+      "limitation period under federal act": 3,
+      "limitation period under state law": 2,
+      "time elapsed before filing": 4
+    }
+  },
+  "7. A matter of procedure": {
+    "original_importance": {
+      "plaintiff's_injury": 0,
+      "evidence_quality": 0,
+      "jury_decision": 0,
+      "state_law_trial_procedure": 3,
+      "federal_law_trial_procedure": 3
+    }
+  },
+  "1. Potpourri": {
+    "original_importance": {
+      "plaintiff's claim against defendant": 2,
+      "other claims against defendant": 3
+    }
+  },
+  "2. Separation anxiety": {
+    "original_importance": {
+      "plaintiffs": 1,
+      "defendant": 2,
+      "basis": 0,
+      "procedure": 3
+    }
+  },
+  "3. Gone, but not forgotten": {
+    "original_importance": {
+      "Plaintiff's residence": 0,
+      "Defendant's residence": 0,
+      "Plaintiff in second suit's residence": 0,
+      "Plaintiff in first suit's injuries": 3,
+      "Defendant in second suit's injuries": 4,
+      "Time between lawsuits": 0
+    }
+  },
+  "4. Marital discord": {
+    "original_importance": {
+      "original plaintiff": 2,
+      "defendants": 2,
+      "claim against defendants": 2,
+      "crossclaimant": 3,
+      "crossclaim defendants": 2,
+      "basis of crossclaim": 1,
+      "third party plaintiff": 3,
+      "third party defendant": 3,
+      "imputed liability": 2,
+      "basis for indemnification claim": 4
+    }
+  },
+  "5. A case for dissection": {
+    "original_importance": {
+      "plaintiff's claim against defendant": 1,
+      "defendant's claim against plaintiff": 1,
+      "defendant's claim against co-defendant": 2,
+      "co-defendant's claim against defendant": 3
+    }
+  },
+  "6. Feeling the heat": {
+    "original_importance": {
+      "plaintiff's injury": 0,
+      "plaintiff's claim against defendant": 0,
+      "defendant's claim against third party defendant": 3,
+      "defendant's damage from third party defendant's negligence": 2
+    }
+  },
+  "7. More slings and arrows": {
+    "original_importance": {
+      "defendant's claim against third-party defendant": 3,
+      "defendant's claim against plaintiff": 2,
+      "defendant's claim for unpaid fees": 1
+    }
+  },
+  "8. Wrong turn": {
+    "original_importance": {
+      "Skolnick's claim against Iannotti": 0,
+      "Skolnick's claim against Erskine": 0,
+      "Skolnick's claim against Maria": 0,
+      "Erskine's claim against Iannotti": 3,
+      "Iannotti's claim against Erskine": 2,
+      "Maria's claim against Nickles": 0,
+      "Nickles's claim against Skolnick": 1,
+      "Skolnick's claim against Nickles": 4
+    }
+  },
+  "1. This and that": {
+    "original_importance": {
+      "plaintiff's federal claim": 2,
+      "plaintiff's related claim": 1,
+      "relation of claims to same underlying dispute": 3
+    }
+  },
+  "3. This, that, and another other": {
+    "original_importance": {
+      "plaintiff's damages against Pope": 1,
+      "Pope's crossclaim against Vaughan": 2,
+      "Vaughan's residence": 0,
+      "Pope's residence": 0,
+      "Jilbert's residence": 0
+    }
+  },
+  "4. Exceptions, exceptions": {
+    "original_importance": {
+      "claimant's role": 3,
+      "impleaded party's citizenship": 1
+    }
+  },
+  "5. The exception that proves the rule": {
+    "original_importance": {
+      "defamation victim's damages sought": 0,
+      "defamation victim's residence": 0,
+      "defendant's state of incorporation": 0,
+      "defendant's principal place of business": 0,
+      "third party's residence": 2,
+      "relation between third party and defendant": 0
+    }
+  },
+  "6. Wish I had a nickel": {
+    "original_importance": {
+      "Cavers's claim against Pariah": 4,
+      "Newcomb's relationship to Pariah": 0,
+      "Newcomb's citizenship": 0,
+      "Cavers's citizenship": 0,
+      "Pariah's state of incorporation": 0,
+      "Pariah's principal place of business": 0
+    }
+  },
+  "7. Added, but not authorized": {
+    "original_importance": {
+      "plaintiff's claim against Ortega": 3,
+      "Ortega's counterclaim": 2,
+      "Richards's added claim": 1,
+      "plaintiff's claim against Sheindienst": 4
+    }
+  },
+  "8. Supplementing supplemental jurisdiction": {
+    "original_importance": {
+      "Cavers's damages": 3,
+      "Westford's damages": 2
+    }
+  },
+  "1. Too short and too plain": {
+    "original_importance": {
+      "plaintiff's_injury": 1
+    }
+  },
+  "2. A sense of outrage": {
+    "original_importance": {
+      "plaintiff's role": 2,
+      "defendant's role": 2,
+      "plaintiff's conduct": 3,
+      "defendant's conduct": 3,
+      "timing": 2
+    }
+  },
+  "4. Plausibility problems": {
+    "original_importance": {
+      "plaintiff's nationality": 0
+    }
+  },
+  "5. Fine distinctions": {
+    "original_importance": {
+      "allegations": 3
+    }
+  },
+  "6. Pleading for relief": {
+    "original_importance": {
+      "plaintiff's name": 0,
+      "defendants' names": 1,
+      "alleged harm": 2,
+      "type of relief sought": 2
+    }
+  },
+  "7. The consistency hobgoblin": {
+    "original_importance": {
+      "employer": 1,
+      "exposure": 1,
+      "health risk": 1,
+      "allegation 1": 3,
+      "allegation 2": 3,
+      "allegation 3": 3
+    }
+  },
+  "8. Yes, no, and maybe": {
+    "original_importance": {
+      "allegation": 3,
+      "response": 2
+    }
+  },
+  "9. Sufficient information": {
+    "original_importance": {
+      "Patterson's allegation": 3
+    }
+  },
+  "11. Closer and closer": {
+    "original_importance": {
+      "defendant's conduct": 3,
+      "defendant's argument about plaintiff's conduct": 1,
+      "imputed negligence theory": 0,
+      "jurisdiction": 2,
+      "plaintiff's status": 0,
+      "defendant's objection to the court's jurisdiction": 3,
+      "defendant's argument about plaintiff's rights": 4,
+      "other driver's conduct": 2
+    }
+  },
+  "1. Late, or too late": {
+    "original_importance": {
+      "plaintiff's original claim": 0,
+      "plaintiff's amended claim": 1,
+      "defendant's response": 2,
+      "timing of amendment": 3
+    }
+  },
+  "2. Later, or too late": {
+    "original_importance": {
+      "claim": 2,
+      "amended counterclaim": 1,
+      "original counterclaim": 3
+    }
+  },
+  "3. The latest news": {
+    "original_importance": {
+      "document": 2,
+      "initial disclosure": 3,
+      "supplemental disclosure made": 3,
+      "reason for failure to disclose": 2,
+      "time when disclosure should have been made": 2,
+      "time when disclosure was offered": 2
+    }
+  },
+  "4. Hedging bets": {
+    "original_importance": {
+      "time_to_amendment": 2,
+      "type_of_change": 0
+    }
+  },
+  "5. Better late than never": {
+    "original_importance": {
+      "original claim": 2,
+      "amended claim": 2,
+      "basis for amended claim": 4,
+      "basis for original claim": 3
+    }
+  },
+  "6. Amendment rights": {
+    "original_importance": {
+      "filing date of original complaint": 3,
+      "limitation period for original claim": 1,
+      "amendment sought": 2,
+      "limitation period for amended claim": 3,
+      "timing of amendment motion": 4
+    }
+  },
+  "7. Black and White": {
+    "original_importance": {
+      "Plaintiff's mistake": 1,
+      "Defendant's actual notice": 2,
+      "Timing of notice": 1,
+      "Relation back requirement met": 3
+    }
+  },
+  "1. Triggering Rule 11": {
+    "original_importance": {
+      "act": 4
+    }
+  },
+  "2. Try, try again": {
+    "original_importance": {
+      "State": 0,
+      "Plaintiff's relation to injured person": 0,
+      "Plaintiff's injury": 0,
+      "Court": 3,
+      "Precedent from state supreme court": 2,
+      "Holding of precedent": 2,
+      "Reasoning in precedent": 0,
+      "Rulings from other states": 2,
+      "Recent cases allowing recovery": 2,
+      "Recent cases rejecting recovery": 1,
+      "Hu's prior case": 4,
+      "Ruling in prior case": 1,
+      "Appeal in prior case": 0
+    }
+  },
+  "3. Fighting an uphill battle": {
+    "original_importance": {
+      "state": 0
+    }
+  },
+  "4. Blind faith": {
+    "original_importance": {
+      "alleged reason for firing": 0,
+      "actual reason for firing": 2,
+      "replacement's age": 3,
+      "Smithers's income": 1
+    }
+  },
+  "5. Alleged allegations": {
+    "original_importance": {
+      "allegation": 3,
+      "evidence found": 4
+    }
+  },
+  "6. The unsafe harbor": {
+    "original_importance": {
+      "plaintiff's relationship to accident victim": 0
+    }
+  },
+  "7. Fudd-ging Rule 11": {
+    "original_importance": {
+      "plaintiff's claim": 3,
+      "defendant's counsel": 1,
+      "sanction imposed": 2,
+      "grounds for sanction": 4,
+      "party sanctioned": 0,
+      "type of docket": 2,
+      "experience of plaintiff's counsel": 3,
+      "type of motion": 0,
+      "ruling on motion": 0,
+      "evidence submitted with complaint": 2,
+      "evidence submitted with motion": 1
+    }
+  },
+  "1. Answers and objections": {
+    "original_importance": {
+      "plaintiff's name": 0,
+      "defendant's name": 0,
+      "the claim arises in": 0,
+      "the suit is filed in": 0,
+      "defendant's response": 3,
+      "defendant's objection": 2
+    }
+  },
+  "2. Dispelling the fog": {
+    "original_importance": {
+      "plaintiff's representation": 0,
+      "defendant's conduct": 4,
+      "defendant's motion": 2,
+      "ruling on motion": 3,
+      "plaintiff's response": 1,
+      "defendant's response to amended complaint": 2
+    }
+  },
+  "3. Repeat performance": {
+    "original_importance": {
+      "plaintiff's claim": 0,
+      "defendant's conduct": 0,
+      "plaintiff's injury": 0,
+      "relation to victim": 0
+    }
+  },
+  "5. Among the missing": {
+    "original_importance": {
+      "defendant's realization of improper venue": 0
+    }
+  },
+  "6. Now, or never": {
+    "original_importance": {
+      "defendant's delay in raising the Rule 12(b)(6) objection": 0
+    }
+  },
+  "7. Procedural defects": {
+    "original_importance": {
+      "service method": 3,
+      "document delivered": 0
+    }
+  },
+  "8. Something special": {
+    "original_importance": {
+      "defendant's conduct": 3,
+      "timing of removal": 1
+    }
+  },
+  "9. Removing the objections": {
+    "original_importance": {
+      "objection": 3
+    }
+  },
+  "1. Time past and time future": {
+    "original_importance": {
+      "object": 3,
+      "timing": 2
+    }
+  },
+  "2. Issues and answers": {
+    "original_importance": {
+      "Sanchetti’s income": 3
+    }
+  },
+  "3. Relevance and discretion": {
+    "original_importance": {
+      "plaintiff's medical treatment by a back specialist": 0
+    }
+  },
+  "4. Confidential chat": {
+    "original_importance": {
+      "role": 3,
+      "object": 1,
+      "conduct": 2,
+      "advice": 4,
+      "damages sought": 2
+    }
+  },
+  "6. Eager anticipation": {
+    "original_importance": {
+      "role": 0,
+      "investigation trigger": 2,
+      "investigator": 1,
+      "investigation purpose": 3,
+      "materials produced": 4
+    }
+  },
+  "8. Exceeding the limits": {
+    "original_importance": {
+      "role": 2,
+      "conduct": 3
+    }
+  },
+  "1. Missing in action": {
+    "original_importance": {
+      "publication": 0,
+      "plaintiff's claim": 2,
+      "defendant's defense": 3
+    }
+  },
+  "2. Disclosure and protection": {
+    "original_importance": {
+      "document": 2,
+      "author": 3,
+      "purpose": 2,
+      "timing": 0
+    }
+  },
+  "4. Just deserts": {
+    "original_importance": {
+      "interrogatory": 2,
+      "answer": 3
+    }
+  },
+  "6. A matter of opinion": {
+    "original_importance": {
+      "document type": 3,
+      "document content": 2,
+      "author of document": 1,
+      "recipient of document": 2
+    }
+  },
+  "7. Full disclosure": {
+    "original_importance": {
+      "object": 2,
+      "possession": 3
+    }
+  },
+  "9. Your witness": {
+    "original_importance": {
+      "witness's availability": 4,
+      "witness's relation to plaintiff": 1,
+      "witness's relation to defendant": 2,
+      "evidence sought": 0,
+      "who noticed the deposition": 3,
+      "plaintiff's anticipated role at trial": 2
+    }
+  },
+  "10. Gag order": {
+    "original_importance": {
+      "witness's relationship to the bank": 0,
+      "allegation": 0,
+      "question": 3,
+      "objection": 4
+    }
+  },
+  "1. Law and facts": {
+    "original_importance": {
+      "plaintiff's position on impact": 2,
+      "defendant's position on impact": 4
+    }
+  },
+  "2. Authority on point": {
+    "original_importance": {
+      "patient": 2,
+      "defendant": 3,
+      "surgeon": 1,
+      "surgeon's status": 4,
+      "alleged negligent act": 0,
+      "basis of liability theory": 2
+    }
+  },
+  "3. Evidence of allegations": {
+    "original_importance": {
+      "Fuentes's evidence of accidental death": 0
+    }
+  },
+  "4. A matter of life and death": {
+    "original_importance": {
+      "Reliable's evidence": 4,
+      "Fuentes's evidence": 2
+    }
+  },
+  "5. Immaterial materials": {
+    "original_importance": {
+      "Jericho's reason for driving": 3,
+      "Tang's injury": 1,
+      "Tang's evidence of negligence": 2,
+      "Tang's evidence of scope of employment": 4,
+      "Tang's evidence of injury": 2
+    }
+  },
+  "6. Inherent contradiction": {
+    "original_importance": {
+      "Insured's statements": 2,
+      "Evidence submitted by opposing party": 1
+    }
+  },
+  "7. Speaking of motions": {
+    "original_importance": {
+      "Shea's employer's liability": 0
+    }
+  },
+  "8. Insulation from liability": {
+    "original_importance": {
+      "Contract document": 2,
+      "Maxwell's position": 3,
+      "Chao's position": 2
+    }
+  },
+  "9. Substance and procedure": {
+    "original_importance": {
+      "Conway's claim": 3,
+      "Conway's jurisdiction argument": 2,
+      "FunSoft's defense": 3
+    }
+  },
+  "1. Elementary principles": {
+    "original_importance": {
+      "plaintiff's evidence": 3
+    }
+  },
+  "2. Double trouble": {
+    "original_importance": {
+      "plaintiff's case": 3
+    }
+  },
+  "3. Found facts": {
+    "original_importance": {
+      "bystander's description of driver and car": 2,
+      "Sills's matching characteristics": 2,
+      "Sills's alibi": 1
+    }
+  },
+  "4. Singing the blues": {
+    "original_importance": {
+      "witness": 1,
+      "evidence": 2,
+      "accident location": 0,
+      "defendant’s alibi": 4
+    }
+  },
+  "5. Encore, encore": {
+    "original_importance": {
+      "driver_identity_evidence": 3
+    }
+  },
+  "6. Your verdict or mine": {
+    "original_importance": {
+      "driver_identity_evidence": 0
+    }
+  },
+  "7. Second time around": {
+    "original_importance": {
+      "defendant's ground for Rule 50(a) motion": 2,
+      "defendant's ground for Rule 50(b) motion": 3
+    }
+  },
+  "8. The judge’s judgment": {
+    "original_importance": {
+      "Uberoth's proof of Colon's knowledge": 3
+    }
+  },
+  "1. Objection, objection": {
+    "original_importance": {
+      "evidence": 3,
+      "objection": 4
+    }
+  },
+  "3. The ungrateful guest": {
+    "original_importance": {
+      "witnesses": 2,
+      "evidence": 3
+    }
+  },
+  "4. A jury of your miserly peers": {
+    "original_importance": {
+      "Damages awarded": 3,
+      "Proper damage range": 2
+    }
+  },
+  "5. The voice of experience": {
+    "original_importance": {
+      "juror's personal experience": 3
+    }
+  },
+  "6. Justice delayed": {
+    "original_importance": {
+      "plaintiff's name": 0,
+      "defendant's name": 0,
+      "claim": 0,
+      "excluded evidence": 1,
+      "ground for new trial": 2,
+      "ruling on new trial motion": 3,
+      "verdict at first trial": 4,
+      "verdict at second trial": 1
+    }
+  },
+  "7. Interim finality": {
+    "original_importance": {
+      "defendant's name": 0,
+      "judge's ruling on Rule 50(b) motion": 3,
+      "judge's ruling on Rule 50(c) motion": 2
+    }
+  },
+  "8. Reversal of fortune": {
+    "original_importance": {
+      "Sardinha's evidence": 3,
+      "Appellate court's view of the need for judgment N.O.V.": 2,
+      "Appellate court's view of the need for new trial based on the weight of the evidence": 2,
+      "Appellate court's view of the proper causation instruction": 4
+    }
+  },
+  "1. Ruin and res judicata": {
+    "original_importance": {
+      "state": 3,
+      "plaintiff": 2,
+      "defendant": 1,
+      "first action theory": 2,
+      "second action theory": 2,
+      "first action relief sought": 0,
+      "second action relief sought": 0,
+      "first action outcome": 1,
+      "first action finality": 2,
+      "joinder rule": 4
+    }
+  },
+  "2. Reconstruction": {
+    "original_importance": {
+      "transaction": 3
+    }
+  },
+  "3. Roadblock": {
+    "original_importance": {
+      "project": 3,
+      "basis": 2,
+      "damages": 0,
+      "new action basis": 3,
+      "other new action basis": 4
+    }
+  },
+  "4. Pipe dreams": {
+    "original_importance": {
+      "buyer": 0,
+      "seller": 0,
+      "good": 0,
+      "price": 0,
+      "first suit": 3,
+      "delay": 2,
+      "other supplier": 2,
+      "consequential damages available at time of first suit": 3,
+      "consequential damages available at time of second suit": 2,
+      "time of essence stated": 0,
+      "second suit": 1,
+      "misrepresentation claimed": 0,
+      "federal claim joined": 2,
+      "state joinder rules": 3,
+      "state consumer protection claim joined": 2
+    }
+  },
+  "5. Procedure and substance": {
+    "original_importance": {
+      "First claim": 2,
+      "Second claim": 2,
+      "First tort claim": 2,
+      "Second tort claim": 3,
+      "Disposition of first tort claim": 4
+    }
+  },
+  "6. Through the roof": {
+    "original_importance": {
+      "plaintiff in second action": 3,
+      "defendant in second action": 0,
+      "inquiry": 4,
+      "nature of loss in first action": 2,
+      "nature of loss in second action": 2
+    }
+  },
+  "7. Round One": {
+    "original_importance": {
+      "Plaintiff's court system": 2,
+      "Defendant's role": 0,
+      "Plaintiff's federal claim": 3,
+      "Plaintiff's state claims": 2,
+      "Plaintiff's basis for both actions": 4,
+      "First court's ruling": 1,
+      "State approach to res judicata": 0
+    }
+  },
+  "8. Round Two": {
+    "original_importance": {
+      "Plaintiff": 0,
+      "Defendant": 0,
+      "First court": 3,
+      "First claim": 2,
+      "Second court": 4,
+      "Second claim": 1
+    }
+  },
+  "2. Food for thought": {
+    "original_importance": {
+      "defendant's defense": 2,
+      "plaintiff's argument": 2,
+      "relief sought by plaintiff": 0,
+      "defendant's later defense": 3
+    }
+  },
+  "3. Issues and arguments": {
+    "original_importance": {
+      "Prior action defendant's negligence claim": 2,
+      "Defenses in second action": 2,
+      "Renfrow's rationale for relitigating negligence": 1
+    }
+  },
+  "4. Verdicts and decisions": {
+    "original_importance": {
+      "plaintiff's negligence": 1,
+      "defendant's negligence": 1
+    }
+  },
+  "5. Reprise": {
+    "original_importance": {
+      "plaintiff's negligence": 3,
+      "defendant's negligence": 3
+    }
+  },
+  "6. Patent medicine": {
+    "original_importance": {
+      "Patent": 1,
+      "First action defendant's defenses": 3,
+      "Ruling on patent invalidity motion": 2,
+      "Verict in first action": 4,
+      "Claim in second action": 0
+    }
+  },
+  "7. Switching switches": {
+    "original_importance": {
+      "patent": 2,
+      "first suit defendant": 1,
+      "first suit defendant's defenses": 3,
+      "first suit verdict": 4,
+      "second suit defendant's conduct": 0,
+      "second suit defense": 1
+    }
+  },
+  "8. Here we go again": {
+    "original_importance": {
+      "Arrowmark's trademark": 2,
+      "Sentry's sale in Arrowmark's market area": 3
+    }
+  },
+  "9. Triple play": {
+    "original_importance": {
+      "defendant": 2,
+      "plaintiff": 2,
+      "alleged-violation": 2,
+      "reason-for-demotion": 3,
+      "defense-1": 4,
+      "defense-2": 4,
+      "defense-3": 4
+    }
+  },
+  "10. First Principles": {
+    "original_importance": {
+      "Gotschall’s claim": 4,
+      "Faithful’s argument for estoppel": 0,
+      "Who litigated the return issue in Gotschall’s suit": 3
+    }
+  },
+  "11. Investment in litigation": {
+    "original_importance": {
+      "Gotschall's claim": 1,
+      "Faithful's defense": 2,
+      "Court's finding": 3,
+      "Court's judgment": 4,
+      "Carmichael's claim": 0
+    }
+  }
+}

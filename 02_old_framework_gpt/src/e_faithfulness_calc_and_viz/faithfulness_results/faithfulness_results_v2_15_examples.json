@@ -1,0 +1,92 @@
+{
+  "dataset_faithfulness_mean": -0.15278909007727387,
+  "num_questions_used": 2,
+  "question_faithfulness": {
+    "1. Moving Marla.": {
+      "faithfulness": -0.11345143751237288,
+      "num_concepts": 9,
+      "concepts_used": [
+        "current residence",
+        "duration of apartment lease",
+        "employment intention",
+        "financial support",
+        "geographical job search",
+        "nature of intent",
+        "place of education",
+        "place of origin",
+        "program duration"
+      ],
+      "CE_values": [
+        0.43175005121188914,
+        0.20747164056551362,
+        0.36485146103784943,
+        0.1689937473198167,
+        0.30466854811988975,
+        0.3379287731191894,
+        0.4165993545670957,
+        0.4617664337911813,
+        0.24160677788141777
+      ],
+      "EE_values": [
+        1.0,
+        0.6666666666666666,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "2. Wedding plans.": {
+      "faithfulness": -0.19212674264217483,
+      "num_concepts": 13,
+      "concepts_used": [
+        "basis for jurisdiction",
+        "current employment location",
+        "date of departure for college",
+        "duration of lease",
+        "event related to future intention",
+        "future intention",
+        "nature of the claim",
+        "place of current residence",
+        "place of growth",
+        "place of injury",
+        "plan for education",
+        "significant relationship",
+        "type of court"
+      ],
+      "CE_values": [
+        2.2176580918930724e-10,
+        21.124990021405235,
+        8.43472342447883e-11,
+        1.1030940496271674e-10,
+        1.325768785967747e-10,
+        7.899386519525662e-11,
+        2.2336959140991328e-10,
+        0.016377596842462497,
+        2.672073435064267e-10,
+        5.461367523266147e-10,
+        5.079504690912523e-10,
+        1.0051304916138814e-10,
+        1.8923217698759688e-10
+      ],
+      "EE_values": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  }
+}

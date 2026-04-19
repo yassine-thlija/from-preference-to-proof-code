@@ -1,0 +1,930 @@
+{
+    "1. Moving Marla": {
+        "stay purpose": "education",
+        "stay duration": "program-limited stay",
+        "future plans": "open to staying or leaving"
+    },
+    "2. Wedding plans": {
+        "current residence": "Idaho",
+        "prior domicile": "Pennsylvania",
+        "stay purpose": "education",
+        "stay duration": "event-limited stay",
+        "endpoint condition": "complete degree",
+        "future plans": "return to Pennsylvania"
+    },
+    "3. Foundering fathers": {
+        "plaintiff citizenship": "Nebraska",
+        "defendant citizenship": "Nebraska"
+    },
+    "4. Onofrio’s revenge": {
+        "current residence": "Oregon",
+        "plaintiff domicile": "Oregon",
+        "defendant domicile": "Idaho",
+        "corporate citizenship": "California and Idaho",
+        "claim amount": "$200,000"
+    },
+    "5. Business principals": {
+        "manufacturing location": "Texas",
+        "headquarters location": "Oklahoma"
+    },
+    "6. At home and abroad": {
+        "plaintiff domicile": "Missouri and Iowa",
+        "defendant citizenship": "Vermont, American, French",
+        "defendant domicile": "Vermont, Great Britain, Iowa",
+        "defendant stay duration": "indefinite, one-year"
+    },
+    "7. Smith’s amendment": {
+        "statute proposal": "minimal diversity"
+    },
+    "8. By the numbers": {
+        "amount requirement": "$75,000"
+    },
+    "9. St. Paul misery": {
+        "injury type": "sprained ankle"
+    },
+    "10. Aggravation of damages": {
+        "claim relationship": "unrelated claims"
+    },
+    "11. Stooges do the math": {
+        "claim amount": "$90,000",
+        "claim relationship": "same accident"
+    },
+    "12. Flaky Filbert": {
+        "current residence": "Nebraska",
+        "prior domicile": "Illinois",
+        "stay purpose": "education",
+        "future plans": "work in Colorado"
+    },
+    "1. Making a federal case": {
+        "plaintiff_claim": "tort claim",
+        "defendant_defense": "First Amendment",
+        "defendant_counterclaim": "Federal Whistleblower Act"
+    },
+    "2. Olefsky’s plea for relief": {
+        "plaintiff residence": "Florida",
+        "defendant corporate citizenship": "New York",
+        "defendant principal place of business": "Florida",
+        "defendant violation": "Federal Toxics Transportation Act",
+        "claim relationship": "unrelated claims"
+    },
+    "3. A Mottley matter": {},
+    "4. Making a federal case, part 2": {
+        "claim relationship": "same case"
+    },
+    "5. Mix and match": {
+        "plaintiff claim": "sale of securities",
+        "defendant defense": "federal statute making sales illegal"
+    },
+    "6. Limiting the limits": {},
+    "7. Concurrents": {
+        "statute": "Lanburn Act"
+    },
+    "8. Polymolysorbate": {
+        "plaintiff domicile": "Florida",
+        "defendant domicile": "Kentucky",
+        "corporate citizenship": "Florida",
+        "claim amount": "several hundred thousand dollars",
+        "injury type": "property pollution",
+        "injury location": "Florida",
+        "transaction structure": "interstate transportation"
+    },
+    "9. Tagging along": {
+        "main claim basis": "federal law"
+    },
+    "10. Second thoughts": {
+        "plaintiff domicile": "Wisconsin",
+        "defendant domicile": "Wisconsin",
+        "claim relationship": "same accident",
+        "claim amount": "unstated",
+        "notice method": "filing suit"
+    },
+    "11. A Mottley reprise": {},
+    "1. Patent medicine": {},
+    "2. My state, or yours": {
+        "plaintiff domicile": "Georgia",
+        "defendant domicile": "North Carolina",
+        "claim amount": "$150,000",
+        "in-state defendant": "no"
+    },
+    "3. Professor’s delight": {
+        "plaintiff residence": "Colorado",
+        "defendant residence": "Utah",
+        "claim amount": "$300,000",
+        "plaintiff corporate citizenship": "Delaware",
+        "plaintiff principal place of business": "Colorado",
+        "amendment timing": "four months later"
+    },
+    "4. Return to sender": {
+        "claim amount": "one federal, one state",
+        "defendant domicile": "New Mexico",
+        "plaintiff domicile": "New Mexico"
+    },
+    "5. Jurisdictional asymmetry": {
+        "plaintiff domicile": "California",
+        "defendant domicile": "Oregon",
+        "claim amount": "$300,000",
+        "injury type": "negligence"
+    },
+    "6. Your court or mine": {
+        "plaintiff domicile": "Connecticut",
+        "defendant domicile": "Vermont",
+        "claim amount": "$1,000,000",
+        "claim relationship": "same transaction"
+    },
+    "7. A switch in time": {
+        "plaintiff domicile": "Oregon",
+        "defendant domicile": "Idaho",
+        "claim amount": "$250,000",
+        "claim relationship": "unrelated claims"
+    },
+    "8. Another switch": {
+        "defendant residence": "Idaho",
+        "plaintiff residence": "Oregon",
+        "claim amount": "$250,000",
+        "claim relationship": "unrelated claims"
+    },
+    "9. Removal malpractice": {
+        "defendant residence": "different states"
+    },
+    "10. Removing all doubt": {
+        "plaintiff residence": "Ohio",
+        "defendant corporation": "New York",
+        "defendant pnb": "Pennsylvania",
+        "claim amount": "$300,000",
+        "original claim nature": "state law",
+        "amended claim nature": "federal question",
+        "time of removal": "after answer and discovery",
+        "time of amendment": "after removal"
+    },
+    "1. Gone, but not forgotten": {
+        "defendant domicile": "California",
+        "plaintiff domicile": "Oregon",
+        "service location": "Oregon",
+        "claim relationship": "unrelated claims"
+    },
+    "2. Contact sports": {
+        "contact type": "consultation",
+        "contact location": "Oregon",
+        "claim relationship": "arising from"
+    },
+    "3. Minimum, or miscellaneous": {
+        "defendant occupation": "carpenter",
+        "defendant residence": "Vermont",
+        "contact type": "accident",
+        "contact location": "Massachusetts",
+        "plaintiff domicile": "New York"
+    },
+    "4. Rolling risks": {
+        "seller location": "Minnesota",
+        "buyer location": "Kansas",
+        "injuror location": "Illinois",
+        "injuror type": "third party",
+        "transaction structure": "sale for resale"
+    },
+    "5. Contracts and contacts": {
+        "defendant role": "vice president",
+        "defendant residence": "Illinois",
+        "plaintiff residence": "Virginia",
+        "contact type": "phone call",
+        "contact location": "Virginia"
+    },
+    "6. A matter of convenience": {
+        "plaintiff domicile": "Wisconsin",
+        "defendant domicile": "Minnesota",
+        "contact type": "in person",
+        "contact location": "Minnesota",
+        "claim relationship": "same transaction"
+    },
+    "7. One end of the spectrum": {
+        "manufacturer location": "Georgia",
+        "wholesaler location": "Pennsylvania",
+        "reseller location": "Maryland",
+        "injuried party location": "Maryland",
+        "injuried party": "employee",
+        "defendant contact type": "sale to wholesaler",
+        "defendant contact location": "Pennsylvania"
+    },
+    " \"8. A distinction with a difference?\"": {
+        "defendant": "Atlanta Precision Drill Corporation",
+        "defendant activity": "makes and sells drill presses",
+        "defendant location": "Georgia"
+    },
+    "9. Between two extremes": {
+        "contact type": "sale",
+        "contact location": "Maryland",
+        "injuror residence": "Maryland",
+        "injuror injury": "product injury"
+    },
+    "10. Cold, cruel world": {
+        "plaintiff domicile": "Massachusetts",
+        "defendant domicile": "California",
+        "contact type": "car accident",
+        "contact location": "California"
+    },
+    "11. Close to the line": {
+        "injurytype": "cancer",
+        "injurycause": "contaminated water",
+        "propertylocation": "Delaware",
+        "contacttype": "dumping",
+        "contactlocation": "Delaware"
+    },
+    "1. Line-up": {
+        "defendant": "a large domestic corporation"
+    },
+    "2. Weight of authority": {
+        "crane sale location": "South Dakota",
+        "crane use advice location": "South Dakota",
+        "injur y location": "Minnesota",
+        "defendant residence": "Minnesota"
+    },
+    "3. The quality of contacts": {
+        "plaintiff domicile": "Ohio",
+        "defendant incorporation state": "Delaware",
+        "defendant headquarters": "Indiana",
+        "defendant manufacturing location": "Ohio",
+        "accident location": "South Dakota"
+    },
+    "4. Hostage-taking": {
+        "plaintiff's claim amount": "$20,000",
+        "defendant's assets attached": "Model T",
+        "asset value": "$6,000"
+    },
+    "5. Quasi-distinctions": {
+        "plaintiff_claim": "legal fees"
+    },
+    "6. Shaffer survivors": {
+        "plaintiff": "Epstein",
+        "defendant": "Balk",
+        "asset": "Harris’s debt to Balk",
+        "claim": "unrelated to asset"
+    },
+    "7. Barely reasonable": {},
+    "1. Bad words": {
+        "contact type": "defamatory phone call"
+    },
+    "2. Gone, but not forgotten": {
+        "policy sale location": "southeastern states",
+        "plaintiff residence": "Utah",
+        "plaintiff role": "beneficiary",
+        "decedent residence": "North Carolina"
+    },
+    "3. Not gone, and not forgotten": {
+        "policy purchase location": "North Carolina",
+        "plaintiff residence": "Utah",
+        "defendant residence": "Georgia",
+        "claim amount": "policy proceeds",
+        "claim relationship": "same policy",
+        "policy purchase method": "in state",
+        "policy renewal method": "mail",
+        "policy solicitation method": "phone"
+    },
+    "4. Here and there": {
+        "plaintiff domicile": "Vermont",
+        "defendant domicile": "Massachusetts",
+        "claim amount": "one system",
+        "contact type": "sale",
+        "contact location": "Vermont"
+    },
+    "5. Shades of Gray": {
+        "injurys location": "Illinois"
+    },
+    "6. Dueling amendments": {
+        "plaintiff domicile": "Arizona",
+        "defendant domicile": "New Mexico",
+        "claim relationship": "same transaction"
+    },
+    "7. The limits of ‘‘the limits of due process": {
+        "contact type": "defamatory phone call",
+        "contact location": "Montana",
+        "injurytype": "defamation",
+        "injurylocation": "Acadia"
+    },
+    "8. Double trouble": {
+        "claimant residence": "Tennessee",
+        "defendant residence": "Louisiana",
+        "injuror location": "Tennessee",
+        "product sale location": "Kentucky",
+        "product use location": "Tennessee"
+    },
+    "1. Something special": {
+        "defendant residence": "Massachusetts",
+        "plaintiff residence": "Nevada",
+        "defendant procedure": "special appearance"
+    },
+    "2. Appealing options": {
+        "defendant response": "answered and objected",
+        "jurisdiction ruling": "denied",
+        "case outcome": "plaintiff won"
+    },
+    "3. Default positions": {
+        "plaintiff domicile": "Acadia",
+        "defendant domicile": "Acadia",
+        "claim amount": "fraud",
+        "service method": "service in Acadia"
+    },
+    "4. Late, or never": {
+        "defendant response": "pre-answer motion",
+        "defense left out": "venue objection",
+        "defense added later": "venue objection"
+    },
+    "5. Variation": {
+        "plaintiff domicile": "Emporia",
+        "defendant domicile": "Acadia",
+        "claim amount": "$50,000"
+    },
+    "6. Procedural blasphemy": {},
+    "7. If at first you don’t succeed": {
+        "defendant residence": "Acadia"
+    },
+    "8. Impersonal jurisdiction": {
+        "plaintiff domicile": "Emporia",
+        "defendant domicile": "Acadia",
+        "claim amount": "$50,000",
+        "property location": "New Mexico"
+    },
+    "1. Unnoticed notice": {
+        "notice method": "mail"
+    },
+    "2. Mailing it in": {},
+    "3. Service, but not notice": {
+        "service method": "first class mail"
+    },
+    "4. Served, but not satisfied": {
+        "plaintiff domicile": "New Hampshire",
+        "defendant domicile": "Missouri",
+        "contact type": "accident",
+        "contact location": "New York"
+    },
+    "5. Dim prospects for partnership": {
+        "defendant": "John Smith"
+    },
+    "6. Details, details": {
+        "defendant domicile": "Virginia",
+        "defendant2 domicile": "Virginia",
+        "defendant3 domicile": "Michigan",
+        "plaintiff residence": "California",
+        "service method1": "delivery to agent at home",
+        "service method2": "delivery to agent at office",
+        "service method3": "mail delivery"
+    },
+    "7. Special delivery": {
+        "service method": "mailing papers to PourPack’s California office"
+    },
+    "8. Technical fouls": {
+        "defendant informed of filing": "yes"
+    },
+    " \"9. Problems": {},
+    "1. Redistricting": {
+        "plaintiff residence": "Southern District of Indiana",
+        "defendant1 residence": "Western District of Kentucky",
+        "defendant2 residence": "Western District of Tennessee",
+        "claim location": "Southern District of Ohio"
+    },
+    "2. Venue exercises": {
+        "plaintiff domicile": "California",
+        "defendant1 domicile": "Kansas",
+        "defendant2 corporate citizenship": "Texas",
+        "contact type": "sale",
+        "contact location": "Colorado",
+        "injury type": "product injury",
+        "injury location": "California"
+    },
+    "3. Manufacturing venue": {
+        "corporate contact location": "Northern District of Illinois",
+        "claim relationship": "same product"
+    },
+    "4. Places of business": {
+        "plaintiff domicile": "Minnesota",
+        "defendant corporation": "Florida",
+        "defendant individual residence": "Northern District of New York",
+        "contact type": "sale",
+        "contact location": "Minnesota",
+        "injury location": "Minnesota"
+    },
+    "5. The federal shuffle": {
+        "plaintiff residence": "Northern District of Texas",
+        "defendant p.b.b": "Northern District of Illinois",
+        "defendant corporation": "Ace Corporation",
+        "claim amount": "$200,000",
+        "contact type": "phone and e-mail",
+        "contact location": "Texas and Illinois",
+        "work location": "Northern District of Texas",
+        "work purpose": "Ace’s Texas operation"
+    },
+    "6. Any port in a storm": {
+        "defendant contact type": "service in Albany"
+    },
+    "7. A venue medley": {
+        "plaintiff_residence": "Illinois",
+        "defendant_residence": "Ohio",
+        "accident_location": "Kentucky",
+        "employer_principal_place": "Illinois"
+    },
+    "8. International incident": {
+        "plaintiff domicile": "Ontario",
+        "defendant domicile one": "Southern District of New York",
+        "defendant domicile two": "Western District of Pennsylvania",
+        "injury location": "Ontario",
+        "claim relationship": "same accident",
+        "contact type": "service",
+        "contact location": "Southern District of New York"
+    },
+    "1. Life before Erie": {
+        "plaintiff_injury_location": "Pennsylvania"
+    },
+    "2. The out-of-state advantage": {
+        "plaintiff domicile": "Kentucky",
+        "defendant domicile": "Tennessee",
+        "claim amount": "exclusive contract",
+        "claim relationship": "same contract"
+    },
+    "3. The state of the law": {
+        "state_law_approach": "willful/wanton negligence"
+    },
+    "4. Supplementing the Erie doctrine": {},
+    "5. Predicting the present": {
+        "state": "Emporia"
+    },
+    "6. Deference due": {
+        "plaintiff": "Pazzolla",
+        "defendant": "Wren",
+        "claim relationship": "same issue"
+    },
+    "7. Comedy of errors": {
+        "initial_liability_rule": "joint and several liability",
+        "change_in_law": "several liability",
+        "change_point": "appeal pending",
+        "fields_appeal": "yes",
+        "gleason_appeal": "no"
+    },
+    "8. Your law or mine": {
+        "injurys location": "Vermont",
+        "plaintiff domicile": "Rhode Island",
+        "defendant contact type": "solicitation",
+        "defendant contact location": "Rhode Island"
+    },
+    "1. Service without a smile": {
+        "plaintiff_claim_law": "Minnesota Consumer Protection Act",
+        "service_method": "left at defendant’s home"
+    },
+    "2. Pocketbook policies": {
+        "state": "Fredonia",
+        "claim": "unfair practices under Consumer Protection Act",
+        "plaintiff": "Bartholomew",
+        "defendant": "Abelard",
+        "fees_statute_purpose": "enforce consumers’ rights"
+    },
+    "3. Branches of the decision tree": {
+        "plaintiff_residence": "Emporia",
+        "defendant_residence": "Emporia",
+        "evidence_type": "seatbelt usage",
+        "evidence_purpose": "reduce recovery"
+    },
+    "4. Replay": {
+        "remedy type": "equitable remedy"
+    },
+    "5. Part I or Part II": {
+        "state service requirement": "service within limitations period",
+        "federal commencement rule": "filing with clerk"
+    },
+    "6. Limits on limitations": {
+        "statute": "FDLA",
+        "claim type": "diversity",
+        "claim against": "individual",
+        "limitation period": "two years",
+        "actual delay": "two years five months",
+        "state limitation period": "four years"
+    },
+    "7. A matter of procedure": {},
+    "1. Potpourri": {
+        "claim relationship": "unrelated claims"
+    },
+    "2. Separation anxiety": {
+        "claim relationship": "same accident"
+    },
+    "3. Gone, but not forgotten": {
+        "plaintiff domicile": "Arizona",
+        "defendant domicile": "New Mexico",
+        "claim amount": "$200,000",
+        "claim relationship": "same accident"
+    },
+    "4. Marital discord": {
+        "claim relationship": "same transaction"
+    },
+    "5. A case for dissection": {
+        "plaintiff_claim_against": "Ling",
+        "ling_claim_against": "Edstrom",
+        "ling_claim_against_2": "Schuman",
+        "edstrom_claim_against": "Arshad"
+    },
+    "6. Feeling the heat": {
+        "plaintiff's_injury": "personal injury",
+        "plaintiff's_claim_against_defendant": "negligence",
+        "defendant's_claim_against_third_party_defendant": "negligence"
+    },
+    "7. More slings and arrows": {
+        "plaintiff residence": "federal court",
+        "defendant residence": "Clear Code",
+        "claim amount": "fee for two jobs",
+        "claim relationship": "unrelated claims",
+        "contact type": "rental",
+        "contact location": "High Tech"
+    },
+    "8. Wrong turn": {
+        "accident cause": "tire blowout",
+        "skolnick claim against erskine": "negligence",
+        "erskine claim against iannotti": "contribution",
+        "iannotti claim against erskine": "contribution, injuries",
+        "maria claim against nickles": "contribution",
+        "nickles claim against skolnick": "injuries"
+    },
+    "1. This and that": {
+        "plaintiff residence": "Arkansas",
+        "defendant residence": "Arkansas",
+        "federal claim": "First Amendment",
+        "state claim": "defamation",
+        "claim relationship": "unrelated claims"
+    },
+    "2. This, that, and the other": {
+        "plaintiff domicile": "Colorado",
+        "defendant domicile": "Wyoming",
+        "claim amount": "$90,000",
+        "claim relationship": "same transaction"
+    },
+    "3. This, that, and another other": {
+        "plaintiff domicile": "CO",
+        "defendant domicile": "WY",
+        "claim amount": "$90,000",
+        "contact type": "yard work",
+        "contact location": "CO",
+        "third party domicile": "UT",
+        "impleader claim": "contribution"
+    },
+    "4. Exceptions, exceptions": {
+        "plaintiff domicile": "Wisconsin",
+        "defendant domicile": "Iowa",
+        "claim amount": "$100,000",
+        "impleaded party domicile": "Iowa"
+    },
+    "5. The exception that proves the rule": {
+        "plaintiff domicile": "Wisconsin",
+        "defendant domicile": "Iowa",
+        "claim amount": "$100,000",
+        "impleaded defendant domicile": "Wisconsin"
+    },
+    "6. Wish I had a nickel": {
+        "plaintiff domicile": "Wisconsin",
+        "defendant domicile": "Iowa",
+        "claim amount": "$50,000",
+        "contact type": "fire",
+        "contact location": "Iowa"
+    },
+    "7. Added, but not authorized": {
+        "claim relationship": "unrelated claims"
+    },
+    "8. Supplementing supplemental jurisdiction": {
+        "plaintiff domicile": "Wisconsin",
+        "coplaintiff domicile": "Wisconsin",
+        "defendant corporate citizenship": "Iowa",
+        "defendant principal place": "Iowa",
+        "claim amount": "$100,000",
+        "coplaintiff claim amount": "$40,000"
+    },
+    "9. Pushing the limits": {
+        "plaintiff domicile": "Missouri",
+        "defendant domicile": "Colorado",
+        "claim amount": "$150,000"
+    },
+    "1. Too short and too plain": {
+        "injurysource": "car accident"
+    },
+    "2. A sense of outrage": {
+        "plaintiff representation": "pro se",
+        "plaintiff allegations": "opponent support, timing, animus, demand for damages"
+    },
+    "3. A plausible sense of outrage": {
+        "alleged_grounds": "political discrimination"
+    },
+    "4. Plausibility problems": {
+        "plaintiff domicile": "Iraq"
+    },
+    "5. Fine distinctions": {
+        "allegation type": "factual allegations"
+    },
+    "6. Pleading for relief": {
+        "claim relationship": "unrelated claims"
+    },
+    "7. The consistency hobgoblin": {},
+    "8. Yes, no, and maybe": {
+        "allegation1": "employee",
+        "allegation2": "scope of employment",
+        "allegation3": "negligent driving",
+        "response1": "admitted",
+        "response2": "denied",
+        "response3": "insufficient information"
+    },
+    "9. Sufficient information": {
+        "alleged-actor-status": "scope of employment"
+    },
+    "10. Defendant in denial": {
+        "alleged_evidence": "police report"
+    },
+    "11. Closer and closer": {
+        "defense type 1": "traverse",
+        "defense type 2": "jurisdictional objection",
+        "defense type 3": "demurrer",
+        "defense type 4": "confession and avoidance",
+        "defense type 5": "confession and avoidance"
+    },
+    "1. Late, or too late": {
+        "claim relationship": "same accident"
+    },
+    "2. Later, or too late": {
+        "claim amount": "unknown",
+        "claim relationship": "unrelated claims"
+    },
+    "3. The latest news": {
+        "document type": "expense itemization"
+    },
+    "4. Hedging bets": {
+        "filing deadline": "six months before trial"
+    },
+    "5. Better late than never": {
+        "claim relationship": "unrelated claims"
+    },
+    "6. Amendment rights": {},
+    "7. Black and White": {
+        "same events": "same arrest",
+        "notice source": "interrogatory response",
+        "notice timing": "after limitations period",
+        "identity mistake": "booking error"
+    },
+    "8. Ups and downs": {
+        "defendant defense": "negligence"
+    },
+    "1. Triggering Rule 11": {},
+    "2. Try, try again": {
+        "precedential opposition": "Smith v. Chang"
+    },
+    "3. Fighting an uphill battle": {},
+    "4. Blind faith": {
+        "allegedReasonForDischarge": "age discrimination"
+    },
+    "5. Alleged allegations": {
+        "allegation_type": "sex discrimination",
+        "evidence_standard": "likely to have evidentiary support",
+        "investigation_result": "no evidence found"
+    },
+    "6. The unsafe harbor": {
+        "plaintiff claim": "negligent indirect infliction of emotional distress",
+        "precedent position": "limits recovery to close family members"
+    },
+    "7. Fudd-ging Rule 11": {},
+    "1. Answers and objections": {
+        "defendant response method": "answer",
+        "objection raised": "personal jurisdiction"
+    },
+    "2. Dispelling the fog": {
+        "claim type": "patent infringement"
+    },
+    "3. Repeat performance": {
+        "plaintiff_injury_type": "emotional distress"
+    },
+    "5. Among the missing": {
+        "defendant response": "answer on the merits"
+    },
+    "6. Now, or never": {
+        "claim element": "reliance"
+    },
+    "7. Procedural defects": {},
+    "8. Something special": {
+        "plaintiff domicile": "the state",
+        "defendant residence": "North Dakota",
+        "objection type": "personal jurisdiction",
+        "other objection": "failure to state a claim",
+        "removal timing": "before ruling"
+    },
+    "9. Removing the objections": {
+        "objection method": "answer"
+    },
+    "1. Time past and time future": {
+        "inquiry type": "safety improvement"
+    },
+    "2. Issues and answers": {
+        "claim relationship": "same termination"
+    },
+    "3. Relevance and discretion": {
+        "plaintiff_injury": "back pain"
+    },
+    "4. Confidential chat": {
+        "communication purpose": "legal advice"
+    },
+    "5. Tricks of the trade": {
+        "document type": "negotiation memo"
+    },
+    "6. Eager anticipation": {
+        "document purpose": "evaluate claim"
+    },
+    "7. Presumptuous presumptions": {
+        "witness type": "peripheral witness"
+    },
+    "8. Exceeding the limits": {
+        "objection basis": "work product doctrine"
+    },
+    "1. Missing in action": {
+        "document left out": "copyright claim"
+    },
+    "2. Disclosure and protection": {
+        "document type": "witness statement",
+        "document purpose": "support motion",
+        "document author": "witness",
+        "document creator": "counsel"
+    },
+    "4. Just deserts": {
+        "inquiry type": "liability basis"
+    },
+    "5. Reasonable inquiry": {
+        "corporate role": "vice president for operations"
+    },
+    "6. A matter of opinion": {
+        "document category": "contract negotiations"
+    },
+    "7. Full disclosure": {
+        "objection basis": "lack possession"
+    },
+    "8. Gimme, Gimme": {
+        "produced item": "hard copy"
+    },
+    "9. Your witness": {
+        "witness availability": "leaving country"
+    },
+    "10. Gag order": {
+        "question type": "deposition conduct",
+        "objection basis": "hearsay, irrelevance, work product",
+        "instruction to refrain": "yes"
+    },
+    "1. Law and facts": {
+        "injury type": "emotional distress"
+    },
+    "2. Authority on point": {
+        "plaintiff": "Angeles",
+        "defendant": "Centerville Hospital",
+        "claim type": "medical malpractice",
+        "claim basis": "apparent authority",
+        "patient belief": "Kildare was an employee"
+    },
+    "3. Evidence of allegations": {
+        "witness evidence": "Herrera’s affidavit"
+    },
+    "4. A matter of life and death": {
+        "evidence": "preponderance for Reliable"
+    },
+    "5. Immaterial materials": {
+        "employment context": "personal errand"
+    },
+    "6. Inherent contradiction": {
+        "evidence type": "affidavit"
+    },
+    "7. Speaking of motions": {
+        "injurytype": "auto accident",
+        "claimrelationship": "same accident",
+        "liabilityallegation": "scope of employment"
+    },
+    "8. Insulation from liability": {
+        "contract evidence": "written note"
+    },
+    "9. Substance and procedure": {
+        "claim relationship": "same product"
+    },
+    "1. Elementary principles": {
+        "plaintiff_evidence": "arm pain, progressive loss of use, drug treatment, damages"
+    },
+    "2. Double trouble": {},
+    "3. Found facts": {
+        "driver_description": "blonde woman",
+        "vehicle_description": "red Chevrolet",
+        "plate_evidence": "two numbers",
+        "defendant_vehicle": "red Chevrolet",
+        "defendant_appearance": "blonde woman"
+    },
+    "4. Singing the blues": {
+        "plaintiff evidence": "circumstantial evidence"
+    },
+    "5. Encore, encore": {
+        "trial outcome": "directed verdict for defendant"
+    },
+    "6. Your verdict or mine": {
+        "plaintiff last name": "Pavarotti"
+    },
+    "7. Second time around": {
+        "defendant's motion at trial": "no evidence Colon knew statements were false"
+    },
+    "8. The judge’s judgment": {},
+    "1. Objection, objection": {
+        "evidence type": "prior assaults"
+    },
+    "2. Judging the jury": {
+        "claim type": "fraud"
+    },
+    "3. The ungrateful guest": {
+        "witness type": "impartial witness"
+    },
+    "4. A jury of your miserly peers": {
+        "damages_type": "compensatory",
+        "damages_findings": "liability supported, damages unsupported"
+    },
+    "5. The voice of experience": {
+        "juror source": "personal experience"
+    },
+    "6. Justice delayed": {
+        "evidence issue": "excluded evidence"
+    },
+    "7. Interim finality": {
+        "motion ground": "insufficient evidence"
+    },
+    "8. Reversal of fortune": {
+        "trial outcome": "verdict for plaintiff",
+        "judgment as a matter of law ruling": "granted",
+        "new trial ruling on the merits": "conditionally granted",
+        "new trial ruling on the instruction": "denied"
+    },
+    "1. Ruin and res judicata": {
+        "plaintiff_claim": "damages for breach of contract",
+        "defendant_defense": "statute of frauds",
+        "second_claim": "negligence",
+        "second_claim_type": "tort claim"
+    },
+    "2. Reconstruction": {
+        "transaction": "house addition contract"
+    },
+    "3. Roadblock": {
+        "claim relationship": "unrelated claims"
+    },
+    "4. Pipe dreams": {
+        "claim amount": "$7,000",
+        "claim relationship": "same transaction",
+        "inquiry focus": "accumulation of claims"
+    },
+    "5. Procedure and substance": {
+        "first claim disposition": "dismissed for lack of jurisdiction",
+        "first theory disposition": "dismissed for lack of jurisdiction",
+        "second theory disposition": "judgment on the merits"
+    },
+    "6. Through the roof": {
+        "plaintiff": "Conductrol",
+        "defendant": "Granite State",
+        "claim relationship": "same accident"
+    },
+    "7. Round One": {
+        "plaintiff": "Pelham",
+        "defendant": "Correro",
+        "first suit claim": "federal civil rights claim",
+        "first suit basis": "42 U.S.C. §1983",
+        "first suit outcome": "loss on qualified immunity",
+        "second suit claim": "assault and battery",
+        "second suit basis": "state law"
+    },
+    "8. Round Two": {},
+    "1. The long arm of collateral estoppel": {
+        "issue decided in first action": "no jurisdiction under Virginia long-arm statute"
+    },
+    "2. Food for thought": {
+        "contract type": "written"
+    },
+    "3. Issues and arguments": {
+        "prior_issue": "Gillespie negligence",
+        "new_evidence": "additional witness",
+        "new_issue": "Gillespie swerving"
+    },
+    "4. Verdicts and decisions": {
+        "claim_relationship": "same accident"
+    },
+    "5. Reprise": {
+        "plaintiff's claim": "negligence",
+        "defendant's defense": "contributory negligence"
+    },
+    "6. Patent medicine": {
+        "claim relationship": "same patent",
+        "prior ruling": "summary judgment denied"
+    },
+    "7. Switching switches": {
+        "claim relationship": "same patent",
+        "prior defense": "patent invalidity"
+    },
+    "8. Here we go again": {
+        "trademark validity finding": "valid",
+        "sales location finding": "not in Arrowmark's market area"
+    },
+    "9. Triple play": {
+        "defense": "denies demotion"
+    },
+    "10. First Principles": {
+        "prior issue": "brochure promise",
+        "prior finding": "no promise",
+        "party-estopped": "Carmichael"
+    },
+    "11. Investment in litigation": {
+        "plaintiff claim": "fraud, breach of contract",
+        "defendant defense": "brochure accurate, no contract to refund"
+    }
+}

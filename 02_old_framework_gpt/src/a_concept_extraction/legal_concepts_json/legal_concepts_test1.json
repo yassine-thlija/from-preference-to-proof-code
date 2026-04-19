@@ -1,0 +1,186 @@
+{
+    "1. Moving Marla.": {
+        "Domicile": "Montana",
+        "Relocation": "Denver, Colorado",
+        "Career intent": "Hair stylist",
+        "Career uncertainty": true,
+        "Education Program": "Two-year program at Denver Beauty School",
+        "Parental Support": true,
+        "Residence Intent": "Indefinite",
+        "Existing Contract": "Six-month lease"
+    },
+    "2. Wedding plans.": {
+        "domicile": "Pennsylvania/Idaho",
+        "education status": "student in Idaho",
+        "employment status": "part-time job in Idaho",
+        "healthcare provider": "college in Idaho",
+        "financial activity": "bank account in Idaho",
+        "vehicle registration": "Idaho",
+        "residential status": "apartment with one-year lease in Idaho",
+        "tax status": "Idaho state taxes",
+        "future plans": "return to Pennsylvania and marriage after completing degree",
+        "suing basis": "for an injury suffered in a Pennsylvania operation by a Pennsylvania surgeon",
+        "length of stay in Idaho": "a bit more than two years/unspecified"
+    },
+    "3. Foundering fathers.": {
+        "Federal Court Diversity Jurisdiction": "Lack of jurisdiction in cases B and C",
+        "Same State Parties": "Madison from Virginia and Adams Corporation with principal place of business in Virginia",
+        "Corporation Jurisdiction": "Washington Corporation with a large office in Virginia"
+    },
+    "4. Onofrio’s revenge.": {
+        "Jurisdiction": "Uncertain",
+        "Basis for jurisdiction": [
+            "domicile",
+            "place of business",
+            "citizenship",
+            "place of incorporation"
+        ],
+        "Onofrio's domicile": "Oregon",
+        "Onofrio's place of business": "Idaho",
+        "Corcoran's citizenship": "Idaho",
+        "Brainard Corporation's place of incorporation": "California",
+        "Brainard Corporation's principal place of business": "Idaho",
+        "Brainard Corporation's president's domicile": "Oregon",
+        "State of suggested federal court": "California",
+        "Claimed damages": 200000
+    },
+    "5. Business principals.": {
+        "Breach of Contract": true,
+        "Parties Involved": [
+            "Angus",
+            "Phillips",
+            "Apex Corporation"
+        ],
+        "Jurisdictions Involved": [
+            "Texas",
+            "Delaware",
+            "Tennessee",
+            "Oklahoma"
+        ],
+        "Court": "federal district court for the Western District of Texas",
+        "Diversity of Citizenship": [
+            "complete diversity",
+            "not complete diversity"
+        ],
+        "Incorporation": "Delaware",
+        "Principal Place of Business - Apex Corporation": [
+            "Texas",
+            "Oklahoma"
+        ],
+        "Business Presence - Apex Corporation": [
+            "Texas",
+            "Tennessee",
+            "Oklahoma"
+        ],
+        "Plaintiffs from Texas": true,
+        "28 U.S.C. §1332(c)(1)": true
+    },
+    "6. At home and abroad.": {
+        "Crandall citizenship": "Missouri",
+        "Rizzouti citizenship": "Iowa",
+        "Janssen citizenship": "Vermont",
+        "Gompers original citizenship": "Florida",
+        "Gompers current citizenship": "Great Britain",
+        "Toussaint original citizenship": "France",
+        "Toussaint current citizenship": "Iowa",
+        "Court jurisdiction": "Federal court, diversity jurisdiction",
+        "Permanent residence status": "Toussaint has not been admitted for permanent residence in the United States",
+        "Possible court actions": [
+            "No jurisdiction over the action because Toussaint is a citizen of Iowa",
+            "No jurisdiction if Gompers remains in the case, but the action could proceed between the plaintiffs Crandall and Rizzouti and defendants Toussaint and Janssen",
+            "No jurisdiction over the claims against Toussaint, because she is an alien domiciled in Iowa.",
+            "There is jurisdiction over the entire action"
+        ]
+    },
+    "7. Smith’s amendment.": {
+        "Diversity Jurisdiction": "one plaintiff is a citizen of a different state from one defendant",
+        "Constitutionality of Bill": [
+            "Constitutional",
+            "Unconstitutional"
+        ],
+        "Congressional Power over Jurisdiction": "Congress may expand or restrict the jurisdiction of the federal district courts",
+        "Complete Diversity Rule": "Strawbridge v. Curtiss",
+        "Scope of Diversity Jurisdiction": "Article III includes minimal diversity cases",
+        "Article III, §2": "alone determines which cases the federal district courts may hear"
+    },
+    "8. By the numbers.": {
+        "Diversity case jurisdiction": "Federal court",
+        "Minimum amount in controversy": [
+            "$75,000",
+            "$75,000.01"
+        ],
+        "Inclusion of interest and costs": [
+            "Yes",
+            "No"
+        ],
+        "Plaintiff's damages": [
+            "Included",
+            "Not specified"
+        ],
+        "Exclusive of interest and costs": [
+            "No",
+            "Yes"
+        ]
+    },
+    "9. St.": {
+        "Defendant": "Peroski",
+        "Plaintiff": "Wanda",
+        "Type of Action": "Diversity Action",
+        "Federal Court": "True",
+        "Injuries": "Badly sprained ankle",
+        "Allegation": "Peroski’s negligence",
+        "Defendant's Response": "Denies negligence",
+        "Demand Damages": "$100,000",
+        "Legal_Concept1": "amount-in-controversy requirement",
+        "Legal_Concept2": "Negligence proof likelihood",
+        "Legal_Concept3": "Possible jury award determination",
+        "Legal_Concept4": "Legal certainty on damages exceedance",
+        "Legal_Concept5": "Amount demanded meeting requirement"
+    },
+    "10. Aggravation of damages.": {
+        "Diversity jurisdiction": true,
+        "Libel claim": {
+            "Claimant": "Maurice",
+            "Defendant": "O'Connell",
+            "Amount": "$25,000"
+        },
+        "Negligence claim": {
+            "Claimant": "Maurice",
+            "Defendants": [
+                "O'Connell",
+                "Parker"
+            ],
+            "Amount": "$65,000"
+        },
+        "Common undivided interest": false,
+        "Amount-in-controversy requirement against Parker": [
+            {
+                "Option A": false
+            },
+            {
+                "Option B": true
+            },
+            {
+                "Option C": "Depends on same event as O’Connell"
+            },
+            {
+                "Option D": false
+            }
+        ],
+        "Amount-in-controversy requirement against O’Connell": [
+            {
+                "Option A": true
+            },
+            {
+                "Option B": true
+            },
+            {
+                "Option C": true
+            },
+            {
+                "Option D": false
+            }
+        ],
+        "Total recovery amount": "$90,000"
+    }
+}
